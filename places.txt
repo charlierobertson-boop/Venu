@@ -8891,7 +8891,7 @@ w147004014	P	Barsmith		18-20 St. John Street, EC1M 4AY	Clerkenwell	51.52026	-0.1
 w147096433	P	George & Dragon		240 St. John Street, EC1V 4PH	Clerkenwell	51.52573	-0.10383		Pub serving beer, wine and spirits.
 w147098337	R	Banh Mi Aha!	Vietnamese	86 St. John Street, EC1M 4EH	Clerkenwell	51.52196	-0.10164		Vietnamese cuisine. Takeaway available.
 w147191437	P	The Lord Raglan		61 St. Martin's Le Grand, EC1A 4ER	Finsbury	51.51655	-0.09660	S	Pub serving real ales, wine and spirits. Shows live sport.
-w147249458	P	Chelsea Potter		119 King's Road, SW3 4PL	Chelsea	51.48850	-0.16591		Pub serving beer, wine and spirits.
+w147249458	P	Chelsea Potter		119 King's Road, SW3 4PL	Chelsea	51.48850	-0.16591	S	Pub serving beer, wine and spirits.
 w147249462	P	The Orange		37-39 Pimlico Road, SW1W 8NE	Belgravia	51.49053	-0.15235	O	Pub serving real ales, wine and spirits, plus regional dishes. Outdoor seating.
 w147314510	R	Best Mangal	Turkish	104 North End Road, W14 9EX	West Kensington	51.48933	-0.20625		Turkish cuisine.
 w147314540	R	Maurizio Barca	Italian		West Kensington	51.48937	-0.20629		Italian cuisine.
@@ -8916,7 +8916,7 @@ w148011239	R	Shakira	Other	66 Baker Street	Marylebone	51.51927	-0.15599		Sit-dow
 w148011245	R	Ristorante Aracapri	Italian	10 Dorset Street	Marylebone	51.51968	-0.15590		Italian cuisine.
 w148011247	P	The Barley Mow		8 Dorset Street, W1U 6QW	Marylebone	51.51970	-0.15566		Pub serving real ales, wine and spirits.
 w148032594	R	Mielo	Mediterranean	35-38 Paddington Street, W1U 4HQ	Marylebone	51.52026	-0.15620	O	Mediterranean cuisine. Outdoor seating.
-w148155199	P	The Globe		43-47 Marylebone Road, NW1 5JY	Marylebone	51.52193	-0.15701	O	Pub serving beer, wine and spirits. Outdoor seating.
+w148155199	P	The Globe		43-47 Marylebone Road, NW1 5JY	Marylebone	51.52193	-0.15701	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w148305760	P	The Metropolitan Bar		7 Station Approach, Marylebone Road, NW1 5LD	Marylebone	51.52253	-0.15687	O	Pub serving beer, wine and spirits, plus burgers and local dishes. Outdoor seating.
 w148522900	R	Shoryu	Japanese	35 Great Queen Street, WC2B 5AA	Covent Garden	51.51521	-0.12175		Japanese cuisine and ramen.
 w148523752	R	Thai Square	Thai	148 Strand, WC2R 1JA	Covent Garden	51.51146	-0.11811		Thai cuisine.
@@ -9007,7 +9007,7 @@ w155488595	R	Bella Italia	Italian	16 London Street, W2 1HL	Paddington	51.51516	-
 w155488597	R	The Mughal's	Indian	11 London Street, W2 1HL	Paddington	51.51540	-0.17444		Indian cuisine.
 w155488603	P	Sawyers Arms		8-9 London Street, W2 1HL	Paddington	51.51549	-0.17460		Pub serving Greene King beer, wine and spirits, plus pub food.
 w155488605	P	The Sussex Arms		21 London Street, W2 1HL	Paddington	51.51501	-0.17390		Pub serving beer, wine and spirits.
-w155494899	P	Fountains Abbey		109 Praed Street, W2 1RL	Paddington	51.51692	-0.17296		Pub serving beer, wine and spirits.
+w155494899	P	Fountains Abbey		109 Praed Street, W2 1RL	Paddington	51.51692	-0.17296	S	Pub serving beer, wine and spirits.
 w155494922	R	Urban Kebab	Other	127 Praed Street, W2 1RL	Paddington	51.51660	-0.17349		Kebabs.
 w155494930	R	Zanchi	Korean	113-115 Praed Street, W2 1RL	Paddington	51.51682	-0.17310		Korean cuisine.
 w155494956	R	The Frontline Club	British	13 Norfolk Place, W2 1QJ	Paddington	51.51696	-0.17247		British cuisine.
@@ -9143,7 +9143,7 @@ w161255236	P	The Queens Head		22 Easton Street, WC1X 0DS	Clerkenwell	51.52631	-0
 w161289706	P	The Fox		28-30 Paul Street, EC2A 4LB	Shoreditch	51.52343	-0.08418		Pub serving real ales, wine and spirits.
 w161420188	R	Thai Square	Thai	148	Holborn	51.51347	-0.11219		Thai cuisine.
 w161420189	P	The George		213 Strand, WC2R 1AP	Covent Garden	51.51313	-0.11300		Pub serving real ales, wine and spirits, plus pub food.
-w161420190	P	Ye Olde Cock Tavern		22 Fleet Street, EC4Y 1AA	Holborn	51.51376	-0.11050		Pub serving beer, wine and spirits.
+w161420190	P	Ye Olde Cock Tavern		22 Fleet Street, EC4Y 1AA	Holborn	51.51376	-0.11050	S	Pub serving beer, wine and spirits.
 w161420220	R	Gino D'Acampo	Italian	40-43 Fleet Street, EC4Y 1BT	Holborn	51.51395	-0.10955		Italian cuisine.
 w161485177	R	Sitar	Other	149 Strand, WC2R 1JA	Covent Garden	51.51148	-0.11804		Sit-down restaurant.
 w161490890	P	Duke of York Public House		130-134 Victoria Street Victoria, SW1E 5LA	Victoria	51.49673	-0.14265		Pub serving Samuel Smith beer, wine and spirits.
@@ -9282,7 +9282,7 @@ w179791106	R	Alici’s	Other		West Green	51.59786	-0.09094		Sit-down restaurant.
 w179791111	P	The New Moon		Lordship Lane	West Green	51.59775	-0.09129		Pub serving beer, wine and spirits.
 w181643021	P	The Fox		Fox Lane, CR3 5QS	Caterham	51.29511	-0.11047		Pub serving beer, wine and spirits.
 w182164834	P	Willow Farm		New Road, RM13 9ED	Rainham	51.50666	0.22611	O	Pub serving beer, wine and spirits, plus British cuisine. Outdoor seating.
-w182324819	P	The Phoenix		Broadway, RM13 9YW	Rainham	51.51771	0.19038		Pub serving beer, wine and spirits.
+w182324819	P	The Phoenix		Broadway, RM13 9YW	Rainham	51.51771	0.19038	S	Pub serving beer, wine and spirits.
 w182651296	R	Six by Nico	Other	41 Charlotte Street, W1T 1RR	Fitzrovia	51.51909	-0.13567	OZ	Sit-down restaurant. Outdoor seating.
 w182679868	R	Josephine Bouchon	Other	315 Fulham Road, SW10 9QH	Brompton	51.48658	-0.17953		Sit-down restaurant.
 w182679873	R	Goat	Italian	333 Fulham Road	Brompton	51.48618	-0.18027		Italian cuisine.
@@ -9318,7 +9318,7 @@ w188072069	P	The Little Windsor		13 Greyhound Road, SM1 4BY	Sutton	51.36401	-0.1
 w188091841	P	The Barley Mow		104 Horseferry Road, SW1P 2EE	Millbank	51.49508	-0.13169	O	Pub serving beer, wine and spirits, plus burgers and fish and chips. Outdoor seating.
 w188428301	R	45 Park Lane	Other	45 Park Lane, W1K 1PN	Mayfair	51.50635	-0.15160		Sit-down restaurant.
 w188429135	R	Salvation in Noodles	Vietnamese	122 Balls Pond Road, N1 4AE	Dalston	51.54671	-0.08337		Vietnamese cuisine.
-w188549801	P	The Fitzrovia		18 Goodge Street, W1T 2QD	Fitzrovia	51.51987	-0.13484	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
+w188549801	P	The Fitzrovia		18 Goodge Street, W1T 2QD	Fitzrovia	51.51987	-0.13484	OS	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w188766830	P	The Hunter S		194 Southgate Road, N1 3HT	Dalston	51.54593	-0.08341	O	Pub serving beer, wine and spirits. Outdoor seating.
 w188912278	R	Nando's	Burgers & chicken	3 Armada Way, E6 7ER	Gallions Reach	51.51571	0.07689		Portuguese cuisine and chicken dishes.
 w189046118	R	Escape	Caribbean	72 Westow Hill, SE19 1SB	Crystal Palace	51.41960	-0.07954		Caribbean cuisine, with vegan options.
@@ -9461,7 +9461,7 @@ w203530059	P	The Sutton Arms		6 Carthusian Street, EC1M 6EB	Finsbury	51.52070	-0
 w203599005	R	Lion's	Burgers & chicken	187 Brockley Road	Brockley	51.46408	-0.03603		Chicken dishes.
 w203884495	R	Colosseo	Italian	79 Victoria Street, SW1H 0HW	Victoria	51.49743	-0.13484		Italian cuisine.
 w203884503	R	PizzaExpress	Pizza	154 Victoria Street, SW1E 5LB	Victoria	51.49742	-0.13512		Pizza.
-w203984283	P	The Shakespeare		91 - 99 Buckingham Palace Road	Victoria	51.49626	-0.14484		Pub serving beer, wine and spirits.
+w203984283	P	The Shakespeare		91 - 99 Buckingham Palace Road	Victoria	51.49626	-0.14484	S	Pub serving beer, wine and spirits.
 w203986370	R	Haanbaagasuteki	Other		Victoria	51.49739	-0.14498		Sit-down restaurant.
 w203986373	B	23 Grosvenor Gardens		23 Grosvenor Gardens	Victoria	51.49726	-0.14586	CO	Bar serving cocktails and other drinks.
 w204000375	P	The Bell		50 Middlesex Street, E1 7EX	Whitechapel	51.51584	-0.07561	S	Pub serving beer, wine and spirits, plus Indonesian cuisine. Shows live sport.
@@ -9547,7 +9547,7 @@ w207885728	R	Casa Dino	Other	38 Devonshire Road	Chiswick	51.49143	-0.25554		Sit-
 w207885730	R	Japanese Restaurant "Rokkon"	Japanese		Chiswick	51.49220	-0.25586		Japanese cuisine and sushi.
 w208496154	R	Toby Carvery	British	415 Brighton Road, CR2 6ES	Purley	51.34954	-0.10009		British cuisine.
 w208557905	R	Busaba	Thai	8-13 Bird Street, W1U 1BU	Mayfair	51.51471	-0.15110		Thai cuisine.
-w208892606	P	The Three Tuns		1 Portman Mews South, W1H 6HP	Marylebone	51.51452	-0.15592		Pub serving beer, wine and spirits.
+w208892606	P	The Three Tuns		1 Portman Mews South, W1H 6HP	Marylebone	51.51452	-0.15592	S	Pub serving beer, wine and spirits.
 w208904536	B	Apres			Marylebone	51.51517	-0.15163	C	Bar serving cocktails and other drinks.
 w208908055	R	Drunch	Other	1 Woodstock Street, W1C 2AA	Mayfair	51.51397	-0.14705		Brunch and Italian-style dishes.
 w209257299	P	Red Lion		41 Hoxton Street, N1 6NH	Shoreditch	51.52808	-0.08024		Pub serving beer, wine and spirits, plus burgers and pizza.
@@ -9559,7 +9559,7 @@ w209271388	B	Killick & Co			Chiswick	51.49171	-0.25605	C	Bar serving cocktails a
 w209434651	R	Capri	Italian	6 Turnham Green Terrace	Chiswick	51.49314	-0.25513		Italian cuisine.
 w209434653	R	Côte Brasserie	French		Chiswick	51.49389	-0.25508	O	French cuisine, with vegan options and gluten-free options. Outdoor seating.
 w209434694	R	Grilandia	Lebanese	4 Turnham Green Terrace, W4 1QP	Chiswick	51.49309	-0.25511	O	Lebanese cuisine. Outdoor seating.
-w209434696	P	The Packhorse and Talbot		145 Chiswick High Road	Chiswick	51.49252	-0.25465	O	Pub serving beer, wine and spirits. Outdoor seating.
+w209434696	P	The Packhorse and Talbot		145 Chiswick High Road	Chiswick	51.49252	-0.25465	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w209445861	R	Lara BBQ & Meze Bar	Turkish	3 Turnham Green Terrace	Chiswick	51.49554	-0.25505		Turkish cuisine.
 w209445869	P	The Tabard			Chiswick	51.49569	-0.25471		Pub serving real ales, wine and spirits.
 w209447495	R	The Hound	Other	210 Chiswick High Road, W4 1PD	Chiswick	51.49282	-0.25680		Sit-down restaurant.
@@ -9738,7 +9738,7 @@ w232838695	P	The Old Mill		1 Old Mill Road, SE18 1QG	Plumstead	51.48171	0.08405	
 w232970645	R	Albarello's	Italian	80 High Street, DA5 1LB	Bexley	51.44147	0.15054		Italian cuisine.
 w232970654	R	Maharajah	Indian		Bexley	51.44136	0.15072		Indian cuisine.
 w232970656	R	Old Bexley Greek Taverna	Greek	82 Bexley High Street	Bexley	51.44138	0.15060		Greek cuisine.
-w232970659	P	The George			Bexley	51.44158	0.15032		Pub serving real ales, wine and spirits.
+w232970659	P	The George			Bexley	51.44158	0.15032	S	Pub serving real ales, wine and spirits.
 w233502503	P	Hambrough Tavern		UB1 1NG	Southall	51.51291	-0.38997		Pub serving beer, wine and spirits.
 w233810163	R	Afrikana	African	N7 6PN	Holloway	51.55665	-0.11723		African cuisine.
 w234404703	R	Smokehouse	Steakhouse	63-69 Canonbury Road, N1 2DG	Highbury	51.54242	-0.09965	O	Steaks. Outdoor seating.
@@ -9762,11 +9762,11 @@ w237918839	P	The Selkirk		60 Selkirk Road, SW17 0ES	Tooting	51.43034	-0.16946	OD
 w237999207	P	The Scolt Head		107A Culford Road, N1 4HT	Dalston	51.54333	-0.08164	GO	De Beauvoir pub with a big beer garden and real ales.
 w238006667	R	Tortilla	Other	227 Finchley Road, NW3 6LS	South Hampstead	51.54729	-0.18021		Burritos.
 w238385297	P	Rose & Crown		199 Stoke Newington Church Street, N16 9ES	Stoke Newington	51.56102	-0.08375		Pub serving real ales, wine and spirits, plus pub food.
-w238585366	P	White Hart		2 Eltham High Street, SE9 1DA	Eltham	51.45114	0.04883		Pub serving beer, wine and spirits.
+w238585366	P	White Hart		2 Eltham High Street, SE9 1DA	Eltham	51.45114	0.04883	S	Pub serving beer, wine and spirits.
 w239013600	P	Bridge House		2 High Street, SE20 8RZ	Crystal Palace	51.41810	-0.06046		Pub serving beer, wine and spirits.
 w239228135	R	Nando's	Burgers & chicken	Eversholt Street, NW1 2DU	St Pancras	51.52784	-0.13246		Portuguese cuisine and chicken dishes, with vegan options.
 w239482109	R	The Petite Corée	Korean	98 West End Lane	South Hampstead	51.54620	-0.19098		Korean cuisine.
-w239482111	P	The Railway		100 West End Lane, NW6 2LU	South Hampstead	51.54628	-0.19085		Pub serving beer, wine and spirits.
+w239482111	P	The Railway		100 West End Lane, NW6 2LU	South Hampstead	51.54628	-0.19085	S	Pub serving beer, wine and spirits.
 w239552326	P	The Park Tavern		45 Passey Place, SE9 5DA	Eltham	51.44975	0.05441		Pub serving real ales, wine and spirits.
 w239812210	R	Nona Swiss Cottage	Italian	9 Fairhazel Gardens, NW6 3QE	South Hampstead	51.54194	-0.18090	O	Italian cuisine. Outdoor seating.
 w240324357	R	Mayura Barbican	Indian	55 Aldersgate Street, EC1A 4LA	Finsbury	51.51870	-0.09687		Indian cuisine. Takeaway available.
@@ -9776,7 +9776,7 @@ w240823308	P	The Royal Oak		320 Hale End Road, IG8 9LN	Hale End	51.60419	0.00297
 w241397018	R	Hijazi Corner	Middle Eastern	332 Old Marylebone Road, NW1 5RE	Paddington	51.51844	-0.16734		Arabic cuisine.
 w241409738	R	Jamuna	Other	38 Southwick Street, W2 1JQ	Paddington	51.51705	-0.17065		Sit-down restaurant.
 w241693838	R	Khuttar Iraqi Cuisine	Other	17 Bouverie Place, W2 1RD	Paddington	51.51726	-0.17185		Sit-down restaurant.
-w241713664	P	Queens Head		5-7 West Ham Lane, E15 4PH	Stratford	51.54063	0.00234		Pub serving beer, wine and spirits.
+w241713664	P	Queens Head		5-7 West Ham Lane, E15 4PH	Stratford	51.54063	0.00234	S	Pub serving beer, wine and spirits.
 w241808463	R	S.K.V.P	Other	57 Station Road, HA1 2TY	Wealdstone	51.58729	-0.33238		Sit-down restaurant.
 w241823863	R	Kebabish	Other	45 Station Road, HA1 2UA	Wealdstone	51.58770	-0.33245		Kebabs, with vegetarian options and halal.
 w241987383	P	The Railway Tavern			Bexley	51.44126	0.14886		Pub serving real ales, wine and spirits.
@@ -9805,7 +9805,7 @@ w243983819	R	Ram's Pure Vegetarian	Indian	201-203 Kenton Road, HA3 0HD	Kenton	51
 w244772119	P	Black Horse		6 Rathbone Place, W1T 1HL	Soho	51.51671	-0.13300		Pub serving beer, wine and spirits.
 w244772122	B	The Oxford Market		11-13 Market Place, W1W 8AH	Soho	51.51641	-0.14045	CO	Bar serving cocktails and other drinks, plus bar food.
 w244772127	P	The Cock Tavern		27 Great Portland Street, W1W 8QE	Soho	51.51678	-0.14140	O	Pub serving Samuel Smith beer, wine and spirits. Outdoor seating.
-w244772128	P	The New Explorer		23 Great Castle Street, W1G 0JA	Soho	51.51593	-0.14297	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
+w244772128	P	The New Explorer		23 Great Castle Street, W1G 0JA	Soho	51.51593	-0.14297	OS	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w244772129	P	The Phoenix Public House		37 Cavendish Square, W1G 0PP	Mayfair	51.51609	-0.14361		Pub serving real ales, wine and spirits.
 w244884781	B	Daly's Wine Bar		210 Strand, WC2R 1AP	Covent Garden	51.51307	-0.11311	W	Bar serving wine and other drinks, plus bar food.
 w244884784	P	The Devereux		Devereux Court	Covent Garden	51.51283	-0.11256		Pub serving real ales, wine and spirits.
@@ -9837,7 +9837,7 @@ w248749064	R	Urban Choclatier	Other	393 High Road, HA9 6AA	Wembley	51.55350	-0.2
 w248749066	P	The Liquor Station		397A High Road Wembley, HA9 6AA	Wembley	51.55352	-0.29312		Pub serving beer, wine and spirits.
 w248905046	R	Taste Of Lahore	Indian	417 High Road, HA9 7AB	Wembley	51.55334	-0.29407		Indian cuisine.
 w249211261	P	Bonds		11-16 Dering Street, W1S 1AR	Mayfair	51.51404	-0.14580		Pub serving real ales, wine and spirits, plus pub food.
-w249211263	P	Duke of York		8 Dering Street	Mayfair	51.51421	-0.14588		Pub serving real ales, wine and spirits, plus pub food.
+w249211263	P	Duke of York		8 Dering Street	Mayfair	51.51421	-0.14588	S	Pub serving real ales, wine and spirits, plus pub food.
 w249211268	P	The Woodstock		W1C 2AE	Mayfair	51.51430	-0.14777		Pub serving beer, wine and spirits.
 w249219836	R	Caffe Caldesi	Italian	118 Marylebone Lane, W1U 2QF	Marylebone	51.51818	-0.15086		Italian cuisine.
 w249340691	R	Planet Hollywood	Other		Soho	51.50902	-0.13276		Sit-down restaurant.
@@ -9878,7 +9878,7 @@ w257334020	R	Ouammi Bon Appetite	Lebanese	133 Leman Street, E1 8EY	Wapping	51.51
 w257338682	P	The Dispensary		19a Leman Street, E1 8EN	Whitechapel	51.51412	-0.07060		Pub serving beer, wine and spirits.
 w258491866	P	The Anchor		DA5 1JE	Blendon	51.44554	0.13264		Pub serving real ales, wine and spirits.
 w258498191	P	The George Staples		273 Blackfen Road, DA15 8PR	Blackfen	51.45090	0.10278		Pub serving real ales, wine and spirits.
-w258498192	P	The Jolly Fenman		64-68 Blackfen Road, DA15 8SW	Avery Hill	51.45138	0.09086		Pub serving beer, wine and spirits.
+w258498192	P	The Jolly Fenman		64-68 Blackfen Road, DA15 8SW	Avery Hill	51.45138	0.09086	S	Pub serving beer, wine and spirits.
 w258687459	P	The Ship		110 West Street, DA8 1AN	Erith	51.48493	0.17339		Pub serving beer, wine and spirits.
 w258988477	B	Masti		576 High Road, HA0 2AA	Wembley	51.55223	-0.29880	C	Bar serving cocktails and other drinks.
 w258988480	R	Farsi Restaurant	Other	550 High Road, HA0 2AA	Wembley	51.55234	-0.29764		Sit-down restaurant.
@@ -9983,7 +9983,7 @@ w272180696	R	Ria's	Other	29 Fouberts Place	Soho	51.51392	-0.13902	W	Wine bar wit
 w272180697	R	Heard.	Burgers & chicken	31 Fouberts Place	Soho	51.51394	-0.13892		Burgers.
 w272198109	R	Marjorie's	Modern European	26 Fouberts Place, W1F 7PP	Soho	51.51373	-0.13909	W	Soho wine bar with an inventive list and small plates, in a narrow room on Old Compton Street.
 w272198111	R	Kanada-Ya	Japanese	28 Foubert's Place, W1F 7PR	Soho	51.51378	-0.13899		Japanese cuisine.
-w272198115	P	The Shakespeare's Head		29 Great Marlborough Street	Soho	51.51368	-0.13956	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
+w272198115	P	The Shakespeare's Head		29 Great Marlborough Street	Soho	51.51368	-0.13956	OS	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w272299419	P	White Horse		16 Newburgh Street	Soho	51.51339	-0.13866	O	Pub serving beer, wine and spirits. Outdoor seating.
 w272327123	R	Bananaadiri Restaurant	Other	213 Seven Sisters Road, N4 3HP	Finsbury Park	51.56317	-0.10812		Sit-down restaurant.
 w272507642	P	General Browning Club		83 Valette Street, E9 6NU	Hackney	51.54570	-0.05450		Pub serving beer, wine and spirits. Drinks only.
@@ -9999,7 +9999,7 @@ w273610380	B	Ain't Nothing But...		20 Kingly Street, W1B 5PZ	Soho	51.51300	-0.13
 w273631904	P	The Old Coffee House		49 Beak Street	Soho	51.51259	-0.13739		Pub serving Brodie's beer, wine and spirits, plus café food.
 w273697611	R	Andrew Edmunds	Other	46 Lexington Street, W1F 0LP	Soho	51.51313	-0.13620		Sit-down restaurant.
 w273697641	P	The John Snow		39 Broadwick Street, W1F 9QJ	Soho	51.51327	-0.13660		Pub serving Samuel Smith beer, wine and spirits, plus pub food.
-w273759179	P	The Pavilion		Wood Lane, W12 0HQ	North Kensington	51.51894	-0.22764		Pub serving beer, wine and spirits.
+w273759179	P	The Pavilion		Wood Lane, W12 0HQ	North Kensington	51.51894	-0.22764	S	Pub serving beer, wine and spirits.
 w273890505	R	Sông Quê café	Vietnamese	134 Kingsland Road, E2 8DY	Shoreditch	51.53079	-0.07694		Vietnamese cuisine.
 w273890986	P	The Bridge		15 Kingsland Road, E2 8AA	Shoreditch	51.52840	-0.07813		Pub serving beer, wine and spirits.
 w274050523	R	Latin Groove	Other	630 Holloway Road	Tufnell Park	51.56218	-0.12518		Sit-down restaurant.
@@ -10126,7 +10126,7 @@ w289948516	R	Aubaine	French	31 Dover Street	Mayfair	51.50902	-0.14305		French cu
 w289953461	P	The King's Head		10 Stafford Street, W1S 4RX	Mayfair	51.50867	-0.14121		Pub serving real ales, wine and spirits.
 w289953462	B	The Mayfair Club	Drinks		Mayfair	51.50765	-0.14164	N	Club with a dance floor and a bar serving drinks late into the night.
 w289954045	B	Mahiki	Drinks	1 Dover Street, W1S 4LA	Mayfair	51.50775	-0.14128	N	Club with a dance floor and a bar serving drinks late into the night.
-w290081133	P	The Goat Tavern		3 Stafford Street	Mayfair	51.50883	-0.14126		Pub serving Greene_King beer, wine and spirits.
+w290081133	P	The Goat Tavern		3 Stafford Street	Mayfair	51.50883	-0.14126	S	Pub serving Greene_King beer, wine and spirits.
 w290150371	R	British Academy of Film and Television Arts	Other	195 Piccadilly	Soho	51.50858	-0.13753		Sit-down restaurant.
 w290284862	R	Tonkotsu	Japanese	Arch 334 1A Dunston Street, E8 4EB	Haggerston	51.53733	-0.07564		Ramen, with vegetarian options.
 w290306916	R	Bentley's	Seafood	W1B 4DG	Soho	51.50950	-0.13771	O	Seafood. Outdoor seating.
@@ -10201,7 +10201,7 @@ w299500275	R	Bar Boulud	French	66 Knightsbridge, SW1X 7LA	Knightsbridge	51.50207
 w299500276	R	Dinner by Heston Blumenthal	British	66 Knightsbridge, SW1X 7LA	Knightsbridge	51.50234	-0.16030	EZ	Heston Blumenthal's Knightsbridge restaurant with creative dishes inspired by historic English recipes. Closing in early 2027.
 w299662731	P	The Vineyard		179 Upper Street, N1 1RG	Islington	51.54164	-0.10334	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w299668095	P	The Trafalgar Tavern		Park Row, SE10 9NW	Greenwich	51.48460	-0.00417	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
-w299668096	P	The Yacht		5 Crane Street, SE10 9NP	Greenwich	51.48468	-0.00387	OD	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
+w299668096	P	The Yacht		5 Crane Street, SE10 9NP	Greenwich	51.48468	-0.00387	ODS	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w300860985	P	The Beehive		126 Crawford Street, W1U 6BF	Marylebone	51.52005	-0.15731		Pub serving beer, wine and spirits.
 w300944180	P	The Traveller's Home		Long Lane, DA7 5AR	Barnehurst	51.46346	0.15110		Pub serving real ales, wine and spirits.
 w302327793	P	The Nightingale		97 Nightingale Lane, SW12 8NX	Balham	51.45001	-0.15786		Pub serving beer, wine and spirits.
@@ -10272,7 +10272,7 @@ w317438415	P	Black Bull		Victoria Road, HA4 0EF	Ruislip	51.56270	-0.40278		Pub s
 w317442798	P	The Old Sergeant		104 Garratt Lane, SW18 4DJ	Earlsfield	51.45154	-0.19059		Pub serving Charles Wells beer, wine and spirits.
 w318026133	R	Ek Indian	Indian	Station Road, RM14 2UB	Upminster	51.55648	0.24975		Indian cuisine.
 w318026136	P	BrewDog		18 Station Road, RM14 2UB	Upminster	51.55682	0.24981		Pub serving beer, wine and spirits.
-w318064018	P	The Junction		70 Station Road, RM14 2TD	Upminster	51.55859	0.25058		Pub serving beer, wine and spirits.
+w318064018	P	The Junction		70 Station Road, RM14 2TD	Upminster	51.55859	0.25058	S	Pub serving beer, wine and spirits.
 w319764955	R	Nid Ting Thai Restaurant	Thai	533 Holloway Road, N19 4BT	Tufnell Park	51.56214	-0.12601		Thai cuisine.
 w319902239	P	The Floírín			Tufnell Park	51.56266	-0.12720	O	Pub serving beer, wine and spirits. Outdoor seating.
 w320410522	R	Urban Greens	Other	1 New Change, EC4M 9AF	Finsbury	51.51409	-0.09552		Sit-down restaurant.
@@ -10296,7 +10296,7 @@ w321929818	B	Bottle + Rye		406 Coldharbour Lane, SW9 8LD	Brixton	51.46175	-0.113
 w321929826	R	May Foods	African	16C Market Row, SW9 8LD	Brixton	51.46180	-0.11311		Ghanaian cuisine.
 w321929828	R	Le Bab	Turkish	408 Coldharbour Lane, SW9 8LF	Brixton	51.46173	-0.11329	O	Kebabs. Outdoor seating.
 w321929832	P	The Prince Albert		418 Coldharbour Lane, SW9 8LF	Brixton	51.46171	-0.11368		Pub serving Greene King beer, wine and spirits, plus pub food.
-w321967936	P	The Old Star		66 Broadway	Victoria	51.49994	-0.13372		Pub serving real ales, wine and spirits, plus pub food.
+w321967936	P	The Old Star		66 Broadway	Victoria	51.49994	-0.13372	S	Pub serving real ales, wine and spirits, plus pub food.
 w322140357	R	Curry Ono Japanese Kitchen	Japanese	14b&c Market Row	Brixton	51.46188	-0.11333		Japanese cuisine.
 w322140368	R	Sea Garden & Grill	Seafood	14E Market Row	Brixton	51.46178	-0.11331		Seafood and grilled meats.
 w322140369	R	Salon	Other		Brixton	51.46193	-0.11313		Sit-down restaurant.
@@ -10335,7 +10335,7 @@ w326328749	P	Bunch of Grapes		14 Lime Street, EC3M 7AN	Finsbury	51.51231	-0.0830
 w326914177	B	La Sureña	Drinks	28 Brixton Station Road, SW9 8PE	Brixton	51.46315	-0.11319	N	Club with a dance floor and a bar serving drinks late into the night.
 w326914178	B	Atlantis Bar		20 Brixton Station Road	Brixton	51.46320	-0.11369	C	Bar serving cocktails and other drinks.
 w326914182	R	Koi Ramen Bar	Japanese	8 Brixton Station Road, SW9 8PD	Brixton	51.46328	-0.11415		Japanese cuisine and ramen.
-w328572823	P	The Earl Beatty			West Barnes	51.39451	-0.23913		Pub serving beer, wine and spirits.
+w328572823	P	The Earl Beatty			West Barnes	51.39451	-0.23913	S	Pub serving beer, wine and spirits.
 w328674845	R	Deserie	Other		Cockfosters	51.65062	-0.14960		Sit-down restaurant.
 w328674847	R	Middeys	Other	10 Cockfosters Parade	Cockfosters	51.65075	-0.14988		Sit-down restaurant.
 w328674850	R	Skewd Kitchen	Other		Cockfosters	51.65068	-0.14970		Sit-down restaurant.
@@ -10524,7 +10524,7 @@ w357278402	R	Lava Lounge	Other	222 High Street Collier's Wood, SW19 2BH	Collier'
 w357280502	P	Earl of Lonsdale		277-281 Westbourne Grove, W11 2QA	Notting Hill	51.51346	-0.20272		Pub serving Samuel Smith beer, wine and spirits, plus pub food.
 w357280516	P	The Duke of Wellington		179 Portobello Road, W11 2ED	Notting Hill	51.51522	-0.20480		Pub serving beer, wine and spirits.
 w357280518	B	The Portobello Star		171 Portobello Road, W11 2DY	Notting Hill	51.51479	-0.20459	CO	Bar serving cocktails and other drinks.
-w357447830	P	The Nags Head		37 Welling High Street, DA16 1TR	Welling	51.46220	0.11170	O	Pub serving real ales, wine and spirits. Outdoor seating.
+w357447830	P	The Nags Head		37 Welling High Street, DA16 1TR	Welling	51.46220	0.11170	OS	Pub serving real ales, wine and spirits. Outdoor seating.
 w357564841	P	The Castle		225 Portobello Road, W11 1LU	North Kensington	51.51663	-0.20572		Pub serving beer, wine and spirits.
 w357565934	R	Hot Wok	Malaysian	265 Caledonian Road, N1 1EE	Barnsbury	51.53974	-0.11698		Malaysian cuisine.
 w357565938	P	Kennedy's		297 Caledonian Road, N1 1EG	Barnsbury	51.54081	-0.11717		Pub serving beer, wine and spirits.
@@ -10630,8 +10630,8 @@ w374494840	R	Madina Grill	Other	135 Cannon Street Road, E1 2LX	Whitechapel	51.51
 w374687263	R	Patara Wimbledon Village	Thai	18 High Street, SW19 5DX	Wimbledon	51.42481	-0.21693		Thai cuisine.
 w374687265	R	Brew	Other	21 High Street, SW19 5DX	Wimbledon	51.42493	-0.21713	O	Sit-down restaurant. Outdoor seating.
 w374687269	R	Thai Tho	Thai	20 High Street, SW19 5DX	Wimbledon	51.42490	-0.21707		Thai cuisine.
-w376224323	P	Pawleyne Arms		156 High Street, SE20 7EU	Penge	51.41382	-0.05203	O	Pub serving beer, wine and spirits. Outdoor seating.
-w376224324	P	The Crooked Billet		99 High Street, SE20 7DT	Penge	51.41599	-0.05317		Pub serving beer, wine and spirits.
+w376224323	P	Pawleyne Arms		156 High Street, SE20 7EU	Penge	51.41382	-0.05203	OS	Pub serving beer, wine and spirits. Outdoor seating.
+w376224324	P	The Crooked Billet		99 High Street, SE20 7DT	Penge	51.41599	-0.05317	S	Pub serving beer, wine and spirits.
 w376454979	R	Oriental Kitchen	Chinese	6 Market Parade Forest Road, E17 6DY	Walthamstow	51.58936	-0.03036		Chinese cuisine.
 w376872583	P	The Lord Palmerston		Forest Road, E17 5JN	Walthamstow	51.58879	-0.03027	O	Pub serving beer, wine and spirits. Outdoor seating.
 w377056423	P	The Cellar Taps		125 Newington Green Road, N1 4RA	Stoke Newington	51.55062	-0.08652	OD	Pub serving beer, wine and spirits, plus pizza and burgers. Outdoor seating.
@@ -10667,7 +10667,7 @@ w391737616	R	Sidra	Lebanese	8 York Street, TW1 3LD	Twickenham	51.44685	-0.32784	
 w391737617	R	Bami Viet	Vietnamese	18 York Street, TW1 3LD	Twickenham	51.44707	-0.32760		Vietnamese cuisine.
 w391835775	R	Megan's	Mediterranean	25 King Street, TW1 3SU	Twickenham	51.44567	-0.32877		Mediterranean cuisine, with vegetarian options.
 w391904298	P	Ship & Whale		2 Gulliver Street, SE16 7LT	Rotherhithe	51.49686	-0.03416		Pub serving beer, wine and spirits.
-w392465039	P	Salt Quay		163 Rotherhithe Street, SE16 5QU	Rotherhithe	51.50464	-0.04759	O	Pub serving real ales, wine and spirits, plus British cuisine. Outdoor seating.
+w392465039	P	Salt Quay		163 Rotherhithe Street, SE16 5QU	Rotherhithe	51.50464	-0.04759	OS	Pub serving real ales, wine and spirits, plus British cuisine. Outdoor seating.
 w393396415	B	All Bar One		1 Kew Road, TW9 2NQ	Richmond	51.46332	-0.30241	C	Bar serving cocktails and other drinks.
 w393884151	R	Nando's	Burgers & chicken	148 Kingsland High Street, E8 2NS	Shacklewell	51.55055	-0.07486		Portuguese cuisine and chicken dishes, with halal. Takeaway available.
 w394223353	P	The Curator			Harmondsworth	51.47063	-0.45860		Pub serving beer, wine and spirits, plus pub food.
@@ -10734,7 +10734,7 @@ w416439002	P	The DC Lion		282 Mare Street, E8 1HE	Hackney	51.54531	-0.05492	O	Pu
 w416458387	P	One Over The Ait		8 Kew Bridge Road, TW8 0FJ	Kew	51.48794	-0.28840	O	Pub serving beer, wine and spirits. Outdoor seating.
 w416601731	P	The Parcel Yard		Shared Service Yard, Goods Yard, N1C 4AH	King's Cross	51.53247	-0.12384		Pub serving real ales, wine and spirits, plus pub food.
 w416837032	R	O' Cha Thai	Thai	60 Billet Road, E17 5DN	Highams Park	51.60073	-0.01893		Thai cuisine.
-w418075242	P	Blue Posts		6 Bennet Street, SW1A 1RP	Mayfair	51.50688	-0.14047		Pub serving beer, wine and spirits.
+w418075242	P	Blue Posts		6 Bennet Street, SW1A 1RP	Mayfair	51.50688	-0.14047	S	Pub serving beer, wine and spirits.
 w418385090	P	The White Horse and Bower		86 Horseferry Road, SW1P 2EE	Millbank	51.49503	-0.13086		Pub serving Shepherd Neame beer, wine and spirits.
 w420411288	P	Smuggler's Tavern		28 Warren Street	Fitzrovia	51.52368	-0.14102	O	Pub serving beer, wine and spirits. Outdoor seating.
 w420499131	R	Sollip	Other	36 Snowsfields	The Borough	51.50248	-0.08470	Z	Calm Bermondsey restaurant blending European fine-dining technique with Korean flavours.
@@ -10758,7 +10758,7 @@ w422540670	R	Pentole & Padelle	Other	35 Store Street, WC1E 7BS	Bloomsbury	51.519
 w422540678	P	The College Arms		18 Store Street, WC1E 7DH	Bloomsbury	51.51991	-0.13187	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w422540679	R	The Life Goddess	Greek	29 Store Street, WC1E 7BS	Bloomsbury	51.51975	-0.13138	O	Greek cuisine. Outdoor seating.
 w422540680	B	Amelie's Wine House		37 Store Street, WC1E 7BS	Bloomsbury	51.51997	-0.13087	OW	Bar serving wine and other drinks.
-w422540681	P	The Rising Sun		46 Tottenham Court Road, W1T 2ED	Bloomsbury	51.51919	-0.13320	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
+w422540681	P	The Rising Sun		46 Tottenham Court Road, W1T 2ED	Bloomsbury	51.51919	-0.13320	OS	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w422638153	R	Lupita	Mexican	60-62 Commercial Street, E1 6LT	Whitechapel	51.51785	-0.07373		Mexican cuisine.
 w422640133	R	Feast & Mishti	Other	247 Whitechapel Road, E1 1DB	Whitechapel	51.51915	-0.06082		Sit-down restaurant.
 w422666464	P	Turner's Old Star		14 Watts Street, E1W 2QG	Wapping	51.50538	-0.05941	O	Pub serving beer, wine and spirits. Drinks only. Outdoor seating.
@@ -10971,16 +10971,16 @@ w450892905	P	Bird and Barrel		100 Barnehurst Road, DA7 6HG	Barnehurst	51.46588	0
 w450892911	R	Onamika	Other	294 Erith Road, DA7 6HJ	Barnehurst	51.46633	0.15809		Sit-down restaurant.
 w450892914	R	Jalsha 2	Other	300 Erith Road, DA7 6HJ	Barnehurst	51.46652	0.15820		Sit-down restaurant.
 w450892934	P	The Red Barn		Barnehurst Road, DA7 6HG	Barnehurst	51.46541	0.15852		Pub serving real ales, wine and spirits.
-w451564160	P	The Earl of Camden		55 Parkway, NW1 7PN	Camden Town	51.53782	-0.14452	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+w451564160	P	The Earl of Camden		55 Parkway, NW1 7PN	Camden Town	51.53782	-0.14452	OS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w451583442	R	Gharr	Japanese	103-105 Parkway	Camden Town	51.53690	-0.14580		Japanese cuisine.
-w451645113	P	The Old Oak		1 Mansfield Road	Gospel Oak	51.55483	-0.15113	O	Pub serving beer, wine and spirits. Outdoor seating.
+w451645113	P	The Old Oak		1 Mansfield Road	Gospel Oak	51.55483	-0.15113	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w451762719	R	Al Parco	Italian	28 Parkway, NW1 7AH	Camden Town	51.53854	-0.14424		Italian cuisine.
 w451762728	R	Good Fare Italian Café	Other	26 Parkway, NW1 7AH	Camden Town	51.53856	-0.14416		Café food.
 w451762732	R	Jamon Jamon	Spanish & tapas	38 Parkway, NW1 7AH	Camden Town	51.53839	-0.14456		Spanish cuisine.
 w451762737	R	Namaaste Kitchen	Indian	64 Parkway, NW1 7AH	Camden Town	51.53800	-0.14503		Indian cuisine.
 w451762759	R	Strada	Italian	40-42 Parkway, NW1 7AH	Camden Town	51.53834	-0.14462		Italian cuisine.
 w451762775	P	The Dublin Castle		94 Parkway, NW1 7AN	Camden Town	51.53750	-0.14568	L	Pub serving beer, wine and spirits. Hosts live music.
-w452834181	P	Horns Tavern		40 Knights Hill, SE27 0JD	West Norwood	51.43210	-0.10414		Pub serving beer, wine and spirits.
+w452834181	P	Horns Tavern		40 Knights Hill, SE27 0JD	West Norwood	51.43210	-0.10414	S	Pub serving beer, wine and spirits.
 w452856397	P	Belushi's		48-50 Camden High Street, NW1 0LT	Camden Town	51.53604	-0.13958		Pub serving beer, wine and spirits, plus pub food.
 w452984754	R	Neelam	Other	492 Hoe Street	Leyton	51.57559	-0.01375		Sit-down restaurant.
 w452993144	R	Lost Asia	Other	662-664 Lea Bridge Road, E10 6AP	Leyton	51.57626	-0.01144		Sit-down restaurant.
@@ -11123,7 +11123,7 @@ w474922309	R	Sushi Wa	Japanese	28-30 Highgate Hill, N19 5NL	Archway	51.56783	-0.
 w475181225	R	Iro Sushi	Japanese	310 Archway Road	Highgate	51.57623	-0.14356		Sushi.
 w475181226	P	The Boogaloo		312 Archway Road	Highgate	51.57640	-0.14363		Pub serving beer, wine and spirits.
 w475410870	P	The Winchester		206 Archway Road	Highgate	51.57367	-0.14090		Pub serving beer, wine and spirits.
-w475491527	P	The Globe		20 Morning Lane, E9 6NA	Hackney	51.54592	-0.05378	O	Pub serving beer, wine and spirits. Outdoor seating.
+w475491527	P	The Globe		20 Morning Lane, E9 6NA	Hackney	51.54592	-0.05378	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w475721702	R	Arirang	Korean	31-32 Poland Street, W1F 8QU	Soho	51.51554	-0.13743		Korean cuisine.
 w475721710	R	Firebird	International	29 Poland Street, W1F 8QR	Soho	51.51544	-0.13732	O	An international menu. Takeaway available. Outdoor seating.
 w475721718	P	King's Arms		23 Poland Street, W1F 8QJ	Soho	51.51516	-0.13718		Pub serving beer, wine and spirits. Drinks only.
@@ -11156,7 +11156,7 @@ w480477269	R	Mai Thai	Thai	75 The Broadway, SW19 1QE	Wimbledon	51.41949	-0.20268
 w480686697	R	Play Ldn	Lebanese	97 Wick Road, E9 5AB	Hackney	51.54536	-0.04189		Lebanese cuisine.
 w480686698	P	The Eagle		103 Wick Road, E9 5AE	Homerton	51.54539	-0.04145	O	Pub serving beer, wine and spirits. Outdoor seating.
 w481010121	P	The Tim Bobbin		SW4 0LN	Clapham	51.46628	-0.14280		Pub serving beer, wine and spirits.
-w481262547	P	The Hand and Racquet		25-27 Wimbledon Hill Road, SW19 7NE	Wimbledon	51.42184	-0.20792		Pub serving beer, wine and spirits.
+w481262547	P	The Hand and Racquet		25-27 Wimbledon Hill Road, SW19 7NE	Wimbledon	51.42184	-0.20792	S	Pub serving beer, wine and spirits.
 w481262548	R	Roxie	Other	29 Wimbledon Hill Road, SW19 7NE	Wimbledon	51.42190	-0.20799		Sit-down restaurant.
 w481262551	R	Light House	Other	75-77 Ridgway, SW19 4ST	Wimbledon	51.42119	-0.21997		Sit-down restaurant.
 w481262553	R	The Good Earth Express	Chinese	81 Ridgway, SW19 4ST	Wimbledon	51.42111	-0.22010		Chinese cuisine. Takeaway available.
@@ -11169,7 +11169,7 @@ w485638350	R	Temper	Other	5 Mercer's Walk, WC2H 9FA	Covent Garden	51.51301	-0.12
 w485638354	P	Guinness Open Gate Brewery London		1 Mercer Walk	Covent Garden	51.51327	-0.12555	B	Pub serving beer, wine and spirits.
 w486932310	R	The Mountgrove Bothy	Other	90 Mountgrove Road, N5 2LT	Finsbury Park	51.56107	-0.09766		Modern British cuisine.
 w487479499	P	Nell Gwynne Tavern		1-2, WC2R 0NP	Covent Garden	51.51024	-0.12284		Pub serving beer, wine and spirits.
-w487723323	P	The Prince of Wales		2 Hartfield Road, SW19 3TA	Wimbledon	51.42051	-0.20617		Pub serving beer, wine and spirits.
+w487723323	P	The Prince of Wales		2 Hartfield Road, SW19 3TA	Wimbledon	51.42051	-0.20617	S	Pub serving beer, wine and spirits.
 w487935635	R	Wahaca	Mexican	66 Chandos Place, WC2N 4HG	Covent Garden	51.51033	-0.12454		Mexican cuisine.
 w487935637	R	Nando's	Burgers & chicken	67-68 Chandos Place, WC2N 4HG	Covent Garden	51.51038	-0.12443		Portuguese cuisine and chicken dishes.
 w488752418	P	The Holden		198 High Street Colliers Wood, SW19 2BH	Collier's Wood	51.41796	-0.17868	O	Pub serving beer, wine and spirits. Outdoor seating.
@@ -11204,7 +11204,7 @@ w503405904	P	The Duke of Edinburgh		204 Ferndale Road, SW9 8AG	Brixton	51.46330	
 w503644476	P	The Blue Boat			Hammersmith	51.48726	-0.22688	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
 w504637135	R	Miller & Carter	Steakhouse	87 Muswell Hill Broadway, N10 3HA	Muswell Hill	51.59018	-0.14433		Steaks.
 w506580479	R	Grill Chill	Other	595 High Road Leytonstone, E11 4PA	Leytonstone	51.56168	0.00860		Grilled meats.
-w507095501	P	The Bell		468 High Road Leytonstone, E11 3HN	Leytonstone	51.56088	0.00881		Pub serving beer, wine and spirits.
+w507095501	P	The Bell		468 High Road Leytonstone, E11 3HN	Leytonstone	51.56088	0.00881	S	Pub serving beer, wine and spirits.
 w507095513	R	Exceline Pan African Cuisine	African	527-529 High Road Leytonstone, E11 4PB	Leytonstone	51.56016	0.00764		African cuisine, with vegan options.
 w507095522	R	Tazgi	Pakistani	579 High Road Leytonstone, E11 4PB	Leytonstone	51.56123	0.00826		Pakistani and Indian cuisine.
 w507356560	R	QQ Grill Restaurant and Lounge	African	331 Wick Road, E9 5DH	Hackney Wick	51.54503	-0.03188		African cuisine.
@@ -11334,14 +11334,14 @@ w546566232	P	The Marksman		254 Hackney Road, E2 7SJ	Haggerston	51.53086	-0.06951
 w547171167	P	The Thomas Cubitt		44 Elizabeth Street, SW1W 9PA	Belgravia	51.49376	-0.15076		Pub serving beer, wine and spirits.
 w547238388	P	The Red Lion		48 Parliament Square, SW1A 2NH	Waterloo	51.50206	-0.12569	O	Pub serving Fuller's beer, wine and spirits, plus pub food. Outdoor seating.
 w547475963	P	The London Apprentice		62 Church Street, TW7 6BG	Isleworth	51.47108	-0.32090		Pub serving beer, wine and spirits.
-w547522392	P	Silver Cross		33 Whitehall, SW1A 2BX	Covent Garden	51.50659	-0.12698		Pub serving Greene King beer, wine and spirits, plus pub food.
+w547522392	P	Silver Cross		33 Whitehall, SW1A 2BX	Covent Garden	51.50659	-0.12698	S	Pub serving Greene King beer, wine and spirits, plus pub food.
 w547522397	R	Grand Caffe Concerto	Other	43 Whitehall, SW1A 2BX	Covent Garden	51.50641	-0.12678		Café food and coffee.
 w547522399	P	The Old Shades		37 Whitehall, SW1A 2BX	Covent Garden	51.50648	-0.12682		Pub serving real ales, wine and spirits, plus pub food.
 w548327115	R	Taro	Japanese	293 Finchley Road, NW3 6DT	West Hampstead	51.54953	-0.18200		Sushi.
 w548327118	R	ENSH	African	299 Finchley Road	West Hampstead	51.54964	-0.18217		Nigerian cuisine.
 w549072220	R	Tuscanic	Other		Chelsea	51.49026	-0.15494		Sit-down restaurant.
 w549450233	R	Sexy Fish	Other	Berkeley Square, W1J 6BR	Mayfair	51.50938	-0.14433		Glamorous Mayfair seafood restaurant with Japanese influences: maki, nigiri, sashimi and grilled dishes, among art by Gehry and Hirst.
-w550447429	P	The Golden Fleece		166 Capel Road, E12 5DB	Manor Park	51.55478	0.04205		Pub serving beer, wine and spirits.
+w550447429	P	The Golden Fleece		166 Capel Road, E12 5DB	Manor Park	51.55478	0.04205	S	Pub serving beer, wine and spirits.
 w550944274	R	Garfunkel's	Other	3 Northumberland Avenue, WC2N 5BW	Covent Garden	51.50711	-0.12681		British cuisine.
 w551566816	P	The Horse and Groom		7 Groom Place	Belgravia	51.49933	-0.15110	O	Pub serving beer, wine and spirits. Outdoor seating.
 w551566817	R	Muse	Other	38 Groom Place, SW1X 7BA	Belgravia	51.49947	-0.15087	Z	Tom Aikens' intimate 23-seat restaurant in a Belgravia mews, with a tasting menu inspired by his life.
@@ -11353,7 +11353,7 @@ w553157391	R	Bibimbab Cafe	Other	37 Museum Street, WC1A 1LP	Bloomsbury	51.51811	
 w553157392	P	Museum Tavern		49 Great Russell Street, WC1B 3BA	Bloomsbury	51.51817	-0.12586	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w553157398	R	Menya Ramen House	Japanese	29 Museum Street, WC1A 1LH	Bloomsbury	51.51783	-0.12588		Ramen.
 w553157399	R	Amarcord	Italian	28 Museum Street, WC1A 1LH	Bloomsbury	51.51778	-0.12584	O	Italian cuisine. Outdoor seating.
-w553157400	P	The Plough		27 Museum Street, WC1A 1LH	Bloomsbury	51.51773	-0.12579	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+w553157400	P	The Plough		27 Museum Street, WC1A 1LH	Bloomsbury	51.51773	-0.12579	OS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w554358272	R	Abeno	Japanese	47 Museum Street, WC1A 1LY	Bloomsbury	51.51758	-0.12507		Japanese cuisine.
 w554358279	R	Clive's Midtown Diner	Other	49 Museum Street, WC1A 1LY	Bloomsbury	51.51744	-0.12505		Diner food.
 w555003256	R	Chang's Hot Pot	Chinese	Coptic Street, WC1A 1NH	Bloomsbury	51.51722	-0.12614		Chinese cuisine.
@@ -11363,7 +11363,7 @@ w555832955	R	Tas Restaurant	Other	22 Bloomsbury Street, WC1B 3QJ	Bloomsbury	51.5
 w555937241	P	The Bell		59 Bell Green, SE26 5SJ	Perry Vale	51.42908	-0.03681		Pub serving beer, wine and spirits.
 w555986366	P	Collier Row & Havering Royal British Legion		120 Collier Row Lane, RM5 3DT	Collier Row	51.59124	0.16673		Pub serving beer, wine and spirits.
 w556482994	R	The Yellow House	Pizza	126 Lower Road, SE16 2UE	Rotherhithe	51.49371	-0.04864		Italian cuisine and pizza.
-w556871900	P	Good Intent		South End Road, RM12 5NU	Elm Park	51.54062	0.20290	O	Pub serving beer, wine and spirits. Outdoor seating.
+w556871900	P	Good Intent		South End Road, RM12 5NU	Elm Park	51.54062	0.20290	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w558371976	B	Hammerton Brewery		149 Roman Way Industrial Estate, Roman Way, N7 8XH	Barnsbury	51.54301	-0.11525	CB	Bar serving cocktails and craft beer.
 w558503738	R	Lao Café	Other	60 Chandos Place, WC2N 4HG	Covent Garden	51.51012	-0.12503		Café food.
 w558503742	P	The Harp		47 Chandos Place, WC2N 4HS	Covent Garden	51.50971	-0.12595	D	Pub serving real ales, wine and spirits, plus pub food.
@@ -11374,7 +11374,7 @@ w558928354	R	Honest Burgers	Burgers & chicken	33 Southampton Street, WC2E 7HE	Co
 w558928361	R	Rules	Other	34-35 Maiden Lane, WC2E 7LB	Covent Garden	51.51082	-0.12319		London's oldest restaurant, in Covent Garden: game from its own estate, pies and puddings, with a cocktail bar upstairs.
 w558928362	R	Franco Manca	Pizza	39 Maiden Lane, WC2E 7LJ	Covent Garden	51.51094	-0.12279	O	Pizza, with vegan options. Takeaway available. Outdoor seating.
 w558928372	R	Sticks'n'Sushi	Japanese	11 Henrietta Street, WC2E 8PY	Covent Garden	51.51089	-0.12342	Y	Sushi.
-w559103590	P	Golden Lion		51 Dean Street, W1D 5BH	Soho	51.51254	-0.13155		Pub serving beer, wine and spirits.
+w559103590	P	Golden Lion		51 Dean Street, W1D 5BH	Soho	51.51254	-0.13155	S	Pub serving beer, wine and spirits.
 w559282490	P	The Coal Hole		91-92 Strand, WC2R 0DW	Covent Garden	51.51033	-0.12120		Pub serving real ales, wine and spirits, plus pub food.
 w559572243	P	The Railway Hotel		Station Lane, RM12 6SB	Hornchurch	51.55471	0.21915	O	Pub serving beer, wine and spirits. Outdoor seating.
 w559946386	R	Royal India	Indian	3-7 Endell Street, WC2H 9BD	Covent Garden	51.51384	-0.12382		Indian cuisine.
@@ -11432,7 +11432,7 @@ w579389935	P	The Sun of Camberwell		61-63 Coldharbour Lane, SE5 9NS	Camberwell	5
 w579391170	R	Bistro 267	Other	267 Kilburn High Road, NW6 7JR	Kilburn	51.54329	-0.20000		Bistro dishes.
 w579402933	P	Sir Colin Campbell		264-266 Kilburn High Road, NW6 2BY	Kilburn	51.54345	-0.19951		Pub serving beer, wine and spirits.
 w582343813	P	Back House and Harrow		167-169 Rushey Green, SE6 4BD	Catford	51.44518	-0.01949	O	Pub serving beer, wine and spirits. Outdoor seating.
-w582966821	P	The Minories		64-73 Minories, EC3N 1JL	Whitechapel	51.51085	-0.07477	O	Pub serving beer, wine and spirits, plus regional dishes. Outdoor seating.
+w582966821	P	The Minories		64-73 Minories, EC3N 1JL	Whitechapel	51.51085	-0.07477	OS	Pub serving beer, wine and spirits, plus regional dishes. Outdoor seating.
 w583053300	P	The Bricklayers Arms		1 Hamilton Road, SE27 9RZ	West Norwood	51.43140	-0.09213		Pub serving beer, wine and spirits.
 w583080639	R	Kolamba	Sri Lankan	21 Kingly Street, W1B 5QA	Soho	51.51304	-0.13956	OV	Sri Lankan cuisine. Outdoor seating.
 w583476488	R	Bombay Central	Indian	328 High Road, HA3 6HS	Harrow Weald	51.60448	-0.33945	O	Indian cuisine, with vegan options and gluten-free options. Outdoor seating.
@@ -11452,7 +11452,7 @@ w586085728	R	Cafe Masala	Other	113 Kew Road, TW9 2PN	Richmond	51.46547	-0.29948	
 w586085730	R	Mignonette	French	109 Kew Road, TW9 2PN	Richmond	51.46538	-0.29952		Homely French bistro in Kew with hearty, uncomplicated dishes.
 w586086746	P	The Crown		128 Lower Mortlake Road, TW9 2JZ	North Sheen	51.46626	-0.29189		Pub serving beer, wine and spirits.
 w586106991	R	Nando's	Burgers & chicken	HA4 0FY	Northolt	51.55943	-0.39976		Portuguese cuisine and chicken dishes.
-w586106993	P	The Middlesex Arms			Northolt	51.55732	-0.39752		Pub serving beer, wine and spirits.
+w586106993	P	The Middlesex Arms			Northolt	51.55732	-0.39752	S	Pub serving beer, wine and spirits.
 w586115157	R	Raitakrai Richmond	Other	147-149 Kew Road, TW9 2PN	Richmond	51.46644	-0.29801		Sit-down restaurant.
 w586117496	P	Venue 5		HA4 9PB	Rayners Lane	51.56893	-0.38986		Pub serving beer, wine and spirits.
 w586270061	R	Al-Amin	Indian	483 Cambridge Heath Road, E2 9BU	Bethnal Green	51.53293	-0.05742		Indian cuisine.
@@ -11536,7 +11536,7 @@ w601291041	P	The Lauriston		162 Victoria Park Road, E9 7JN	Hackney	51.53786	-0.0
 w601823724	P	The Hawke		233-235 Victoria Park Road, E9 7HD	Hackney	51.53842	-0.04396	O	Pub serving beer, wine and spirits. Outdoor seating.
 w601823725	R	Lavang Spice	Indian	231 Victoria Park Road, E9 7HD	Hackney	51.53841	-0.04406		Indian cuisine.
 w602121150	R	Cardamom Restaurant and Sports Lounge	Other		Belmont	51.60178	-0.31777	O	Restaurant and bar. Outdoor seating.
-w603491262	P	Adam & Eve		81 Petty France, SW1H 9EX	Victoria	51.49946	-0.13562		Pub serving beer, wine and spirits.
+w603491262	P	Adam & Eve		81 Petty France, SW1H 9EX	Victoria	51.49946	-0.13562	S	Pub serving beer, wine and spirits.
 w603966828	B	Marrion's Bar		177 Morning Lane	Hackney	51.54690	-0.04805	CD	Bar serving cocktails and other drinks, plus bar food.
 w603966829	B	The Glove That Fits	Drinks	179 Morning Lane, E9 6LH	Hackney	51.54692	-0.04799	N	Hackney pub and bar with cocktails, beer and DJs late into the night.
 w604406098	R	Dalla	Italian	120 Morning Lane, E9 6LH	Hackney	51.54697	-0.04947	O	Hackney restaurant with a seasonal menu.
@@ -11588,7 +11588,7 @@ w620319793	R	Fish! Kitchen	Seafood	58 Coombe Road, KT2 7AF	Norbiton	51.41241	-0.
 w620486357	P	Botanist on the Green		3-5 Kew Road, TW9 3AA	Kew	51.48293	-0.28701	OQ	Pub serving real ales, wine and spirits, plus gastropub dishes. Outdoor seating.
 w621622012	P	The Prince Edward		73 Prince's Square	Bayswater	51.51294	-0.19353		Pub serving beer, wine and spirits.
 w622443874	R	Island Vibez Kitchen	Caribbean	Gerry Raffles Square, E15 1BN	Stratford	51.54247	0.00070	O	Caribbean cuisine. Outdoor seating.
-w623115300	P	The Whittington		HA5 5JS	Pinner	51.58623	-0.38117		Pub serving beer, wine and spirits.
+w623115300	P	The Whittington		HA5 5JS	Pinner	51.58623	-0.38117	S	Pub serving beer, wine and spirits.
 w624220330	R	al Zayt	Middle Eastern	38 West Ham Lane, E15 4PT	Stratford	51.53856	0.00480		Arabic cuisine.
 w624223840	R	River Side East	Other	5 Thornton Street, E20 2AD	Stratford	51.53854	-0.01219	O	Sit-down restaurant. Outdoor seating.
 w624517498	B	La Camionera		243 Well Street	Hackney	51.54446	-0.04691	CO	Bar serving cocktails and other drinks, plus coffee and light bites.

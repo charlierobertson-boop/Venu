@@ -7843,7 +7843,7 @@ w237306742	https://www.harvester.co.uk/restaurants/london/thefalconeltham/tableb
 w241987368		https://www.livermores.co.uk/
 w258491866		http://www.theanchorbexley.co.uk/
 w258498191		https://www.greatukpubs.co.uk/george-staples-sidcup
-w258498192	https://www.greeneking.co.uk/pubs/kent/jolly-fenman/book	https://www.greeneking.co.uk/pubs/kent/jolly-fenman
+w258498192	https://www.flaminggrillpubs.co.uk/pubs/kent/jolly-fenman/book	https://www.greeneking.co.uk/pubs/kent/jolly-fenman
 w264155174		https://www.sidcupplacepubsidcup.co.uk/
 w278984076			+44 1322 408883
 w313766975			+44 20 8507 9967
@@ -7884,7 +7884,7 @@ w532568623		https://www.crafted-social.co.uk/hill-top-tap-sidcup
 w532571736		https://catch.cafe/
 w533222126			+44 20 8309 6323
 w534943224		https://www.nandos.co.uk/restaurants/crayford
-w556871900	https://www.greeneking.co.uk/pubs/essex/good-intent/book	https://www.greeneking.co.uk/pubs/essex/good-intent	+44 1708 554 644
+w556871900	https://www.flaminggrillpubs.co.uk/pubs/essex/good-intent/book	https://www.greeneking.co.uk/pubs/essex/good-intent	+44 1708 554 644
 w559572243	https://www.emberinns.co.uk/nationalsearch/london/the-railway-hotel-hornchurch/tablebooking	https://www.emberinns.co.uk/nationalsearch/london/the-railway-hotel-hornchurch
 w638519661	https://www.harvester.co.uk/restaurants/southeast/thehorseandgroomsidcup/tablebooking	https://www.harvester.co.uk/restaurants/southeast/thehorseandgroomsidcup
 w676769826		https://www.thelightermanbarking.co.uk	+44 20 3802 4864
@@ -8069,7 +8069,7 @@ w609888802			+44 20 8428 9973
 w609888842			+44 20 8428 0079
 w609888849		https://donatheresa.com/	+44 20 8421 5550
 w609888864			+44 20 8421 6577
-w623115300	https://www.greeneking.co.uk/pubs/middlesex/whittington/book	https://www.greeneking.co.uk/pubs/middlesex/whittington
+w623115300	https://www.flaminggrillpubs.co.uk/pubs/middlesex/whittington/book	https://www.greeneking.co.uk/pubs/middlesex/whittington
 w628144636		http://www.izgara.uk	+44 20 8421 1525
 w628144637			+44 20 8421 6821
 w651500609	https://www.millerandcarter.co.uk/restaurants/london/millerandcarterruislip/tablebooking	https://www.millerandcarter.co.uk/restaurants/london/millerandcarterruislip	+44 1895 635318
