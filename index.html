@@ -116,7 +116,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
   <p class="lede">Search, or tap what you're after, and we'll show the places in <span class="an">Fulham</span> that fit.</p>
 </header>
 <section class="wrap fx" aria-label="Filters">
-  <div class="fsearch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="fq" placeholder="Search by name, street or food, e.g. pizza" aria-label="Search places" autocomplete="off"></div>
+  <div class="fsearch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="fq" placeholder="Search by name, e.g. Dishoom" aria-label="Search places by name" autocomplete="off"></div>
   <div id="fgroups"></div>
   <div class="fbar"><span id="fcount" role="status"></span><label>Order <select id="fsort"><option value="near">Nearest first</option><option value="pick">Recommended first</option><option value="az">A to Z</option></select></label><span id="fnearmsg" class="meta" style="flex-basis:100%;font-size:14px;color:var(--mute)"></span><button type="button" class="btn ghost" id="fclear">Clear all</button></div>
 </section>
@@ -1170,7 +1170,16 @@ const FG=[
 let FST={};try{const x=JSON.parse(localStorage.getItem("fp5f")||"{}");FG.forEach(g=>{FST[g.id]=new Set(Array.isArray(x[g.id])?x[g.id].filter(v=>typeof v==="string"):[])})}catch(e){FG.forEach(g=>FST[g.id]=new Set())}
 let FSORT="near",FPOS=null,FGEO=0;const FOPEN=new Set(["type","occ","cuis"]);
 let FQ="",FLIM=40;
-const fqm=d=>{if(!FQ)return true;const h=(d.n+" "+(d.a||"")+" "+(d.c||"")+" "+CUIS(d)+" "+(d.note||"")).toLowerCase();return FQ.split(/\s+/).every(w=>h.includes(w))};
+const NRM=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’'`]/g,"").replace(/&/g," and ").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+const LEV=(a,b,max)=>{if(Math.abs(a.length-b.length)>max)return max+1;let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];let lo=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<lo)lo=c[j]}if(lo>max)return max+1;p=c}return p[b.length]};
+// Name search: 0 exact, 1 starts with, 2 a word starts with, 3 contains, 4-5 close spelling; -1 no match
+let NSQ=null,NSC=new Map();
+function nscore(d){if(!FQ)return 0;if(NSQ!==FQ){NSQ=FQ;NSC=new Map()}if(NSC.has(d.key))return NSC.get(d.key);
+  const q=NRM(FQ),n=NRM(d.n),n2=n.replace(/^the /,"");let r=-1;
+  if(!q)r=0;else if(n===q||n2===q)r=0;else if(n.startsWith(q)||n2.startsWith(q))r=1;else if((" "+n).includes(" "+q))r=2;else if(n.includes(q)||n.replace(/ /g,"").includes(q.replace(/ /g,"")))r=3;
+  else if(q.length>=3){const mx=q.length>=7?2:1,W=n.split(" ");const pre=LEV(q,n2.slice(0,q.length),mx);if(pre<=mx)r=3+pre;else{for(let i=0;i<W.length&&r<0;i++){const w=W.slice(i).join(" ").slice(0,q.length);const e=LEV(q,w,mx);if(e<=mx)r=4+e}}}
+  NSC.set(d.key,r);return r}
+const fqm=d=>!FQ||nscore(d)>=0;
 const fmatch=(d,skip)=>fqm(d)&&FG.every(g=>g.id===skip||!FST[g.id].size||g.get(d).some(v=>FST[g.id].has(v)));
 // One chip panel for Find a place, Recommended and the Map: same groups, same order, same counting, same behaviour.
 const GOPEN={g:new Set(),rg:new Set(),mg:new Set()};
@@ -1185,7 +1194,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;if(FSORT==="near"&&!FPOS&&!FGEO){FGEO=1;if(navigator.geolocation){navigator.geolocation.getCurrentPosition(p=>{FPOS=[p.coords.latitude,p.coords.longitude];FGEO=2;ffind()},()=>{FGEO=3;ffind()},{timeout:10000,maximumAge:300000})}else FGEO=3}
   const nm=$("fnearmsg");if(nm)nm.textContent=FSORT!=="near"?"":FPOS?"Nearest to you first.":FGEO===3?"We couldn't get your location, so recommended places come first, A to Z.":"Finding your location to show the nearest places first…";
   const FD=new Map();if(FSORT==="near"&&FPOS)L.forEach(d=>{const ll=LLK[d.key]||d.ll;FD.set(d.key,ll?miles(FPOS,ll):Infinity)});
-  if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
+  if(FQ&&L.some(d=>nscore(d)<=3))L=L.filter(d=>nscore(d)<=3);if(FQ)L.sort((a,b)=>nscore(a)-nscore(b)||(FPOS&&FSORT==="near"?FD.get(a.key)-FD.get(b.key):0)||AZ(a.n,b.n));else if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
   $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venus`;
   $("fclear").hidden=!any;
