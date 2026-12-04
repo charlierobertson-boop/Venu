@@ -1011,16 +1011,18 @@ ${(()=>{const e=d||XTRA.find(x=>x.key===p.key);return `${d&&PRICE(d)?`<div class
 }
 // Restaurant websites that Claude has confirmed. Places not listed get a search link instead.
 const SITE={"o_345388":"https://cocktavern.co.uk","o_344960":"https://www.thegoldenlionfulham.co.uk","o_1513034":"https://abugida.co.uk","o_1055879":"https://www.thelittlebluedoor.co.uk","h_koji":"https://www.koji.restaurant","o_1823929":"https://www.jdwetherspoon.com/?p=20568","o_346001":"https://manukakitchen.com"};
+let BOOK={};const BOOKABLE=d=>{const t=TYPEOF(d);return t==="Restaurant"||t==="Pub"||t==="Bar"};
+fetch("book.txt").then(r=>r.ok?r.text():"").then(t=>{for(const l of t.split("\n")){const p=l.split("\t");if(p.length>1)BOOK[p[0]]=p.slice(1)}if(detKey&&$("det").open)openDet(detKey)}).catch(()=>{});
 const VLBL={8:"Exceptional",7:"Worth a visit",6:"Decent",5:"Not so much"};
 function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key);if(!d)return;
   const q=encodeURIComponent(d.n+" "+(d.a||"")+" London");
-  const site=SITE[key]||d.site;const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
+  const BI=BOOK[key]||BOOK[key.replace(/^l_/,"")]||[],bk=BI[0]||"",web=BI[1]||SITE[key]||d.site||"",tel=BI[2]||"";const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
   const cr=CRIT[key]||[];const vib=[...VIBES_OF(d),...(EXTRAS(d).includes("Outdoor seating")?["Outdoor seating"]:[])];
   $("detb").innerHTML=`<h2 id="detn">${esc(d.n)}</h2>
 <p class="meta">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(d.a||"Fulham")}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}</p>${OCCS(d).length?`<div class="tags">${OCCS(d).map(o=>`<span>${esc(o)}</span>`).join("")}</div>`:""}
 ${""}
 ${d.basic?"":`<div class="big"><div><b>${PRICE(d)}</b><span>price level${d.chk?" · checked on the menu ✓":" · estimate"}</span></div></div>`}
-<div class="acts">${site?`<a class="pri" href="${site}" target="_blank" rel="noopener">Visit website ↗</a>`:`<a class="pri" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Find website ↗</a>`}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a></div>
+<div class="acts">${bk?`<a class="pri" href="${esc(bk)}" target="_blank" rel="noopener">Book a table ↗</a>`:""}${web?`<a${bk?"":` class="pri"`} href="${esc(web)}" target="_blank" rel="noopener">${bk||!BOOKABLE(d)?"Website":"Book via website"} ↗</a>`:`<a${bk?"":` class="pri"`} href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Find website ↗</a>`}${tel?`<a href="tel:${esc(tel.replace(/[^+\d]/g,""))}">Call ${esc(tel)}</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a></div>
 ${NOTE(d)?`<h3>About</h3><p>${esc(NOTE(d))}</p>`:""}
 ${d.dn?`<p><b>Drinks:</b> ${esc(d.dn)}</p>`:""}
 ${vib.length?`<h3>Vibe</h3><div class="tags">${vib.map(v=>`<span>${esc(v)}</span>`).join("")}</div>`:""}
@@ -1143,6 +1145,7 @@ const KIND_SET={
  "Beer garden":["o_345236","x_the-crabtree"],
  "Gastropub":["h_harwood-arms"]};
 const KIND_L=["Restaurant","Pub","Gastropub","Cocktail bar","Wine bar","Rooftop bar","Beer garden","Taproom & brewery","Hotel bar & restaurant","Food hall & market","Late-night & dancing","Café & coffee shop"];
+const AZK=n=>(n||"").replace(/^[^\p{L}\p{N}]+/u,""),AZD=n=>/^\p{L}/u.test(AZK(n))?0:1,AZ=(a,b)=>AZD(a)-AZD(b)||AZK(a).localeCompare(AZK(b),"en",{sensitivity:"base"});
 function KINDS(d){const t=TYPEOF(d),o=[];
   if(t==="Restaurant")o.push("Restaurant");if(t==="Pub")o.push("Pub");if(t==="Café")o.push("Café & coffee shop");
   for(const k in KIND_SET)if(KIND_SET[k].includes(d.key))o.push(k);
@@ -1171,7 +1174,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   box.innerHTML=chipsHTML(FST,POOL(),fmatch,"g");$("fgo").textContent=`Show ${POOL().filter(d=>fmatch(d)).length} places ↓`;
   const q=d=>d.basic?-1:((d.F||0)+(d.A||0)+(d.S||0))/3;
   let L=POOL().filter(d=>fmatch(d));
-  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>a.n.localeCompare(b.n):(a,b)=>ro(a)-ro(b)||a.n.localeCompare(b.n));
+  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>ro(a)-ro(b)||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
   $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length} places`;
   $("fclear").hidden=!any;
@@ -1236,7 +1239,7 @@ function recs(){const box=$("reclist");if(!box)return;mdraw();
   const own=false,add=$("recadd");add.hidden=true;
   if(own&&!add.dataset.on){add.dataset.on=1;add.innerHTML=`<details class="star" open><summary>Choose your recommendations</summary><p class="meta">Tap the star next to each place you recommend. Starred places appear below, in the order you star them.</p><input type="search" id="starq" placeholder="Search by name" aria-label="Search places to star" autocomplete="off"><div id="starlist"></div></details>`}
   if(own){const have=new Set(RECS.map(r=>r.k)),q=($("starq").value||"").trim().toLowerCase();
-    const P=POOL().slice().sort((a,b)=>a.n.localeCompare(b.n)).filter(d=>!q||(d.n+" "+(d.a||"")).toLowerCase().includes(q));
+    const P=POOL().slice().sort((a,b)=>AZ(a.n,b.n)).filter(d=>!q||(d.n+" "+(d.a||"")).toLowerCase().includes(q));
     $("starlist").innerHTML=P.slice(0,100).map(d=>{const on=have.has(d.key);return `<div class="sr2"><button type="button" class="sbtn${on?" on":""}" data-star="${esc(d.key)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} Recommended: ${esc(d.n)}">${on?"★":"☆"}</button><span><b>${esc(d.n)}</b><span class="meta"> · ${esc(TYPEOF(d))} · ${esc(CUIS(d))}</span></span></div>`}).join("")+(P.length>100?`<p class="meta">Showing 100 of ${P.length}. Type a name or area to find the rest.</p>`:"")||`<p class="meta">No places match.</p>`;
     $("recmsg2")&&($("recmsg2").textContent=recMsg)}
   const byK=new Map(POOL().map(d=>[d.key,d]));
@@ -1252,7 +1255,7 @@ function recs(){const box=$("reclist");if(!box)return;mdraw();
   $("rchips").innerHTML=chipsHTML(RST,ALLR.map(x=>x.d),rmatch,"rg");
   const L=ALLR.filter(x=>rmatch(x.d));
   // A to Z until a filter, search or location is used; then the recommended order (or distance, with an address)
-  if(!NEAR&&!(rq||ra||FG.some(g=>RST[g.id].size))){const nm=x=>x.d.n.replace(/^the /i,"");L.sort((a,b)=>(/^\d/.test(nm(a))-/^\d/.test(nm(b)))||nm(a).localeCompare(nm(b)))}
+  if(!NEAR&&!(rq||ra||FG.some(g=>RST[g.id].size))){const nm=x=>AZK(x.d.n).replace(/^the /i,"");L.sort((a,b)=>AZ(nm(a),nm(b)))}
   if(NEAR){const o=[NEAR.la,NEAR.lo];L.forEach(x=>{const ll=LLK[x.d.key]||x.d.ll;x.mi2=ll?miles(o,ll):Infinity});L.sort((a,b)=>a.mi2-b.mi2);
     $("rnearmsg").innerHTML=`Sorted by distance from <b>${esc(NEAR.label)}</b>${NEAR.warn?` · ${esc(NEAR.warn)}`:""} · <button type="button" class="linkbtn" id="rnearclear">Clear</button>`}
   const any=rq||ra||FG.some(g=>RST[g.id].size);
