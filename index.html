@@ -1122,9 +1122,9 @@ function CUIS(d){if(CUIS_X[d.key])return CUIS_X[d.key];const t=TYPEOF(d);
   else if(t==="Bar"&&!d.cu)src=inner&&!/brunch/i.test(inner)?inner.toLowerCase():"bar";
   for(const[r,n]of CUIS_R)if(r.test(src))return n;
   return d.cu||d.c||"Other"}
-const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing","Tasting menu","Private dining","Outdoor seating","Dog-friendly"];
+const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing","Outdoor seating","Dog-friendly"];
 const OCC_X={};
-const OCC_FL={A:"Afternoon tea",H:"Brunch",Y:"Bottomless brunch",M:"Breakfast meeting",K:"Coffee & work",L:"Live music",F:"Late-night food",Z:"Tasting menu",V:"Private dining",D:"Dog-friendly"};
+const OCC_FL={A:"Afternoon tea",H:"Brunch",Y:"Bottomless brunch",M:"Breakfast meeting",K:"Coffee & work",L:"Live music",F:"Late-night food",D:"Dog-friendly"};
 function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE[d.key]||"",t=TYPEOF(d),o=[];
   if(NIGHT[d.key])o.push("Night out & dancing");
   // Cocktails: places whose description or drinks note mentions cocktails, plus cocktail bars we know serve them
@@ -1139,7 +1139,7 @@ function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE
   if(t!=="Café"&&(/sunday roast|sunday lunch|carvery|roast dinner/i.test(n)||(/\broasts\b/i.test(n)&&(t==="Pub"||/british|gastro-?pub/i.test(n)))))o.push("Sunday roast");
   if(/quick|\bfast\b|café|cafe|takeaway|chain|street food|noodle|chippy|counter service|burger|poke|falafel|empanada/i.test(n)||PRICE(d)==="Very cheap"||d.cu==="Burgers & chicken")o.push("Quick bite");
   if(t==="Pub"||t==="Bar"||(t==="Restaurant"&&/cocktail|wine bar|beers?|\bales?\b|craft beer/i.test(n)))o.push("Drinks");
-  if(!d.basic&&/tasting menu/i.test(n))o.push("Tasting menu");if(!d.basic&&/private (dining|room)/i.test(n))o.push("Private dining");
+  
   if(V.includes("O")||d.out)o.push("Outdoor seating");
   if(d.occ)d.occ.forEach(x=>{if(!o.includes(x))o.push(x)});
   return[...new Set(o)]}
