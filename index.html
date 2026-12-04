@@ -108,6 +108,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
     <a href="#recommended" data-tab="recommended"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.6l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Recommended</a>
     <a href="#map" data-tab="map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15s-5-4.6-5-8.5a5 5 0 0 1 10 0C13 10.4 8 15 8 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="6.5" r="1.8" fill="currentColor"/></svg>Map</a>
     <a href="#places" data-tab="places"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>All places</a>
+    <a href="#favourites" data-tab="favourites"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14s-5.5-3.4-5.5-7.6A3 3 0 0 1 8 4.6a3 3 0 0 1 5.5 1.8C13.5 10.6 8 14 8 14z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>My favourites</a>
   </div>
 </div></nav>
 <div id="v-find" class="view">
@@ -345,6 +346,14 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
 .foot p,.foot ul{margin:0 0 8px;color:var(--mute)}
 .foot ul{padding-left:18px}
 </style>
+<div id="v-favourites" class="view" hidden>
+<header class="wrap head">
+  <h1>My favourites</h1>
+  <p class="lede">Tap the heart on any place to save it here.</p>
+  <p class="meta" id="favnote" style="color:var(--mute);font-size:14px"></p>
+</header>
+<section class="wrap" aria-label="My favourite places"><div id="favlist"></div></section>
+</div>
 <footer class="wrap foot">
   <div><h3>How the list is put together</h3>
     <p>Restaurants, pubs, bars and clubs across London. Descriptions, vibes and occasions come from what critics, guides and diners say about each place. </p></div>
@@ -836,12 +845,13 @@ function picks(){
   const L=ALL.slice().sort((a,b)=>(!!a.db-!!b.db)||b.pscore-a.pscore||a.cost-b.cost);$("pkn").textContent=L.length;
   $("picks").innerHTML=L.length?L.map((d,k)=>`<div class="pk"><div class="rk">${k+1}</div><div><b><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button></b> <span class="vd ${VERDICT(d.pscore/10)[1]}">${VERDICT(d.pscore/10)[0]}</span><br><span>${esc(d.c)} · ${PRICE(d)}${d.db?` · <b style="color:var(--claret)">Deal-breaker: ${d.db}</b>`:""}</span></div><div class="sc"><b>${fmt(d.pscore)}</b><span> /10 for you</span></div></div>`).join(""):`<div class="empty">Nothing rated within £${st.b} a head. Try raising your budget.</div>`;
 }
-const VIEWS=["find","recommended","map","places"];
+const VIEWS=["find","recommended","map","places","favourites"];
 ["ranking","customise","graph"].forEach(n=>{const e=$("v-"+n);if(e)e.hidden=true});
 function showView(){
   const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"find";
   VIEWS.forEach(n=>{$("v-"+n).hidden=n!==v;const a=document.querySelector(`.tabs a[data-tab="${n}"]`);if(a){if(n===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}});
   if(v==="map")mdraw();
+  if(v==="favourites")favRender();
 }
 window.addEventListener("hashchange",()=>{showView();window.scrollTo(0,0)});
 
@@ -1026,7 +1036,7 @@ function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key
   const q=encodeURIComponent(d.n+" "+(d.a||"")+" London");
   const BI=BOOK[key]||BOOK[key.replace(/^l_/,"")]||[],bk=BI[0]||"",web=BI[1]==="-"?"":(BI[1]||SITE[key]||d.site||""),tel=BI[2]||"",tk=BI[3]||"";const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
   const cr=CRIT[key]||[];const vib=[...VIBES_OF(d),...(EXTRAS(d).includes("Outdoor seating")?["Outdoor seating"]:[])];
-  $("detb").innerHTML=`<h2 id="detn">${esc(d.n)}</h2>
+  $("detb").innerHTML=`<h2 id="detn">${esc(d.n)}</h2>${favBtn(key,1)}
 <p class="meta">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(d.a||"Fulham")}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}</p>${OCCS(d).length?`<div class="tags">${OCCS(d).map(o=>`<span>${esc(o)}</span>`).join("")}</div>`:""}
 ${""}
 ${d.basic?"":`<div class="big"><div><b>${PRICE(d)}</b><span>price level${d.chk?" · checked on the menu ✓":" · estimate"}</span></div></div>`}
@@ -1111,6 +1121,7 @@ const NIGHT={"x_kona-kai":"Dance floor, open until about 2:30am at weekends","o_
 CLUBK.forEach(k=>{if(!NIGHT[k])NIGHT[k]="Club night venue"});
 
 
+function AREA_NAME(d){return d.ar||(String(d.key).startsWith("l_")?"London":"Fulham")}
 function AREA_OF(d){const ll=LLK[d.key];if(!ll)return "";let best="",bd=1e9;STATIONS.forEach(([n,la,lo])=>{const dx=(ll[1]-lo)*69,dy=(ll[0]-la)*111;const k=Math.hypot(dx,dy);if(k<bd){bd=k;best=n}});return bd<1.3?best:""}
 function TYPEOF(d){if(d.basic)return d.t;const c=(d.c||"").toLowerCase();if(/pub/.test(c))return"Pub";if(/\bbar\b|games bar|sports bar/.test(c))return"Bar";return"Restaurant"}
 const CUIS_X={"x_chango-empanadas":"Argentinian","x_miski":"Latin American","x_honi-poke":"Hawaiian poke"};
@@ -1201,17 +1212,37 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   if(!L.length){$("flist").innerHTML=`<div class="empty">Nothing fits all of that. Try ${FQ?"a different search":""}${FQ&&FG.some(g=>FST[g.id].size)?" or ":""}${FG.some(g=>FST[g.id].size)?"removing one of your choices: "+FG.flatMap(g=>[...FST[g.id]]).map(esc).join(", "):""}.</div>`;return}
   const more=L.length-FLIM;
   $("flist").innerHTML=L.slice(0,FLIM).map(d=>{const fits=FG.flatMap(g=>[...FST[g.id]].filter(v=>g.get(d).includes(v)));const S=revSummary(d.key);const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);
-    return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}</div>
-<div class="fm">${esc(TYPEOF(d))}${NIGHT[d.key]?" · late-night":""} · ${esc(CUIS(d))}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}${FD.has(d.key)&&FD.get(d.key)<Infinity?` · <span class="dist">${FD.get(d.key)<0.1?"under 0.1":FD.get(d.key).toFixed(1)} mi</span>`:""}</div>
+    return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
+<div class="fm">${esc(TYPEOF(d))}${NIGHT[d.key]?" · late-night":""} · ${esc(CUIS(d))} · ${esc(AREA_NAME(d))}${FD.has(d.key)&&FD.get(d.key)<Infinity?` · <span class="dist">${FD.get(d.key)<0.1?"under 0.1":FD.get(d.key).toFixed(1)} mi</span>`:""}</div>
 ${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
 ${NIGHT[d.key]?`<p class="fw">${esc(NIGHT[d.key])}</p>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${fits.length?`<div class="fw">Fits: ${fits.map(esc).join(" · ")}</div>`:""}</article>`}).join("")+(more>0?`<button class="btn ghost showmore" type="button" data-fmore>Show ${Math.min(40,more)} more (${more} left)</button>`:"")}
 $("fgroups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;FLIM=40;const S=FST[b.dataset.g];const o=b.dataset.o;S.has(o)?S.delete(o):S.add(o);fsave();ffind()});
 chipToggle($("fgroups"),"g");
+
+// ---------- favourites ----------
+var FAV=[];try{const x=JSON.parse(localStorage.getItem("venu-favs")||"[]");if(Array.isArray(x))FAV=x.filter(v=>typeof v==="string").slice(0,2000)}catch(e){}
+var favDb=null;
+function favSave(){try{localStorage.setItem("venu-favs",JSON.stringify(FAV))}catch(e){}if(favDb){favDb.set({items:FAV.slice(0,2000),updated:new Date().toISOString()}).catch(()=>{})}}
+function isFav(k){return (FAV||[]).includes(k)}
+function favBtn(k,big){const on=isFav(k);return `<button type="button" class="fav${big?" big":""}${on?" on":""}" data-fav="${esc(k)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} my favourites" title="${on?"Remove from":"Add to"} my favourites">${on?"♥":"♡"}${big?(on?" Saved":" Save"):""}</button>`}
+function favToggle(k){FAV=isFav(k)?FAV.filter(x=>x!==k):[k,...FAV];favSave();document.querySelectorAll(`[data-fav="${CSS.escape(k)}"]`).forEach(b=>{const t=document.createElement("div");t.innerHTML=favBtn(k,b.classList.contains("big"));b.replaceWith(t.firstChild)});favCount();if(!$("v-favourites").hidden)favRender()}
+function favClick(e){const b=e.target.closest("[data-fav]");if(!b)return false;e.preventDefault();e.stopPropagation();favToggle(b.dataset.fav);return true}
+function favCount(){const a=document.querySelector('.tabs a[data-tab="favourites"]');if(!a)return;let c=a.querySelector(".fcnt");if(!c){c=document.createElement("span");c.className="fcnt";a.appendChild(c)}c.textContent=FAV.length?String(FAV.length):""}
+function favFind(k){return (typeof ALL!=="undefined"&&ALL.find(x=>x.key===k))||(typeof XTRA!=="undefined"&&XTRA.find(x=>x.key===k))||null}
+function favRender(){const el=$("favlist");if(!el)return;
+  $("favnote").textContent=favDb?"Saved to your account, so they follow you to any device you're signed in on.":"Saved on this device.";
+  const L=FAV.map(favFind).filter(Boolean);
+  if(!L.length){el.innerHTML=`<div class="empty">No favourites yet. Tap ♡ on any place in <a href="#find">Find a place</a>, <a href="#recommended">Recommended</a> or its details to save it here.</div>`;return}
+  el.innerHTML=L.map(d=>{const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
+<div class="fm">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(AREA_NAME(d))}</div>${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}</article>`}).join("")}
+$("favlist").addEventListener("click",e=>{if(favClick(e))return;if(e.target.closest("a"))return;const c=e.target.closest(".fc");if(c)openDet(c.dataset.k)});
+$("detb").addEventListener("click",e=>{favClick(e)});
+favCount();
 $("fgo").addEventListener("click",()=>$("flist").scrollIntoView({behavior:"smooth",block:"start"}));
 $("fclear").addEventListener("click",()=>{FLIM=40;FG.forEach(g=>FST[g.id].clear());FQ="";$("fq").value="";fsave();ffind()});
 $("fq").addEventListener("input",e=>{FLIM=40;FQ=e.target.value.trim().toLowerCase();ffind()});
 $("fsort").addEventListener("change",e=>{FSORT=e.target.value;ffind()});
-$("flist").addEventListener("click",e=>{if(e.target.closest("[data-fmore]")){FLIM+=40;ffind();return}if(e.target.closest("a"))return;const c=e.target.closest(".fc");if(c)openDet(c.dataset.k)});
+$("flist").addEventListener("click",e=>{if(favClick(e))return;if(e.target.closest("[data-fmore]")){FLIM+=40;ffind();return}if(e.target.closest("a"))return;const c=e.target.closest(".fc");if(c)openDet(c.dataset.k)});
 function fsave(){try{const o={};FG.forEach(g=>o[g.id]=[...FST[g.id]]);localStorage.setItem("fp5f",JSON.stringify(o))}catch(e){}}
 // Recommended: chosen by hand by the owner, stored at owner/recs = {items:[{k, why}]}, in the owner's order.
 // Charlie's starred picks (4 Dec 2026), built in so the list shows even before saved data loads.
@@ -1282,7 +1313,7 @@ function recs(){const box=$("reclist");if(!box)return;mdraw();
   $("rcount").innerHTML=(any?`${L.length} of ${ALLR.length} recommended places match`:`${ALLR.length} recommended places`)+(any?` · <button type="button" class="linkbtn" id="rclear">Clear filters</button>`:"");
   if(!L.length){box.innerHTML=`<div class="empty">No recommended places match. Try removing a filter.</div>`;return}
   box.innerHTML=L.slice(0,RLIM).map((x,k)=>{const{r,d,mi}=x;const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,5);
-    return `<article class="fc rc" data-k="${esc(d.key)}"><div class="rn">${k+1}</div><div><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}</span>`:""}</div>
+    return `<article class="fc rc" data-k="${esc(d.key)}"><div class="rn">${k+1}</div><div><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}</span>`:""}${favBtn(d.key)}</div>
 <div class="fm">${NEAR&&isFinite(x.mi2)?`<span class="dist">${x.mi2<0.1?"Under 0.1":x.mi2<10?x.mi2.toFixed(1):Math.round(x.mi2)} mi</span> · `:""}${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(areaOf(d))}</div>
 ${r.why?`<p class="why">“${esc(r.why)}”</p>`:""}${tags.length?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}
 <div class="racts">${own&&mi>=0?`<button type="button" class="btn ghost" data-rmv="up" data-i="${mi}"${mi?"":" disabled"} aria-label="Move up">↑</button><button type="button" class="btn ghost" data-rmv="down" data-i="${mi}"${mi===live.length-1?" disabled":""} aria-label="Move down">↓</button><button type="button" class="btn ghost" data-rmv="del" data-i="${mi}">Remove</button>`:""}</div></div></article>`}).join("")+(L.length>RLIM?`<button class="btn ghost showmore" type="button" data-rmore>Show ${Math.min(40,L.length-RLIM)} more (${L.length-RLIM} left)</button>`:"")}
@@ -1292,7 +1323,7 @@ $("rq").addEventListener("input",()=>{RLIM=40;recs()});
 $("rarea").addEventListener("change",()=>{RLIM=40;recs()});
 $("rnearmsg").addEventListener("click",e=>{if(e.target.id!=="rnearclear")return;NEAR=null;$("rnear").value="";$("rnearmsg").textContent="";recs()});
 $("rcount").addEventListener("click",e=>{if(e.target.id!=="rclear")return;FG.forEach(g=>RST[g.id].clear());$("rq").value="";$("rarea").value="";RLIM=40;recs()});
-$("reclist").addEventListener("click",e=>{if(e.target.closest("[data-rmore]")){RLIM+=40;recs();return}if(e.target.closest("a"))return;
+$("reclist").addEventListener("click",e=>{if(favClick(e))return;if(e.target.closest("[data-rmore]")){RLIM+=40;recs();return}if(e.target.closest("a"))return;
   const b=e.target.closest("[data-rmv]");if(b){const live=RECS.filter(r=>findPlace(r.k)),i=+b.dataset.i,n=live.slice();
     if(b.dataset.rmv==="del")n.splice(i,1);else{const j=b.dataset.rmv==="up"?i-1:i+1;if(j<0||j>=n.length)return;[n[i],n[j]]=[n[j],n[i]]}
     saveRecs(n);return}
@@ -1308,6 +1339,7 @@ showView();
   const db=await claude.use("db");if(!db)return;dbRef=db;
   const user=await claude.use("user");
   if(user){myId=await user.id();const c=await user.can("data.write");if(c===false)canWrite=false;if(await user.isOwner()){$("impsec").hidden=false;isOwner=true}}
+  if(myId){const fd=db.doc("favs/"+myId);fd.get().then(s=>{const x=s&&s.exists?s.data():null;const r=x&&Array.isArray(x.items)?x.items.filter(v=>typeof v==="string"):[];const m=[...FAV,...r.filter(k=>!FAV.includes(k))];FAV=m.slice(0,2000);favDb=fd;if(m.length!==r.length)favSave();else{try{localStorage.setItem("venu-favs",JSON.stringify(FAV))}catch(e){}}favCount();if(typeof ffind==="function")ffind();if(!$("v-favourites").hidden)favRender()}).catch(()=>{})}
   db.doc("owner/ratings").onSnapshot(s=>{const x=s.exists?s.data():null;OWN=x&&x.items&&typeof x.items==="object"?x.items:{};HID=x&&Array.isArray(x.hidden)?x.hidden.filter(v=>typeof v==="string").slice(0,500):[];buildAll();render()},()=>{});
   db.doc("owner/recs").onSnapshot(s=>{const x=s.exists?s.data():null;RECS=x&&Array.isArray(x.items)&&x.items.length?x.items.filter(r=>r&&typeof r.k==="string").slice(0,100).map(r=>({k:r.k.slice(0,80),why:typeof r.why==="string"?r.why.slice(0,200):""})):REC_DEFAULT.slice();recs()},()=>{});
   db.collection("paid").onSnapshot(s=>{REPORTS={};s.docs.forEach(d=>{const x=d.data();if(x&&x.reports&&typeof x.reports==="object")REPORTS[d.id]=x.reports});myReports=(myId&&REPORTS[myId])||{};render()},()=>{});
@@ -1361,6 +1393,9 @@ const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).con
 .fbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px;padding-top:12px;border-top:1px solid var(--rule)}
 .fbar #fcount{font-weight:700;font-size:18px;margin-right:auto}.fbar label{display:flex;align-items:center;gap:8px;color:var(--mute)}
 .fbar select{font:inherit;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.fav{margin-left:6px;min-width:44px;min-height:44px;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--mute);font-size:20px;line-height:1;cursor:pointer;padding:0 10px}
+.fav.on{color:#E5383B;border-color:#E5383B}.fav.big{font-size:16px;font-weight:600;margin:4px 0 8px}
+.tabs .fcnt:not(:empty){margin-left:6px;font-size:12px;font-weight:700;background:#E5383B;color:#fff;border-radius:999px;padding:0 6px}
 .fc{border-top:1px solid var(--rule);padding:16px 0;cursor:pointer}
 .fc .fh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.fc .fh .open{font-family:"DM Serif Display",Georgia,serif;font-size:24px;line-height:1.15}
 .fc .pb{margin-left:auto;font-size:13px;font-weight:600;border:1px solid var(--rule);border-radius:999px;padding:2px 10px;white-space:nowrap}
