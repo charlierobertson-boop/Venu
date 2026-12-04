@@ -1129,16 +1129,16 @@ function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE
   if(NIGHT[d.key])o.push("Night out & dancing");
   // Cocktails: places whose description or drinks note mentions cocktails, plus cocktail bars we know serve them
   if(/cocktail|margarita|negroni|martini|mixolog|spritz/i.test(n)||COCKTAIL.has(d.key))o.push("Cocktails");
-  if(V.includes("S")||/sport|screens|football|match day|cricket|rugby/i.test(n))o.push("Watch sport");
+  if(V.includes("S")||/\bsports?\b|big screens?|football|match day|cricket|rugby/i.test(n))o.push("Watch sport");
   if(V.includes("R"))o.push("Date night");
   if(V.includes("K"))o.push("Family meal");
   if(/group|sharing|feast|part(y|ies)|platter|bottomless|private room/i.test(n)||(V.includes("L")&&t!=="Restaurant"))o.push("Big group");
   if(V.includes("F")||MICH[d.key]||/occasion|celebrat|glamorous/i.test(n))o.push("Celebration");
   if(/meeting|business|set lunch|lunch set|lunch deal|quiet enough/i.test(n)||V.includes("F"))o.push("Business lunch");
   if(/brunch/i.test(n))o.push("Brunch");if(/bottomless/i.test(n))o.push("Bottomless brunch");if(/afternoon tea/i.test(n))o.push("Afternoon tea");if(/live music|\bjazz\b|\bgigs?\b|\bblues\b|live bands?|open mic|music venue/i.test(n))o.push("Live music");if(OCC_X[d.key])OCC_X[d.key].forEach(x=>{if(!o.includes(x))o.push(x)});
-  if(/roast/i.test(n))o.push("Sunday roast");
-  if(/quick|fast|café|cafe|takeaway|chain|street food|noodle|chippy|counter|burger|poke|falafel|empanada/i.test(n)||PRICE(d)==="Very cheap"||d.cu==="Burgers & chicken")o.push("Quick bite");
-  if(t==="Pub"||t==="Bar"||(t==="Restaurant"&&/cocktail|wine bar|beers?|ales?\b|craft/i.test(n)))o.push("Drinks");
+  if(t!=="Café"&&(/sunday roast|sunday lunch|carvery|roast dinner/i.test(n)||(/\broasts\b/i.test(n)&&(t==="Pub"||/british|gastro-?pub/i.test(n)))))o.push("Sunday roast");
+  if(/quick|\bfast\b|café|cafe|takeaway|chain|street food|noodle|chippy|counter service|burger|poke|falafel|empanada/i.test(n)||PRICE(d)==="Very cheap"||d.cu==="Burgers & chicken")o.push("Quick bite");
+  if(t==="Pub"||t==="Bar"||(t==="Restaurant"&&/cocktail|wine bar|beers?|\bales?\b|craft beer/i.test(n)))o.push("Drinks");
   if(!d.basic&&/tasting menu/i.test(n))o.push("Tasting menu");if(!d.basic&&/private (dining|room)/i.test(n))o.push("Private dining");
   if(V.includes("O")||d.out)o.push("Outdoor seating");
   if(d.occ)d.occ.forEach(x=>{if(!o.includes(x))o.push(x)});

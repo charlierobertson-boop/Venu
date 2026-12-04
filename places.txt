@@ -8685,10 +8685,10 @@ w112544263	P	Morpeth Arms		58 Millbank, SW1P 4RW	Millbank	51.48938	-0.12868	O	Pu
 w112560123	R	Lurra	Other	9 Seymour Place	Marylebone	51.51472	-0.16139		Basque cuisine.
 w112564606	R	Ciao Bella	Italian	86-90 Lamb's Conduit Street, WC1N 3LZ	Holborn	51.52299	-0.11898	O	Italian cuisine. Outdoor seating.
 w112564610	P	The Lamb		94 Lamb's Conduit Street, WC1N 3LZ	Holborn	51.52309	-0.11905	O	Pub serving real ales, wine and spirits, plus pub food. Outdoor seating.
-w112673208	P	The Old Swan		206 Kensington Church Street, W8 4DP	Bayswater	51.50898	-0.19500		Pub serving real ales, wine and spirits, plus pub food.
+w112673208	P	The Old Swan		206 Kensington Church Street, W8 4DP	Bayswater	51.50898	-0.19500	S	Pub serving real ales, wine and spirits, plus pub food.
 w112678856	P	The Scarsdale Tavern		23A Edwardes Square, W8 6HE	Kensington	51.49698	-0.19897		Pub serving beer, wine and spirits.
 w112682095	R	Mr Francatelli	Italian	48a Rochester Row, SW1P 1JU	Victoria	51.49473	-0.13654	O	Italian cuisine. Takeaway available. Outdoor seating.
-w113115182	P	Grafton Arms		2 Strutton Ground, SW1P 2HP	Victoria	51.49747	-0.13411		Pub serving beer, wine and spirits.
+w113115182	P	Grafton Arms		2 Strutton Ground, SW1P 2HP	Victoria	51.49747	-0.13411	S	Pub serving beer, wine and spirits.
 w115190097	P	Princess of Wales		146 Lea Bridge Road, E5 9RB	Clapton	51.56188	-0.04575	OD	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w115329752	R	The Art of Pizza	Pizza	73 Cricklewood Lane, NW2 1HR	Cricklewood	51.56072	-0.20763		Pizza. Takeaway available.
 w115478897	R	Soyo	Other		Golders Green	51.57340	-0.19964		Sit-down restaurant.
@@ -8778,19 +8778,19 @@ w123796105	P	The Roundhouse		Lodge Avenue, RM8 2HY	Becontree	51.54161	0.11332		P
 w124030215	R	Vardo	Other	9 Duke of York Square, SW3 4LY	Chelsea	51.49106	-0.16008		Sit-down restaurant.
 w124115248	R	Sunflower	Chinese	771 Becontree Avenue	Becontree Heath	51.56085	0.14682		Chinese cuisine.
 w124121752	P	The Three Travellers		Wood Lane, RM10 7DS	Becontree Heath	51.56101	0.14982		Pub serving beer, wine and spirits.
-w125751676	P	Royal George		8-14 Eversholt Street, NW1 1DG	St Pancras	51.52832	-0.13159	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+w125751676	P	Royal George		8-14 Eversholt Street, NW1 1DG	St Pancras	51.52832	-0.13159	OS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w126145232	P	The Castle			Barnsbury	51.53199	-0.10903	O	Pub serving beer, wine and spirits. Outdoor seating.
 w126219062	R	Ottolenghi	Other	34 Rosslyn Hill	Hampstead	51.55476	-0.17211	O	Middle Eastern-inspired cuisine. Outdoor seating.
 w126610382	R	Lombok	Pan-Asian	17 Half Moon Lane, SE24 9JU	Herne Hill	51.45311	-0.10016		Asian cuisine.
 w126610395	P	The Half Moon		10 Half Moon Lane, SE24 9HU	Herne Hill	51.45265	-0.10071	G	Pub serving beer, wine and spirits. Beer garden.
 w127096767	R	Venerdi	Italian	9 Chatsworth Road, E5 0LH	Homerton	51.55187	-0.04419	O	Italian cuisine, with vegetarian options. Outdoor seating.
 w128292693	P	Goat Tavern		3 Kensington High Street, W8 5NP	South Kensington	51.50209	-0.18775		Pub serving real ales, wine and spirits.
-w128292738	P	The Greyhound		1 Kensington Square, W8 5EP	Kensington	51.50109	-0.18936		Pub serving beer, wine and spirits.
+w128292738	P	The Greyhound		1 Kensington Square, W8 5EP	Kensington	51.50109	-0.18936	S	Pub serving beer, wine and spirits.
 w128419853	P	Builders Arms		1 Kensington Court Place, W8 5BJ	South Kensington	51.49943	-0.18836		Pub serving real ales, wine and spirits, plus pub food.
 w128568070	P	Marquis of Wellington		21 Druid Street	Bermondsey	51.49912	-0.07368	O	Pub serving beer, wine and spirits, plus pizza. Outdoor seating.
 w128621449	R	Siam Pinto	Thai	57 The Mall, W5 3TA	Ealing	51.51387	-0.30023		Thai cuisine.
 w129098674	P	The Wheatsheaf		2 Upper Tooting Road, SW17 7PG	Tooting	51.43571	-0.16011		Pub serving beer, wine and spirits.
-w129098686	P	The Kings Head		84 Upper Tooting Road, SW17 7PB	Tooting	51.43385	-0.16320	O	Pub serving beer, wine and spirits. Outdoor seating.
+w129098686	P	The Kings Head		84 Upper Tooting Road, SW17 7PB	Tooting	51.43385	-0.16320	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w129337401	R	Oak & Poppy	Other	48 Hampstead High Street, NW3 1NH	Hampstead	51.55506	-0.17310		Sit-down restaurant.
 w129337408	R	Shah Bagh	Indian	70 Rosslyn Hill, NW3 1ND	Hampstead	51.55528	-0.17399		Indian cuisine.
 w129805303	P	The Windsor Castle		23 Francis Street, SW1P 1DN	Victoria	51.49517	-0.13780	S	Pub serving Samuel Smith beer, wine and spirits, plus pub food. Shows live sport.
