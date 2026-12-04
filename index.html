@@ -1182,7 +1182,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   box.innerHTML=chipsHTML(FST,POOL(),fmatch,"g");$("fgo").textContent=`Show ${POOL().filter(d=>fmatch(d)).length} places ↓`;
   const q=d=>d.basic?-1:((d.F||0)+(d.A||0)+(d.S||0))/3;
   let L=POOL().filter(d=>fmatch(d));
-  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>ro(a)-ro(b)||AZ(a.n,b.n));
+  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
   $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venues`;
   $("fclear").hidden=!any;
