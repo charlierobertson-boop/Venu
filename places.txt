@@ -1303,7 +1303,7 @@ n651539992	P	The Tichenham Inn		11 Swakeleys Road, UB10 8DF	Ickenham	51.56443	-0
 n654340871	R	Cacciari's	Italian	82 Old Brompton Road, SW7 3LQ	Brompton	51.49267	-0.17743	O	Italian cuisine. Outdoor seating.
 n654577315	R	Made in Camden	Other		Chalk Farm	51.54353	-0.15224		Sit-down restaurant.
 n655168894	R	Theo's	Italian	17-19 Elephant and Castle, SE1 6TH	Elephant and Castle	51.49281	-0.10039	O	Italian cuisine. Outdoor seating.
-n655306919	R	Kulu Kulu	Japanese	76 Brewer Street, W1F 9TX	Soho	51.51098	-0.13670		Conveyor-belt sushi bar with sushi, sashimi and maki at low prices.
+n655306919	R	Kulu Kulu	Japanese	76 Brewer Street, W1F 9TX	Soho	51.51098	-0.13670		Conveyor-belt sushi bar with sushi, sashimi and maki.
 n656506624	R	Cheers Noodle	Pan-Asian	28 Tottenham Lane, N8 9DB	Crouch End	51.58122	-0.12164		Vegetarian food and noodle dishes, with vegan options and gluten-free options.
 n656954583	P	Small Beer		22 Tottenham Lane, N8 8PT	Crouch End	51.58030	-0.12312		Pub serving beer, wine and spirits.
 n658951692	B	High Water		Stoke Newington Road	Shacklewell	51.55143	-0.07524	CO	Bar serving cocktails and other drinks.
@@ -1393,7 +1393,7 @@ n691114559	R	Fusion Food House	Other	14 Riding House Street	Fitzrovia	51.51821	-
 n691632516	P	Brewmaster		37 Cranbourn Street, WC2H 7AD	Covent Garden	51.51135	-0.12806	OS	Pub serving beer, wine and spirits. Outdoor seating.
 n691635154	R	J. Sheekey	Seafood	28-34 St Martin's Court, WC2N 4AL	Covent Garden	51.51092	-0.12770		Fish dishes.
 n691636621	P	Round Table		26-27 St Martin's Court, WC2N 4AL	Covent Garden	51.51091	-0.12806		Pub serving beer, wine and spirits.
-n691719964	B	Simmons		201-203 Wardour Street, W1F 8ZH	Soho	51.51568	-0.13583	C	Kitsch cocktail bar with cheap, cheerful cocktails and late opening.
+n691719964	B	Simmons		201-203 Wardour Street, W1F 8ZH	Soho	51.51568	-0.13583	C	Kitsch cocktail bar with cheerful cocktails and late opening.
 n691728906	R	Akoko	African	21 Berners Street, W1T 3LP	Soho	51.51769	-0.13684	Z	West African fine dining with creative takes on dishes from across the region, such as Ghanaian abunuabunu.
 n692129363	R	The Riding House Cafe	Other	43 Great Titchfield Street, W1W 7PQ	Fitzrovia	51.51827	-0.14060	HMO	Café food, with vegetarian options. Outdoor seating.
 n692129403	R	Homeslice	Pizza	52 Wells Street, W1T 3PR	Fitzrovia	51.51841	-0.13998		Pizza.
@@ -2144,7 +2144,7 @@ n2147605894	P	The Jolly Farmer		354 Lewisham High Street	Ladywell	51.45514	-0.01
 n2147835473	R	Dynasty	Chinese	139 High Road, E18 2PA	South Woodford	51.59659	0.02141		Chinese cuisine.
 n2148895426	R	Mr Chow	Chinese	151 Knightsbridge, SW1X 7PA	Knightsbridge	51.50157	-0.16201		Chinese cuisine.
 n2148897828	R	The Buddha Bar	Pan-Asian	145 Knightsbridge, SW1X 7PA	Knightsbridge	51.50158	-0.16172		Asian cuisine.
-n2151137768	P	The Pelican		45 All Saints Road	North Kensington	51.51881	-0.20463		Done-up Victorian pub in Notting Hill with gutsy British cooking at sensible prices. Book ahead.
+n2151137768	P	The Pelican		45 All Saints Road	North Kensington	51.51881	-0.20463		Done-up Victorian pub in Notting Hill with gutsy British cooking. Book ahead.
 n2153030788	P	Oxymoron - The Royal Oak		78 Fitzalan Street, SE11 6QU	Lambeth	51.49331	-0.11313		Pub serving beer, wine and spirits.
 n2159151388	R	Megan's	Other	214 Chiswick High Road	Chiswick	51.49288	-0.25724	O	Mediterranean cuisine. Outdoor seating.
 n2161746039	P	Waterman's Arms		10 Water Lane, TW9 1TJ	Richmond	51.45938	-0.30713	O	Pub serving beer, wine and spirits. Outdoor seating.
@@ -2496,7 +2496,7 @@ n2905560902	R	Jamon Jamon	Spanish & tapas		Soho	51.51387	-0.12913		Spanish cuisi
 n2905786901	R	Lingo	Japanese	1a Lower John Street	Soho	51.51101	-0.13688	O	Japanese cuisine. Outdoor seating.
 n2905795901	R	El Pastor	Other	66-70 Brewer Street, W1F 9TP	Soho	51.51113	-0.13641		Taquería with handmade tortillas, al pastor tacos and mezcal.
 n2905796901	B	Clays Soho		77 Brewer Street, W1F 9ZN	Soho	51.51108	-0.13614	C	Bar with crazy golf-style 'Social Clays' shooting, cocktails and sharing food.
-n2905800601	R	Brasserie Zedel	French	20 Sherwood Street, W1F 7ED	Soho	51.51063	-0.13559	O	Grand art deco basement brasserie near Piccadilly Circus with classic French dishes at fair prices, plus live music.
+n2905800601	R	Brasserie Zedel	French	20 Sherwood Street, W1F 7ED	Soho	51.51063	-0.13559	O	Grand art deco basement brasserie near Piccadilly Circus with classic French dishes, plus live music.
 n2905887101	B	Kultured		21 Great Windmill Street, W1D 7LB	Soho	51.51157	-0.13442	C	Bar serving cocktails and other drinks.
 n2905950303	R	Rosa's Thai Cafe	Thai	48 Dean Street	Soho	51.51279	-0.13177		Thai cuisine, with vegetarian options and gluten-free options. Takeaway available.
 n2905981401	R	Randall & Aubin	French	14-16 Brewer Street, W1F 0SQ	Soho	51.51235	-0.13411		Classic Soho seafood and rotisserie brasserie in a former butcher's shop: oysters, lobster, fruits de mer and Champagne.
@@ -2547,7 +2547,7 @@ n2976988603	R	Vapiano	Italian	84 Wardour Street, W1F 0TQ	Soho	51.51329	-0.13372	
 n2979737106	B	Tank & Paddle		201 Bishopsgate, EC2M 3AB	Shoreditch	51.52074	-0.07911	C	Bar serving cocktails and other drinks, plus pizza.
 n2982686177	R	Honest Burgers	Burgers & chicken	42-46 High Street, KT1 1HN	Kingston upon Thames	51.40780	-0.30780		Burgers. Takeaway available.
 n2985830592	R	Three Uncles	Chinese	12 Devonshire Row, EC2M 4RH	Finsbury	51.51691	-0.08015		Chinese cuisine.
-n2993795433	B	The Roxy	Drinks	3-5 Rathbone Place, W1T 1HJ	Soho	51.51662	-0.13307	N	Late-night Soho bar and club with DJs, dancing and drinks deals.
+n2993795433	B	The Roxy	Drinks	3-5 Rathbone Place, W1T 1HJ	Soho	51.51662	-0.13307	N	Late-night Soho bar and club with DJs and dancing.
 n2993903333	R	Carbon	Other	78 Brewer Street, W1F 9TY	Soho	51.51084	-0.13694		Charcoal grill cooking meat, fish and vegetables, served as wraps, boxes and salads.
 n2994546893	R	Bluebelles Of Portobello	Other	357 Regent's Park Road, N3 1DN	Church End	51.60074	-0.19474	O	Sit-down restaurant. Outdoor seating.
 n2996559744	R	BAO	Other	13 Stoney Street, SE1 9AD	The Borough	51.50572	-0.09161		Taiwanese cuisine.
@@ -2584,7 +2584,7 @@ n3054957265	R	Rosmarino	Italian	30 Church Road, KT4 7RA	Old Malden	51.38465	-0.2
 n3054972425	R	Royal India	Indian	208 Cheam Common Road	Worcester Park	51.37690	-0.23713		Indian cuisine.
 n3058770654	B	Be At One			Soho	51.51184	-0.13856	C	Bar serving cocktails and other drinks.
 n3058771058	R	Bob Bob Ricard	Other	1 Upper James Street, W1F 9DE	Soho	51.51234	-0.13725	FV	Glamorous Soho dining room with 'Press for Champagne' buttons, ice-cold vodka shots and classic dishes.
-n3058778433	R	Flat Iron	Steakhouse	17 Beak Street, W1F 9RW	Soho	51.51211	-0.13836		Good-value steak restaurant serving flat iron steaks with dripping-cooked chips, free ice cream and simple sides.
+n3058778433	R	Flat Iron	Steakhouse	17 Beak Street, W1F 9RW	Soho	51.51211	-0.13836		Steak restaurant serving flat iron steaks with dripping-cooked chips, free ice cream and simple sides.
 n3060964287	R	The Royal Quarter Cafe	International	70 Buckingham Gate, SW1E 6AL	Victoria	51.49903	-0.13759		An international menu.
 n3065514925	R	City of Paris	Indian	74 Bonner Street, E2 0QP	Bethnal Green	51.53093	-0.04767		Indian cuisine, with halal.
 n3065848516	R	Patty & Bun	Burgers & chicken	12 Northcote Road, SW11 1NX	Clapham Junction	51.46024	-0.16698		Burgers, with vegan options. Takeaway available.
@@ -3565,7 +3565,7 @@ n4982761835	R	Rucoletta Deli	Italian	5 Foster Lane, EC2V 6HH	Finsbury	51.51515	-
 n4986946222	R	Tohbang	Korean	164 Clerkenwell Road, EC1R 5DU	Holborn	51.52210	-0.11098	O	Korean cuisine. Outdoor seating.
 n5003524659	R	Sunrise	Chinese		Bermondsey	51.48821	-0.05698		Chinese cuisine and fish and chips. Takeaway available.
 n5005993021	R	Shrigleys Moroccan Cafe	Other	125 Borough High Street, SE1 1NP	The Borough	51.50364	-0.09121		Café food.
-n5009334241	R	Imad's Syrian Kitchen	Middle Eastern	Kingly Court, W1B 5PW	Soho	51.51273	-0.13873		Great-value Syrian restaurant at the top of Kingly Court, Soho, with Middle Eastern home-style dishes.
+n5009334241	R	Imad's Syrian Kitchen	Middle Eastern	Kingly Court, W1B 5PW	Soho	51.51273	-0.13873		Syrian restaurant at the top of Kingly Court, Soho, with Middle Eastern home-style dishes.
 n5009334242	R	Oka	Japanese	Kingly Court, W1B 5PW	Soho	51.51276	-0.13877		Japanese cuisine. Takeaway available.
 n5012281308	R	Buns & Buns	Burgers & chicken		Covent Garden	51.51212	-0.12281		Burgers, with vegetarian options.
 n5014666722	B	Phonox	Drinks	418 Brixton Road, SW9 7AY	Brixton	51.46445	-0.11450	N	Brixton club known for long DJ sets and house and techno nights.
@@ -4002,7 +4002,7 @@ n5853235387	B	Juniper&Co		London City Airport, E16 2PX	Silvertown	51.50388	0.050
 n5853956142	R	Rio Lounge	Other	162-164 Cherry Orchard Road, CR0 6BB	Addiscombe	51.38007	-0.08687		Restaurant and bar.
 n5855830148	R	Kai Mayfair	Chinese	65 South Audley Street	Mayfair	51.50877	-0.15160		Glitzy Mayfair Chinese with a fish tank, serving classics such as slow-cooked pork belly and more elaborate modern dishes.
 n5857390336	R	Il Bordello	Italian	70 Wapping Wall, E1W 3SS	Shadwell	51.50667	-0.05245		Italian cuisine.
-n5857437388	R	Flat Iron Tottenham Court Road	Steakhouse	9 Denmark Street, WC2H 8LS	Soho	51.51514	-0.12954		Good-value steak restaurant serving flat iron steaks with dripping-cooked chips, free ice cream and simple sides.
+n5857437388	R	Flat Iron Tottenham Court Road	Steakhouse	9 Denmark Street, WC2H 8LS	Soho	51.51514	-0.12954		Steak restaurant serving flat iron steaks with dripping-cooked chips, free ice cream and simple sides.
 n5868196715	R	Natural Kitchen	Other	7 Pepys Street, EC3N 4AF	Whitechapel	51.51084	-0.07800		Salads, sandwiches and light, healthy dishes.
 n5872978615	B	Crussh		1 Curzon Street	Mayfair	51.50767	-0.14533	C	Bar serving cocktails and other drinks.
 n5876977484	R	Taste of Punjab	Indian	91 North Road, UB1 2JW	Southall	51.51380	-0.37278		Punjabi cuisine. Takeaway available.
@@ -5504,7 +5504,7 @@ n9249258117	R	Happy Lamb Hot Pot	Pan-Asian	82-84 Bishop's Bridge Road, W2 6BB	Ba
 n9265733870	R	Sanbao	Chinese	188 King Street	Hammersmith	51.49301	-0.23523		Chinese cuisine.
 n9265734939	R	Park's Kitchen	Korean	210 King Street	Hammersmith	51.49310	-0.23602		Korean cuisine.
 n9265734959	R	Fortune Cat	Chinese	220 King Street, W6 0RA	Hammersmith	51.49316	-0.23637		Chinese cuisine.
-n9268802817	R	Bancone	Italian		Soho	51.51133	-0.13639		Italian restaurant with great-value fresh pasta.
+n9268802817	R	Bancone	Italian		Soho	51.51133	-0.13639		Italian restaurant with fresh pasta.
 n9269161096	R	Lowiczanka	Polish		Hammersmith	51.49356	-0.23756		Polish cuisine.
 n9269161099	R	Indian Zing	Indian	236 King Street	Hammersmith	51.49333	-0.23702		Indian cuisine.
 n9270736966	R	Gifa	Other	513 Seven Sisters Road	West Green	51.57885	-0.08180		Sit-down restaurant.
@@ -5718,7 +5718,7 @@ n9888555550	R	Rosa's Thai Cafe	Thai	34 Wells Terrace, N4 3FP	Finsbury Park	51.56
 n9888555555	R	Honest Burgers	Burgers & chicken	42 Wells Terrace Fonthill Road, N4 3FP	Finsbury Park	51.56468	-0.10871		Burgers.
 n9888606339	R	Fireaway	Pizza	268 Holloway Road, N7 6NE	Holloway	51.55391	-0.11344		Pizza.
 n9891375140	P	The Green Goddess		43A Vanbrugh Park, SE3 7AB	Kidbrooke	51.47714	0.01885	OD	Pub serving beer, wine and spirits. Drinks only. Outdoor seating.
-n9893789917	R	Bancone	Italian	39 William IV Street, WC2N 4DD	Covent Garden	51.50955	-0.12641		Lively Covent Garden Italian with great-value fresh pasta. Try the 'silk handkerchiefs' with walnut butter.
+n9893789917	R	Bancone	Italian	39 William IV Street, WC2N 4DD	Covent Garden	51.50955	-0.12641		Lively Covent Garden Italian with fresh pasta. Try the 'silk handkerchiefs' with walnut butter.
 n9893839397	R	The Drunken Butler	Persian		Clerkenwell	51.52366	-0.11108		Persian cuisine.
 n9895020817	R	ViB Bar	Vietnamese	11 Beresford Square	Woolwich	51.49082	0.06912		Vietnamese cuisine.
 n9906545717	R	Rudy's Pizza Napoletana	Pizza	80 Wardour Street	Soho	51.51318	-0.13365	D	Pizza, with vegan options. Takeaway available.
@@ -6187,7 +6187,7 @@ n11001774726	R	The Agra Tandoori	Indian	142 Ewell Road, KT6 6HE	Surbiton	51.3891
 n11004172523	R	The Shell Seafood	Seafood	3 South Quay Square, E14 9RU	Isle of Dogs	51.50097	-0.01817		Seafood.
 n11005869652	R	Grand Trunk Road	Indian	219 High Road, E18 2PB	South Woodford	51.59903	0.02032		Indian cuisine.
 n11005869653	R	Oriental Chef	Chinese	25 High Street, E11 2AA	Snaresbrook	51.57962	0.02444		Chinese cuisine.
-n11005869655	R	Provender	French	17 High Street, E11 2AA	Snaresbrook	51.57978	0.02416		Busy French bistro in Wanstead: escargots, onion soup, coq au vin and steak frites, with a good-value prix fixe.
+n11005869655	R	Provender	French	17 High Street, E11 2AA	Snaresbrook	51.57978	0.02416		Busy French bistro in Wanstead: escargots, onion soup, coq au vin and steak frites, with a prix fixe.
 n11006274641	P	Ghost Whale		70 Atlantic Road, SW9 8PX	Brixton	51.46092	-0.11124	O	Pub serving beer, wine and spirits. Outdoor seating.
 n11007684249	P	Enid Street Tavern		87 Enid Street	Bermondsey	51.49727	-0.07164		Pub serving beer, wine and spirits.
 n11007711280	R	Barsito Tapas And wine Bar	Spanish & tapas		Clapham	51.46276	-0.13804	OW	Spanish cuisine. Outdoor seating.
@@ -7531,7 +7531,7 @@ n13370312704	R	Malay Fellas	Malaysian	82 Queensway, W2 3RL	Bayswater	51.51286	-0
 n13374989377	R	The Arati	Indian	6 Lytton Road	New Barnet	51.65049	-0.17510		Indian cuisine. Takeaway available.
 n13374989379	R	Chutneys	Indian	10 Lytton Road	New Barnet	51.65056	-0.17515		Indian cuisine.
 n13376685635	P	The Sun Wharf			The Borough	51.50558	-0.08579		Pub serving beer, wine and spirits.
-n13381986348	R	mareida	Other	160 Great Portland Street, W1W 5QA	Fitzrovia	51.52093	-0.14288	O	Sleek Chilean restaurant in Marylebone with an open kitchen and a good-value lunch menu.
+n13381986348	R	mareida	Other	160 Great Portland Street, W1W 5QA	Fitzrovia	51.52093	-0.14288	O	Sleek Chilean restaurant in Marylebone with an open kitchen and a lunch menu.
 n13384046541	R	Wagamama	Pan-Asian	201-203 High Street, UB8 1LB	Uxbridge	51.54501	-0.47660		Asian cuisine.
 n13385797088	R	BKC Biryani Kebab Chai	Indian	7 Edgware Road, W2 2ER	Marylebone	51.51393	-0.16147		Indian cuisine, with halal.
 n13386371751	P	Great Guns Social		96 Southwark Bridge Road, SE1 0EF	The Borough	51.50184	-0.09809		Pub serving beer, wine and spirits, plus pub food.
@@ -7568,7 +7568,7 @@ n13444871312	R	Meshwi	Other		Bethnal Green	51.52667	-0.06382		Sit-down restauran
 n13444872039	R	Pizza Hut	Pizza		Bethnal Green	51.52571	-0.05544		Pizza.
 n13444940745	R	El Molino	Spanish & tapas	251 Beckenham Road, BR3 4RP	Penge	51.40985	-0.04555		Spanish cuisine and tapas.
 n13447744714	R	Afghan Taste	Other		Surbiton	51.40142	-0.30434		Sit-down restaurant.
-n13452861401	R	Quality Wines	Other		Clerkenwell	51.52466	-0.10994	W	Farringdon wine shop and bar with a big list at shop prices and a short menu of seasonal plates.
+n13452861401	R	Quality Wines	Other		Clerkenwell	51.52466	-0.10994	W	Farringdon wine shop and bar with a big list and a short menu of seasonal plates.
 n13456116151	R	Tai Tip Mein	Pan-Asian	7-9 Woolwich New Road, SE18 6EX	Woolwich	51.49067	0.06979		Noodle dishes.
 n13456500001	R	Mr Chilly Express	Indian	344 Pinner Road, HA1 4LB	Rayners Lane	51.58588	-0.36068		Indian cuisine, with halal.
 n13458460865	B	Bat & Ball Covent Garden		50 Earlham Street	Covent Garden	51.51374	-0.12557	CS	Bar serving cocktails and other drinks. Shows live sport.
@@ -10449,7 +10449,7 @@ w348211519	R	Black & Blue	Grill	1 Mepham Street, SE1 8RL	Waterloo	51.50430	-0.11
 w348798642	B	Bubbledogs		Charlotte Street	Fitzrovia	51.52042	-0.13642	C	Bar serving cocktails and other drinks.
 w348812066	R	Noizé	French	39 Whitfield Street, W1T 2SF	Fitzrovia	51.52014	-0.13506		Relaxed Fitzrovia restaurant with French dishes mixing classic and modern, such as sole fritters with pickled apple.
 w348812067	R	Gigs	Fish & chips	12 Tottenham Street, W1T 4RE	Fitzrovia	51.52068	-0.13529	O	Fish and chips, with vegetarian options. Takeaway available. Outdoor seating.
-w348812071	R	Hiba Street	Lebanese	10 Tottenham Street, W1T 4RD	Fitzrovia	51.52073	-0.13517	OZ	Ben Murphy's modern Fitzrovia restaurant with a good-value set lunch and early evening menu and a full tasting menu.
+w348812071	R	Hiba Street	Lebanese	10 Tottenham Street, W1T 4RD	Fitzrovia	51.52073	-0.13517	OZ	Ben Murphy's modern Fitzrovia restaurant with a set lunch and early evening menu and a full tasting menu.
 w348812075	R	Maya	Other	19 Goodge Street, W1T 2PH	Bloomsbury	51.51967	-0.13459	O	Sit-down restaurant. Outdoor seating.
 w349289209	R	Miller & Carter Steakhouse	Steakhouse	Pickhurst Lane, BR4 0HH	Coney Hall	51.38344	0.00239		Steaks.
 w349295167	R	Sanxia Renjia	Chinese	29 Goodge Street, W1T 2PP	Fitzrovia	51.51952	-0.13492		Chinese cuisine.
@@ -11196,7 +11196,7 @@ w502509276	R	Le Café du Marché	Other	22 Charterhouse Square, EC1M 6DX	Clerkenw
 w502509287	B	Be At One		40-42 Charterhouse Street, EC1M 6JN	Clerkenwell	51.52025	-0.10045	C	Bar serving cocktails and other drinks.
 w502991819	R	The Thai Princess	Thai	66 Cowcross Street, EC1M 6BP	Clerkenwell	51.51999	-0.10388		Thai cuisine, with vegetarian options.
 w502991820	P	The Three Compasses		66 Cowcross Street, EC1M 6BP	Clerkenwell	51.52000	-0.10391		Pub serving beer, wine and spirits.
-w502991837	R	Trattoria Brutto	Other	36-37 Greenhill Rents, EC1M 6BN	Clerkenwell	51.51981	-0.10241		Packed Florentine trattoria in Farringdon with gingham tablecloths, hearty meat dishes and cheap negronis.
+w502991837	R	Trattoria Brutto	Other	36-37 Greenhill Rents, EC1M 6BN	Clerkenwell	51.51981	-0.10241		Packed Florentine trattoria in Farringdon with gingham tablecloths, hearty meat dishes and negronis.
 w503225494	R	Nando's	Burgers & chicken	99-100 Turnmill Street, EC1M 5QP	Clerkenwell	51.52038	-0.10433		Portuguese cuisine and chicken dishes.
 w503225504	R	Camino	Spanish & tapas	89 Turnmill Street, EC1M 5QU	Clerkenwell	51.52088	-0.10463		Spanish cuisine, with vegetarian options.
 w503225516	P	The Fence		67-69A Cowcross Street, EC1M 6BP	Clerkenwell	51.52000	-0.10375		Pub serving beer, wine and spirits.
@@ -12381,7 +12381,7 @@ w962256643	B	Cork n Cask		139 Masons Hill, BR2 9HW	Widmore	51.39660	0.02423	C	Ba
 w962256644	P	The Bricklayers Arms		143 Masons Hill, BR2 9HW	Widmore	51.39655	0.02434	O	Pub serving beer, wine and spirits. Outdoor seating.
 w962256661	R	The Crown - Toby Carvery	British	155 Bromley Common, BR2 9RJ	Southborough	51.38925	0.03575		British cuisine, with vegan options.
 w962636590	P	The Queen Elizabeth		42 Merrow Street, SE17 2NH	Walworth	51.48575	-0.09143	LO	Pub serving beer, wine and spirits. Drinks only. Hosts live music. Outdoor seating.
-w962703067	R	Casa Fofò	Other	158 Sandringham Road, E8 2HS	Shacklewell	51.54993	-0.06417	Z	Cosy Dalston restaurant serving a fairly priced surprise set dinner from the open kitchen.
+w962703067	R	Casa Fofò	Other	158 Sandringham Road, E8 2HS	Shacklewell	51.54993	-0.06417	Z	Cosy Dalston restaurant serving a surprise set dinner from the open kitchen.
 w963035646	P	White Swan		21 Kent Road, BR5 4AD	Orpington	51.38612	0.11242		Pub serving beer, wine and spirits.
 w963066176	R	Harvester	American	286 Southborough Lane, BR2 8AA	Southborough	51.39018	0.05412		American cuisine.
 w963291711	R	The Meze	Turkish		Bexleyheath	51.45764	0.13648		Turkish cuisine.
@@ -13256,7 +13256,7 @@ m1249793	R	Burro	Italian		Covent Garden	51.51178	-0.12513		Italian restaurant in
 m552962	R	Evelyn's Table	Modern European		Soho	51.51116	-0.13260	Z	Twelve-seat counter in the cellar of a Soho pub, serving a set menu of top British ingredients at two sittings a night.
 m1251584	R	Kumori	Japanese		Soho	51.51074	-0.13454		Stylish Japanese handroll bar serving temaki such as spicy tuna, burnt salmon and yellowtail.
 m69472	R	The Ritz Restaurant	British		Mayfair	51.50699	-0.14185	AE	Opulent dining room at The Ritz with classical French cooking and luxury ingredients.
-m455860	R	Spring	Italian		Covent Garden	51.51105	-0.11855	V	Light, pretty room at Somerset House with Italian-influenced, ingredient-led dishes and a good-value set lunch.
+m455860	R	Spring	Italian		Covent Garden	51.51105	-0.11855	V	Light, pretty room at Somerset House with Italian-influenced, ingredient-led dishes and a set lunch.
 m1250197	R	MAAI by Nikita	Modern European		Clapham	51.45400	-0.14048		Family-run restaurant with global dishes and Indian roots, such as roast halibut with inventive sauces.
 m1246582	R	Oudh 1722	Indian		The Borough	51.50414	-0.09508		Townhouse restaurant over three floors serving subtly spiced dishes from India's historic Awadh region, with a bar upstairs.
 m69646	R	Dining Room at The Goring	British		Victoria	51.49752	-0.14570	E	Grand dining room at The Goring serving classic British dishes, such as eggs Drumkilbo, with modern touches.
@@ -13353,7 +13353,7 @@ m1195001	R	Heritage Dulwich	Indian		West Norwood	51.43707	-0.09469		Stylish Dulw
 m1243154	R	NORA	Turkish		Blackwall	51.50254	-0.01131		Stylish Canary Wharf Turkish restaurant bringing the flavours of Istanbul, with booths for groups and a bar counter for lunch.
 m1245954	R	Black Radish	British		Merton	51.41325	-0.18300		Twelve-seat restaurant at Merton Abbey Mills cooking top-quality seasonal ingredients, with a chef's table for two.
 m198781	R	Petersham Nurseries Restaurant	Modern European		Ham	51.43615	-0.30933		Greenhouse restaurant at Petersham Nurseries with sand underfoot and flowers all around, cooking with herbs and vegetables from the gardens.
-m530584	R	Dastaan	Indian		West Ewell	51.36908	-0.26615		Packed, lively Thornton Heath restaurant with great-value North Indian cooking.
+m530584	R	Dastaan	Indian		West Ewell	51.36908	-0.26615		Packed, lively Thornton Heath restaurant with North Indian cooking.
 m1215449	R	Starling	British		Esher	51.37097	-0.36301		British cuisine.
 m1196412	R	The Victoria	British		Cobham	51.33191	-0.35651		British cuisine.
 x1	R	Osteria Vibrato	Italian	Soho	Soho				Lively Soho Italian with fresh pasta, pizza and classic dishes.
