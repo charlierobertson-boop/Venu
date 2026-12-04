@@ -1184,7 +1184,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   let L=POOL().filter(d=>fmatch(d));
   const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>ro(a)-ro(b)||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
-  $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length} places`;
+  $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venues`;
   $("fclear").hidden=!any;
   if(!L.length){$("flist").innerHTML=`<div class="empty">Nothing fits all of that. Try ${FQ?"a different search":""}${FQ&&FG.some(g=>FST[g.id].size)?" or ":""}${FG.some(g=>FST[g.id].size)?"removing one of your choices: "+FG.flatMap(g=>[...FST[g.id]]).map(esc).join(", "):""}.</div>`;return}
   const more=L.length-FLIM;
