@@ -1087,9 +1087,10 @@ function NOTE(d){if(!d)return"";if(d.note)return d.note;const ph=SERVE_PH[d.cu||
 fetch("places.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(txt=>{const add=[];
   for(const line of txt.split("\n")){const q=line.split("\t");if(q.length<9)continue;const[id,t0,n,cu,a,ar,la,lo,fl,ds]=q;
     const t=T0[t0]||"Bar",key="l_"+id,ll=la?[+la,+lo]:null;
-    const x={key,n,t,ar,cu:cu||undefined,a:[a,ar].filter(Boolean).join(" · ")||"London",ll,out:fl.includes("O")?1:0,basic:true,note:ds||"",srcs:"OpenStreetMap listing",kinds:[],occ:[]};
+    const x={key,n,t,ar,cu:cu||undefined,a:[a,ar].filter(Boolean).join(" · ")||"London",ll,out:/[OGT]/.test(fl)?1:0,basic:true,note:ds||"",srcs:"OpenStreetMap listing",kinds:[],occ:[]};
     x.c=t==="Restaurant"?(cu||"Other"):t;if(SHOPT[t]&&!cu)x.cu=SHOPT[t];
     if(fl.includes("T"))x.kinds.push("Rooftop bar");if(fl.includes("G"))x.kinds.push("Beer garden");
+    if(fl.includes("Q"))x.kinds.push("Gastropub");if(fl.includes("B"))x.kinds.push("Taproom & brewery");if(fl.includes("E"))x.kinds.push("Hotel bar & restaurant");if(fl.includes("X"))x.kinds.push("Food hall & market");
     if(fl.includes("C"))x.kinds.push("Cocktail bar");if(fl.includes("W"))x.kinds.push("Wine bar");
     if(fl.includes("N"))NIGHT[key]="Nightclub";if(fl.includes("S"))x.occ.push("Watch sport");for(const c in OCC_FL)if(fl.includes(c))x.occ.push(OCC_FL[c]);
     add.push(x);if(ll)LLK[key]=ll;LONP.push({extra:true,key,n,t:fl.includes("N")?"club":TCODE(t),a:x.a})}
@@ -1111,9 +1112,9 @@ function CUIS(d){if(CUIS_X[d.key])return CUIS_X[d.key];const t=TYPEOF(d);
   else if(t==="Bar"&&!d.cu)src=inner&&!/brunch/i.test(inner)?inner.toLowerCase():"bar";
   for(const[r,n]of CUIS_R)if(r.test(src))return n;
   return d.cu||d.c||"Other"}
-const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing"];
+const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing","Tasting menu","Private dining","Outdoor seating","Dog-friendly"];
 const OCC_X={};
-const OCC_FL={A:"Afternoon tea",H:"Brunch",Y:"Bottomless brunch",M:"Breakfast meeting",K:"Coffee & work",L:"Live music",F:"Late-night food"};
+const OCC_FL={A:"Afternoon tea",H:"Brunch",Y:"Bottomless brunch",M:"Breakfast meeting",K:"Coffee & work",L:"Live music",F:"Late-night food",Z:"Tasting menu",V:"Private dining",D:"Dog-friendly"};
 function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE[d.key]||"",t=TYPEOF(d),o=[];
   if(NIGHT[d.key])o.push("Night out & dancing");
   // Cocktails: places whose description or drinks note mentions cocktails, plus cocktail bars we know serve them
@@ -1128,8 +1129,10 @@ function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE
   if(/roast/i.test(n))o.push("Sunday roast");
   if(/quick|fast|café|cafe|takeaway|chain|street food|noodle|chippy|counter|burger|poke|falafel|empanada/i.test(n)||PRICE(d)==="Very cheap"||d.cu==="Burgers & chicken")o.push("Quick bite");
   if(t==="Pub"||t==="Bar"||(t==="Restaurant"&&/cocktail|wine bar|beers?|ales?\b|craft/i.test(n)))o.push("Drinks");
+  if(!d.basic&&/tasting menu/i.test(n))o.push("Tasting menu");if(!d.basic&&/private (dining|room)/i.test(n))o.push("Private dining");
+  if(V.includes("O")||d.out)o.push("Outdoor seating");
   if(d.occ)d.occ.forEach(x=>{if(!o.includes(x))o.push(x)});
-  return o}
+  return[...new Set(o)]}
 const VIBE_L=[["R","Romantic"],["C","Cosy"],["L","Lively"],["X","Relaxed & casual"],["F","Formal & smart"]];
 const VIBES_OF=d=>VIBE_L.filter(([c])=>(VIBE[d.key]||"").includes(c)).map(v=>v[1]);
 function EXTRAS(d){const o=[],V=VIBE[d.key]||"";if(V.includes("O")||d.out)o.push("Outdoor seating");if(CRIT[d.key])o.push("Critics' choice");if(d.byo||/\bBYO\b/.test(d.note||""))o.push("Bring your own drink");return o}
@@ -1137,14 +1140,16 @@ function EXTRAS(d){const o=[],V=VIBE[d.key]||"";if(V.includes("O")||d.out)o.push
 const KIND_SET={
  "Cocktail bar":["o_345417","o_1055879","o_1970346","o_1957590","x_kona-kai","x_barnaby-s-lounge-bar"],
  "Wine bar":["x_vagabond"],
- "Beer garden":["o_345236","x_the-crabtree"]};
-const KIND_L=["Restaurant","Pub","Cocktail bar","Wine bar","Rooftop bar","Beer garden","Late-night & dancing","Café & coffee shop"];
+ "Beer garden":["o_345236","x_the-crabtree"],
+ "Gastropub":["h_harwood-arms"]};
+const KIND_L=["Restaurant","Pub","Gastropub","Cocktail bar","Wine bar","Rooftop bar","Beer garden","Taproom & brewery","Hotel bar & restaurant","Food hall & market","Late-night & dancing","Café & coffee shop"];
 function KINDS(d){const t=TYPEOF(d),o=[];
   if(t==="Restaurant")o.push("Restaurant");if(t==="Pub")o.push("Pub");if(t==="Café")o.push("Café & coffee shop");
   for(const k in KIND_SET)if(KIND_SET[k].includes(d.key))o.push(k);
   if(d.kinds)o.push(...d.kinds);
   if(NIGHT[d.key])o.push("Late-night & dancing");
-  return o}
+  if(!d.basic&&/gastro-?pub/i.test(d.note||""))o.push("Gastropub");
+  return[...new Set(o)]}
 const PRICE_L=["Very cheap","Cheap","Reasonable","Expensive","Very expensive"];
 {const memo=(f,p)=>d=>d[p]!==undefined?d[p]:(d[p]=f(d));CUIS=memo(CUIS,"_cu");KINDS=memo(KINDS,"_ki");OCCS=memo(OCCS,"_oc")}
 const FG=[
