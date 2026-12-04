@@ -118,7 +118,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
 <section class="wrap fx" aria-label="Filters">
   <div class="fsearch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="fq" placeholder="Search by name, street or food, e.g. pizza" aria-label="Search places" autocomplete="off"></div>
   <div id="fgroups"></div>
-  <div class="fbar"><span id="fcount" role="status"></span><label>Order <select id="fsort"><option value="pick">Recommended first</option><option value="az">A to Z</option></select></label><button type="button" class="btn ghost" id="fclear">Clear all</button></div>
+  <div class="fbar"><span id="fcount" role="status"></span><label>Order <select id="fsort"><option value="near">Nearest first</option><option value="pick">Recommended first</option><option value="az">A to Z</option></select></label><span id="fnearmsg" class="meta" style="flex-basis:100%;font-size:14px;color:var(--mute)"></span><button type="button" class="btn ghost" id="fclear">Clear all</button></div>
 </section>
 <section class="wrap" aria-label="Places that match"><div id="flist"></div></section>
 <button type="button" class="btn fgo" id="fgo"></button>
@@ -1168,7 +1168,7 @@ const FG=[
  {id:"occ",name:"Occasion",get:OCCS,opts:()=>OCC_L},
  {id:"cuis",name:"Cuisine",get:d=>SHOPT[d.t]?[]:[CUIS(d)],opts:()=>{const m={};POOL().forEach(d=>{if(SHOPT[d.t])return;const c=CUIS(d);m[c]=(m[c]||0)+1});return Object.keys(m).sort()}}];
 let FST={};try{const x=JSON.parse(localStorage.getItem("fp5f")||"{}");FG.forEach(g=>{FST[g.id]=new Set(Array.isArray(x[g.id])?x[g.id].filter(v=>typeof v==="string"):[])})}catch(e){FG.forEach(g=>FST[g.id]=new Set())}
-let FSORT="pick";const FOPEN=new Set(["type","occ","cuis"]);
+let FSORT="near",FPOS=null,FGEO=0;const FOPEN=new Set(["type","occ","cuis"]);
 let FQ="",FLIM=40;
 const fqm=d=>{if(!FQ)return true;const h=(d.n+" "+(d.a||"")+" "+(d.c||"")+" "+CUIS(d)+" "+(d.note||"")).toLowerCase();return FQ.split(/\s+/).every(w=>h.includes(w))};
 const fmatch=(d,skip)=>fqm(d)&&FG.every(g=>g.id===skip||!FST[g.id].size||g.get(d).some(v=>FST[g.id].has(v)));
@@ -1182,7 +1182,10 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   box.innerHTML=chipsHTML(FST,POOL(),fmatch,"g");$("fgo").textContent=`Show ${POOL().filter(d=>fmatch(d)).length} places ↓`;
   const q=d=>d.basic?-1:((d.F||0)+(d.A||0)+(d.S||0))/3;
   let L=POOL().filter(d=>fmatch(d));
-  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
+  const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;if(FSORT==="near"&&!FPOS&&!FGEO){FGEO=1;if(navigator.geolocation){navigator.geolocation.getCurrentPosition(p=>{FPOS=[p.coords.latitude,p.coords.longitude];FGEO=2;ffind()},()=>{FGEO=3;ffind()},{timeout:10000,maximumAge:300000})}else FGEO=3}
+  const nm=$("fnearmsg");if(nm)nm.textContent=FSORT!=="near"?"":FPOS?"Nearest to you first.":FGEO===3?"We couldn't get your location, so recommended places come first, A to Z.":"Finding your location to show the nearest places first…";
+  const FD=new Map();if(FSORT==="near"&&FPOS)L.forEach(d=>{const ll=LLK[d.key]||d.ll;FD.set(d.key,ll?miles(FPOS,ll):Infinity)});
+  if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
   $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venus`;
   $("fclear").hidden=!any;
@@ -1190,7 +1193,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   const more=L.length-FLIM;
   $("flist").innerHTML=L.slice(0,FLIM).map(d=>{const fits=FG.flatMap(g=>[...FST[g.id]].filter(v=>g.get(d).includes(v)));const S=revSummary(d.key);const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);
     return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}</div>
-<div class="fm">${esc(TYPEOF(d))}${NIGHT[d.key]?" · late-night":""} · ${esc(CUIS(d))}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}</div>
+<div class="fm">${esc(TYPEOF(d))}${NIGHT[d.key]?" · late-night":""} · ${esc(CUIS(d))}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}${FD.has(d.key)&&FD.get(d.key)<Infinity?` · <span class="dist">${FD.get(d.key)<0.1?"under 0.1":FD.get(d.key).toFixed(1)} mi</span>`:""}</div>
 ${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
 ${NIGHT[d.key]?`<p class="fw">${esc(NIGHT[d.key])}</p>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${fits.length?`<div class="fw">Fits: ${fits.map(esc).join(" · ")}</div>`:""}</article>`}).join("")+(more>0?`<button class="btn ghost showmore" type="button" data-fmore>Show ${Math.min(40,more)} more (${more} left)</button>`:"")}
 $("fgroups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;FLIM=40;const S=FST[b.dataset.g];const o=b.dataset.o;S.has(o)?S.delete(o):S.add(o);fsave();ffind()});
