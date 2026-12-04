@@ -17056,7 +17056,7 @@ n11922157169	C	The Shed		Guy’s Courtyard, SE1 9RT	The Borough	51.50413	-0.0875
 n11926704043	C	Soto Coffee		323 Caledonian Road, N1 1DR	Barnsbury	51.54172	-0.11737		Coffee shop serving espresso drinks, plus pastries and light bites.
 n11931159734	C	Inis		13 Rookwood Way	Hackney Wick	51.54105	-0.02299	O	Café serving tea, coffee, breakfasts and light meals. Outdoor seating.
 n11932365671	C	Blank Street Coffee		1 Gloucester Road	South Kensington	51.49428	-0.18291		Small-format coffee bar serving espresso drinks and matcha, plus pastries.
-n11936833921	C	Carbon Kopi		1 Hazlebury Road, SW6 2NA	Fulham	51.47263	-0.19144		Café serving tea, coffee, breakfasts and light meals.
+n11936833921	C	Carbon Kopi		1 Hazlebury Road, SW6 2NA	Fulham	51.47263	-0.19144		Fulham corner café on Hazlebury Road, serving Plot Roasting house coffee with rotating guest roasters, fresh pastries from Lockdown Bakehouse, cookies baked in-house and toasties.
 n11941064744	C	SENZO			Whitechapel	51.51220	-0.07616		Café serving tea, coffee, breakfasts and light meals.
 n11948028764	C	Volcano Coffee Works			Brixton	51.46408	-0.11589		Coffee shop serving espresso drinks, plus pastries and light bites.
 n11953272748	C	Mym's Organic Refill Station, Kitchen and Cafe			Stoke Newington	51.55536	-0.08986		Café serving tea, coffee, breakfasts and light meals.
@@ -18709,7 +18709,7 @@ w1031730353	C	Piccolo		340 Kilburn High Road, NW6 2QJ	Kilburn	51.54608	-0.20257	
 w1032398456	C	Story Coffee		15 Barley Walk, SW18 1UL	Wandsworth	51.45726	-0.19353	O	Coffee shop serving espresso drinks, plus pastries and light bites. Outdoor seating.
 w1032398469	C	Puccio’s		1 Chivers Passage, SW18 1UP	Wandsworth	51.45834	-0.19231	O	Café serving Italian food. Outdoor seating.
 w1035347429	C	Engocha		143 Fortess Road, NW5 2HR	Dartmouth Park	51.55627	-0.13908		Café serving Ethiopian food. Vegan options.
-w1058675432	C	Carbon Kopi		11 Margravine Road, W6 8LS	West Kensington	51.48643	-0.21482	O	Café serving tea, coffee, breakfasts and light meals. Outdoor seating.
+w1058675432	C	Carbon Kopi		11 Margravine Road, W6 8LS	West Kensington	51.48643	-0.21482	O	Small Barons Court coffee shop on Margravine Road, serving Plot Roasting house coffee with rotating guest roasters, fresh pastries, cookies baked in-house and toasties. Outdoor seating.
 w1061194848	C	Cut The Mustard		180 Franciscan Road, SW17 8HG	Tooting	51.42780	-0.16117		Coffee shop serving espresso drinks, plus pastries and light bites.
 w1067139316	C	The Muddy Puddle		142 Albion Road, N16 9PA	Stoke Newington	51.55680	-0.08352		Café serving tea, coffee, breakfasts and light meals. Vegan options.
 w1067139317	C	Albion Kitchen		144 Albion Road, N16 9PA	Stoke Newington	51.55683	-0.08345	O	Café serving tea, coffee, breakfasts and light meals. Outdoor seating.
