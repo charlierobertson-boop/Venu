@@ -1287,6 +1287,33 @@ showView();
   db.doc("places/fulham").onSnapshot(s=>{const x=s.exists?s.data():null;const c=x?cleanPlaces(x):null;FSQ=c||[];FSQ_UPDATED=x&&typeof x.updated==="string"?x.updated:"";render()},()=>{});
   render();ffind();
 })();
+const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).content||"";
+// Standalone site only: the map uses Mapbox instead of the built-in drawn map.
+(function(){
+  if(!window.mapboxgl||!MAPBOX_TOKEN)return;
+  mapboxgl.accessToken=MAPBOX_TOKEN;
+  const box=$("mapbox");["mcv","msvg"].forEach(id=>{const e=$(id);if(e)e.style.display="none"});
+  const z=box.querySelector(".zoom");if(z)z.style.display="none";
+  const el=document.createElement("div");el.id="mbx";el.style.cssText="position:absolute;inset:0";box.insertBefore(el,box.firstChild);
+  box.style.touchAction="auto";
+  let map=null,ready=false;
+  function init(){if(map)return;map=new mapboxgl.Map({container:el,style:"mapbox://styles/mapbox/dark-v11",center:[-0.118,51.509],zoom:10.2,attributionControl:true});
+    map.addControl(new mapboxgl.NavigationControl({showCompass:false}),"top-right");
+    map.addControl(new mapboxgl.GeolocateControl({positionOptions:{enableHighAccuracy:true},trackUserLocation:false,showUserLocation:true}),"top-right");
+    map.on("load",()=>{map.addSource("pl",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
+      map.addLayer({id:"plain",type:"circle",source:"pl",filter:["==",["get","r"],0],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,1.6,13,3.5,16,6],"circle-color":"#7fb3a6","circle-stroke-width":["interpolate",["linear"],["zoom"],11,0,13,1],"circle-stroke-color":"#171b20"}});
+      map.addLayer({id:"rec",type:"circle",source:"pl",filter:["==",["get","r"],1],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,3.5,13,5.5,16,8],"circle-color":"#4ADE80","circle-stroke-width":1,"circle-stroke-color":"#1C1F1E"}});
+      map.addLayer({id:"sel",type:"circle",source:"pl",filter:["==",["get","s"],1],paint:{"circle-radius":10,"circle-color":"rgba(0,0,0,0)","circle-stroke-width":2.5,"circle-stroke-color":"#ffffff"}});
+      ["plain","rec"].forEach(l=>{map.on("click",l,e=>{const f=e.features&&e.features[0];if(f){msel=f.properties.k;mdraw()}});map.on("mouseenter",l,()=>map.getCanvas().style.cursor="pointer");map.on("mouseleave",l,()=>map.getCanvas().style.cursor="")});
+      ready=true;mdraw()})}
+  let lastKey="";
+  mdraw=function(){if($("v-map").hidden)return;init();map.resize();
+    const pk=[...MST.type,"|",...MST.occ,"|",...MST.cuis,"|",mst.s,ALL.length,XTRA.length,RECSET().size].join(",");if(pk!==PKEY||!PCACHE){PCACHE=pins();PKEY=pk}const P=PCACHE;
+    $("mcount").textContent=`${P.length} on the map · ${P.filter(p=>p.rec).length} recommended`;
+    if(ready){const k=pk+"#"+msel;if(k!==lastKey){lastKey=k;map.getSource("pl").setData({type:"FeatureCollection",features:P.filter(p=>p.ll).map(p=>({type:"Feature",geometry:{type:"Point",coordinates:[p.ll[1],p.ll[0]]},properties:{k:p.key,r:p.rec?1:0,s:p.key===msel?1:0}}))})}}
+    mcard(P.find(p=>p.key===msel))};
+})();
+
 }
 </script>
 <style>
@@ -1340,32 +1367,5 @@ button.open:hover{text-decoration-color:var(--ink)}button.open:focus-visible{out
 .row{cursor:pointer}
 </style>
 
-<script>const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).content||"";
-// Standalone site only: the map uses Mapbox instead of the built-in drawn map.
-(function(){
-  if(!window.mapboxgl||!MAPBOX_TOKEN)return;
-  mapboxgl.accessToken=MAPBOX_TOKEN;
-  const box=$("mapbox");["mcv","msvg"].forEach(id=>{const e=$(id);if(e)e.style.display="none"});
-  const z=box.querySelector(".zoom");if(z)z.style.display="none";
-  const el=document.createElement("div");el.id="mbx";el.style.cssText="position:absolute;inset:0";box.insertBefore(el,box.firstChild);
-  box.style.touchAction="auto";
-  let map=null,ready=false;
-  function init(){if(map)return;map=new mapboxgl.Map({container:el,style:"mapbox://styles/mapbox/dark-v11",center:[-0.118,51.509],zoom:10.2,attributionControl:true});
-    map.addControl(new mapboxgl.NavigationControl({showCompass:false}),"top-right");
-    map.addControl(new mapboxgl.GeolocateControl({positionOptions:{enableHighAccuracy:true},trackUserLocation:false,showUserLocation:true}),"top-right");
-    map.on("load",()=>{map.addSource("pl",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
-      map.addLayer({id:"plain",type:"circle",source:"pl",filter:["==",["get","r"],0],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,1.6,13,3.5,16,6],"circle-color":"#7fb3a6","circle-stroke-width":["interpolate",["linear"],["zoom"],11,0,13,1],"circle-stroke-color":"#171b20"}});
-      map.addLayer({id:"rec",type:"circle",source:"pl",filter:["==",["get","r"],1],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,3.5,13,5.5,16,8],"circle-color":"#4ADE80","circle-stroke-width":1,"circle-stroke-color":"#1C1F1E"}});
-      map.addLayer({id:"sel",type:"circle",source:"pl",filter:["==",["get","s"],1],paint:{"circle-radius":10,"circle-color":"rgba(0,0,0,0)","circle-stroke-width":2.5,"circle-stroke-color":"#ffffff"}});
-      ["plain","rec"].forEach(l=>{map.on("click",l,e=>{const f=e.features&&e.features[0];if(f){msel=f.properties.k;mdraw()}});map.on("mouseenter",l,()=>map.getCanvas().style.cursor="pointer");map.on("mouseleave",l,()=>map.getCanvas().style.cursor="")});
-      ready=true;mdraw()})}
-  let lastKey="";
-  mdraw=function(){if($("v-map").hidden)return;init();map.resize();
-    const pk=[...MST.type,"|",...MST.occ,"|",...MST.cuis,"|",mst.s,ALL.length,XTRA.length,RECSET().size].join(",");if(pk!==PKEY||!PCACHE){PCACHE=pins();PKEY=pk}const P=PCACHE;
-    $("mcount").textContent=`${P.length} on the map · ${P.filter(p=>p.rec).length} recommended`;
-    if(ready){const k=pk+"#"+msel;if(k!==lastKey){lastKey=k;map.getSource("pl").setData({type:"FeatureCollection",features:P.filter(p=>p.ll).map(p=>({type:"Feature",geometry:{type:"Point",coordinates:[p.ll[1],p.ll[0]]},properties:{k:p.key,r:p.rec?1:0,s:p.key===msel?1:0}}))})}}
-    mcard(P.find(p=>p.key===msel))};
-})();
-</script>
 </body>
 </html>
