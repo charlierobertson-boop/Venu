@@ -65,7 +65,7 @@ h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0
 .how p{margin:6px 0 0}
 .lede a{color:var(--teal)}
 </style>
-<script>(function(){var t=null;try{t=localStorage.getItem("venu-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})();</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("venu-theme")}catch(e){}if(t!=="light"&&t!=="dark")t="dark";document.documentElement.dataset.theme=t})();</script>
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.css" rel="stylesheet">
 <script src="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.js"></script>
 <meta name="mapbox-token" content="pk.eyJ1IjoiY2hhcmxpZXJvYmVydHNvbi1ib29wIiwiYSI6ImNteDk4cHk2czBoYmkyenNmOGl5Njl6YjYifQ.1xIbqryJwKHAex4QszUtog">
@@ -1021,13 +1021,13 @@ fetch("book.txt").then(r=>r.ok?r.text():"").then(t=>{for(const l of t.split("\n"
 const VLBL={8:"Exceptional",7:"Worth a visit",6:"Decent",5:"Not so much"};
 function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key);if(!d)return;
   const q=encodeURIComponent(d.n+" "+(d.a||"")+" London");
-  const BI=BOOK[key]||BOOK[key.replace(/^l_/,"")]||[],bk=BI[0]||"",web=BI[1]||SITE[key]||d.site||"",tel=BI[2]||"";const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
+  const BI=BOOK[key]||BOOK[key.replace(/^l_/,"")]||[],bk=BI[0]||"",web=BI[1]==="-"?"":(BI[1]||SITE[key]||d.site||""),tel=BI[2]||"",tk=BI[3]||"";const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
   const cr=CRIT[key]||[];const vib=[...VIBES_OF(d),...(EXTRAS(d).includes("Outdoor seating")?["Outdoor seating"]:[])];
   $("detb").innerHTML=`<h2 id="detn">${esc(d.n)}</h2>
 <p class="meta">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(d.a||"Fulham")}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}</p>${OCCS(d).length?`<div class="tags">${OCCS(d).map(o=>`<span>${esc(o)}</span>`).join("")}</div>`:""}
 ${""}
 ${d.basic?"":`<div class="big"><div><b>${PRICE(d)}</b><span>price level${d.chk?" · checked on the menu ✓":" · estimate"}</span></div></div>`}
-<div class="acts">${bk?`<a class="pri" href="${esc(bk)}" target="_blank" rel="noopener">Book a table ↗</a>`:""}${web?`<a${bk?"":` class="pri"`} href="${esc(web)}" target="_blank" rel="noopener">${bk||!BOOKABLE(d)?"Website":"Book via website"} ↗</a>`:`<a${bk?"":` class="pri"`} href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Find website ↗</a>`}${tel?`<a href="tel:${esc(tel.replace(/[^+\d]/g,""))}">Call ${esc(tel)}</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a></div>
+<div class="acts">${bk?`<a class="pri" href="${esc(bk)}" target="_blank" rel="noopener">Book a table ↗</a>`:""}${tk?`<a${bk?"":` class="pri"`} href="${esc(tk)}" target="_blank" rel="noopener">Buy tickets ↗</a>`:""}${web?`<a${bk||tk?"":` class="pri"`} href="${esc(web)}" target="_blank" rel="noopener">Website ↗</a>`:`<a${bk||tk?"":` class="pri"`} href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Find website ↗</a>`}${tel?`<a href="tel:${esc(tel.replace(/[^+\d]/g,""))}">Call ${esc(tel)}</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a></div>
 ${NOTE(d)?`<h3>About</h3><p>${esc(NOTE(d))}</p>`:""}
 ${d.dn?`<p><b>Drinks:</b> ${esc(d.dn)}</p>`:""}
 ${vib.length?`<h3>Vibe</h3><div class="tags">${vib.map(v=>`<span>${esc(v)}</span>`).join("")}</div>`:""}
@@ -1390,7 +1390,6 @@ function apply(t,save){R.dataset.theme=t;if(save){try{localStorage.setItem("venu
   try{if(window.venuThemeHook)window.venuThemeHook(t)}catch(e){}
   try{const m=document.getElementById("v-map");if(m&&!m.hidden&&typeof mdraw==="function")mdraw()}catch(e){}}
 b.addEventListener("click",()=>apply(R.dataset.theme==="light"?"dark":"light",true));
-try{matchMedia("(prefers-color-scheme: light)").addEventListener("change",e=>{let t=null;try{t=localStorage.getItem("venu-theme")}catch(_){}if(!t)apply(e.matches?"light":"dark",false)})}catch(e){}
 label()})();
 </script>
 </body>
