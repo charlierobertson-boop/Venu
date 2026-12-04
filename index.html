@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Venu · find the right place in London</title>
+<title>Venu · The right place for every occasion</title>
+<meta name="description" content="Venu: the right place for every occasion. A guide to places to eat and drink across London.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'><circle cx='40' cy='40' r='34' fill='none' stroke='%238A8F94' stroke-width='6'/><text x='40' y='56' text-anchor='middle' font-family='Times New Roman,Times,serif' font-size='50' fill='%23E5383B'>V</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,6 +77,8 @@ h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0
 .head{padding-top:clamp(18px,2.4vw,32px)}
 .brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .brand b{font-family:"Times New Roman",Times,serif;font-weight:400;font-size:26px;letter-spacing:0}
+.wm{display:flex;flex-direction:column;line-height:1.05}
+.wm .tag{font-size:12px;color:var(--mute);letter-spacing:.02em;margin-top:2px;white-space:nowrap}
 .mark{width:34px;height:34px;display:block}
 .area select{height:44px;margin:0;width:auto;padding:0 12px;border-radius:999px;font-weight:600;background:var(--panel)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -99,7 +102,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
 @media(max-width:520px){.tb{justify-content:center}.tabs{width:100%;justify-content:space-between}.tabs a{flex:1;justify-content:center;padding:0 8px}}
 </style>
 <nav class="topbar" aria-label="Venu"><div class="wrap tb">
-  <div class="brand"><svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--ink)" stroke-width="6"/><text x="40" y="56" text-anchor="middle" style="font-family:'Times New Roman',Times,serif" font-size="50" fill="#E5383B">V</text></svg><b>Venu</b><label class="area"><span class="sr">Area</span><select id="area" aria-label="Area"><option value="London">London</option></select></label><button type="button" class="thm" id="thm"></button></div>
+  <div class="brand"><svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--ink)" stroke-width="6"/><text x="40" y="56" text-anchor="middle" style="font-family:'Times New Roman',Times,serif" font-size="50" fill="#E5383B">V</text></svg><span class="wm"><b>Venu</b><span class="tag">The right place for every occasion</span></span><label class="area"><span class="sr">Area</span><select id="area" aria-label="Area"><option value="London">London</option></select></label><button type="button" class="thm" id="thm"></button></div>
   <div class="tabs">
     <a href="#find" data-tab="find"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Find a place</a>
     <a href="#recommended" data-tab="recommended"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.6l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Recommended</a>
