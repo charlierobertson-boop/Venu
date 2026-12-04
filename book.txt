@@ -638,7 +638,7 @@ w144475118		https://www.fiestamexicana.co.uk
 w222985760		https://www.chefandbrewer.com/pubs/kent/tigers-head
 w262477182	https://www.emberinns.co.uk/nationalsearch/london/the-queens-head-chislehurst/tablebooking	https://www.emberinns.co.uk/nationalsearch/london/the-queens-head-chislehurst
 w414723407		http://thaimoom.co.uk/	+44 1689 824449
-w674306546		https://coachhouseruxleymanor.co.uk	+44 20 8300 4241
+w674306546		-	+44 20 8300 4241
 w863415630		https://pinkolives.co.uk	+441689870930
 w937864353		https://tastehouseafrica.co.uk	+441689258507
 w953588921			+441689890033
@@ -646,14 +646,14 @@ w963159368		https://www.starbucks.com/store-locator/store/1030062/orpington-spri
 w1013327073			+441689898300
 w1013333205			+44 20 8325 3634
 w1030373724			+441689822090
-w1079828379		https://crispydosaorpington.co.uk/	+44 1689 492201
+w1079828379	https://crispydosaorpington.co.uk/reservations	https://crispydosaorpington.co.uk/	+44 1689 492201
 w1080920307		https://www.misonoodlebar.co.uk/	+44 1689 896 808
-w1080920315		https://www.amanokitchen.co.uk/	+44 1689 387993
+w1080920315	https://www.opentable.co.uk/restref/client/?rid=249333	https://www.amanokitchen.co.uk/	+44 1689 387993
 w1082382047			+44 1689 671052
 w1104122313			+44 1689 876 053
 w1104136146			+44 1689 637090
 w1104145144			+441689829321
-w1104153601		https://dineindiya.co.uk	+44 1689 541403
+w1104153601	https://dineindiya.co.uk/reservation	https://dineindiya.co.uk	+44 1689 541403
 w1104153607		https://thechaiplace.uk	+44 1689 497910
 w1104153613		https://thelounges.co.uk/pato	+44 1689 891427
 w1104184018		https://theorpington.co.uk	+44 1689 666 900
@@ -661,9 +661,9 @@ w1104184020		https://alphamediterraneanrestaurant.com	+44 1689 873444
 w1333262316		https://www.orpingtongpo.co.uk/
 w1443474897		https://www.nandos.co.uk/restaurants/orpington-nugent-shopping
 n26603473		https://www.theloftuxbridge.com/	+44 1895 753179
-n26603928		https://thekarmalounge.co.uk/
+n26603928	https://widget.thefork.com/2eb96947-d953-4abd-acc1-411f53fba69b	https://thekarmalounge.co.uk/
 n26603929			+44 1895 473713
-n26604024		https://www.jinli.co.uk/en/	+44 1895 252 980
+n26604024		-	+44 1895 252 980
 n26979398	https://www.greeneking.co.uk/pubs/middlesex/queens-head/book	https://www.greeneking-pubs.co.uk/pubs/middlesex/queens-head/	+44 1895 258750
 n26979399		https://www.greatukpubs.co.uk/metropolitan-tavern-uxbridge	+44 1895 230031
 n26979400	https://www.greeneking.co.uk/pubs/middlesex/fig-tree/book	https://www.greeneking-pubs.co.uk/pubs/middlesex/fig-tree/	+44 1895 257932
