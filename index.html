@@ -14,7 +14,9 @@
    COLOUR white and soft grey surfaces, dark slate text, fresh green for good value and actions, orange for warnings
    TYPE Libre Franklin 800 + Libre Franklin
    LAYOUT finding title, controls row, chart full width, ranked table beneath; phone stacks the same */
-:root{color-scheme:dark;--bg:#1C1F1E;--panel:#272B2A;--ink:#F4F1E8;--mute:#B9B5AA;--teal:#CDD2D0;--claret:#F0937A;--sage:#8FBF9F;--rule:#3A3F3D;--dot:#8A8F8C;--river:#1d4b63;--river-ink:#9cc9db;--road:#3a424c;--map:#171b20;--park:#1e3a26;--park-ink:#8fc48a;--major:#6b5a2e;--casing:#3a3220;--rail:#5f6875}
+:root{color-scheme:dark;--bg:#1C1F1E;--panel:#272B2A;--ink:#F4F1E8;--mute:#B9B5AA;--teal:#CDD2D0;--claret:#F0937A;--sage:#8FBF9F;--rule:#3A3F3D;--dot:#8A8F8C;--river:#1d4b63;--river-ink:#9cc9db;--road:#3a424c;--map:#171b20;--park:#1e3a26;--park-ink:#8fc48a;--major:#6b5a2e;--casing:#3a3220;--rail:#5f6875;--rec:#4ADE80;--oth:#C0C4C8;--dstroke:#1C1F1E;--bad:#F87171}
+:root[data-theme=light]{color-scheme:light;--bg:#FFFFFF;--panel:#F4F3EF;--ink:#111111;--mute:#57544D;--teal:#2C3230;--claret:#B5361F;--sage:#2F7A4C;--rule:#DAD7CF;--dot:#7C8389;--river:#a9d0e4;--river-ink:#24617d;--road:#d6d3cc;--map:#F1F0EB;--park:#d3e7cb;--park-ink:#2f6b2b;--major:#e9c46a;--casing:#c4a95f;--rail:#8f98a2;--rec:#15803D;--oth:#6B7280;--dstroke:#FFFFFF;--bad:#B91C1C}
+.thm{margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}.thm svg{width:16px;height:16px}
 
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -36,7 +38,7 @@ button,input,select{font:inherit;color:inherit}
 .pk .sc b{font-size:22px;font-weight:800;color:var(--teal)}
 .picks .btn{display:inline-block;margin-top:14px;text-decoration:none}
 .srcs{font-size:12px;color:var(--mute);margin:2px 0 0}
-.est.mich{border-color:#F87171;color:#F87171;background:color-mix(in srgb,#F87171 12%,transparent)}
+.est.mich{border-color:var(--bad);color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
 .filt{display:flex;align-items:center;gap:10px;margin:0 0 16px;flex-wrap:wrap}.vibes{display:block;font-size:13px;color:var(--mute);margin-top:2px}.filt label{font-weight:700}.filt select{font:inherit;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);min-width:200px}
 h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0}
 .fsearch{position:relative;margin:4px 0 16px;max-width:640px}
@@ -52,8 +54,8 @@ h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0
 #starlist{max-height:420px;overflow-y:auto}
 .sr2{display:flex;align-items:center;gap:10px;padding:4px 0;border-top:1px solid var(--rule)}
 .sbtn{width:44px;height:44px;flex:none;border:0;background:none;font-size:26px;line-height:1;color:var(--mute);cursor:pointer;border-radius:8px}
-.sbtn.on{color:#4ADE80}
-.recb{font-size:13px;font-weight:700;color:#4ADE80;border:1px solid #4ADE80;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.sbtn.on{color:var(--rec)}
+.recb{font-size:13px;font-weight:700;color:var(--rec);border:1px solid var(--rec);border-radius:999px;padding:1px 9px;white-space:nowrap}
 .rc .why{font-style:italic;color:var(--ink)}.racts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.racts .btn{min-height:40px;font-size:14px}.racts .rvbtn{margin-top:0}
 .rvbtn{margin-top:10px;min-height:40px;font-size:14px}
 .recs{padding-block:8px 40px}.near .btn{white-space:nowrap}.dist{color:var(--teal);font-weight:600}.linkbtn{background:none;border:0;color:var(--teal);font:inherit;text-decoration:underline;cursor:pointer;padding:0}.recs h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,34px);margin:28px 0 4px}
@@ -63,6 +65,7 @@ h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0
 .how p{margin:6px 0 0}
 .lede a{color:var(--teal)}
 </style>
+<script>(function(){var t=null;try{t=localStorage.getItem("venu-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})();</script>
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.css" rel="stylesheet">
 <script src="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.js"></script>
 <meta name="mapbox-token" content="pk.eyJ1IjoiY2hhcmxpZXJvYmVydHNvbi1ib29wIiwiYSI6ImNteDk4cHk2czBoYmkyenNmOGl5Njl6YjYifQ.1xIbqryJwKHAex4QszUtog">
@@ -96,7 +99,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
 @media(max-width:520px){.tb{justify-content:center}.tabs{width:100%;justify-content:space-between}.tabs a{flex:1;justify-content:center;padding:0 8px}}
 </style>
 <nav class="topbar" aria-label="Venu"><div class="wrap tb">
-  <div class="brand"><svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="#F4F1E8" stroke-width="6"/><text x="40" y="56" text-anchor="middle" style="font-family:'Times New Roman',Times,serif" font-size="50" fill="#E5383B">V</text></svg><b>Venu</b><label class="area"><span class="sr">Area</span><select id="area" aria-label="Area"><option value="London">London</option></select></label></div>
+  <div class="brand"><svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--ink)" stroke-width="6"/><text x="40" y="56" text-anchor="middle" style="font-family:'Times New Roman',Times,serif" font-size="50" fill="#E5383B">V</text></svg><b>Venu</b><label class="area"><span class="sr">Area</span><select id="area" aria-label="Area"><option value="London">London</option></select></label><button type="button" class="thm" id="thm"></button></div>
   <div class="tabs">
     <a href="#find" data-tab="find"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Find a place</a>
     <a href="#recommended" data-tab="recommended"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.6l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Recommended</a>
@@ -251,7 +254,7 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
   <div class="mapbox" id="mapbox">
     <canvas id="mcv" aria-hidden="true"></canvas>
     <svg id="msvg" role="img" aria-label="Map of London showing restaurants, pubs and bars"></svg>
-    <div class="legend" aria-hidden="true"><span><i style="background:#4ADE80;width:8px;height:8px"></i>Venu recommendations</span><span><i style="background:#C0C4C8;width:8px;height:8px"></i>Other places</span></div>
+    <div class="legend" aria-hidden="true"><span><i style="background:var(--rec);width:8px;height:8px"></i>Venu recommendations</span><span><i style="background:var(--oth);width:8px;height:8px"></i>Other places</span></div>
     <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zres" class="sm" aria-label="Back to the starting view">Reset</button></div>
     <div class="mcard" id="mcard" hidden></div>
   </div>
@@ -353,6 +356,8 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
 <button type="button" class="dx" id="detx" aria-label="Close">×</button>
 <div id="detb"></div></div></dialog>
 <script>
+const TC_D={park:"#1d3324",water:"#1b3a52",rail:"#5f6875",res:"#3b434d",sec:"#4b5460",ter:"#5d6773",maj:"#8a7440",bg:"#171b20",bld:"#1c2026",foot:"#363d46",minor:"#2f363e",dot:"#C0C4C8",dotS:"rgba(23,27,32,.9)"},TC_L={park:"#d3e7cb",water:"#a9d0e4",rail:"#9aa1a9",res:"#c9c5bc",sec:"#b9b4aa",ter:"#a8a296",maj:"#e2b552",bg:"#F1F0EB",bld:"#e3e0d9",foot:"#d2cec5",minor:"#dad7cf",dot:"#6B7280",dotS:"rgba(255,255,255,.9)"},TC=()=>document.documentElement.dataset.theme==="light"?TC_L:TC_D;
+
 {
 // name, cuisine, address, price per head £ (incl. half bottle of wine), food, service, ambience, note,
 // cheapest wine per bottle £ (null = not listed), BYO, drinks verdict (good / deal / none), drinks note
@@ -871,34 +876,34 @@ function parseLondon(txt){const L={G:new Path2D(),A:new Path2D(),L:new Path2D(),
   labs.sort((a,b)=>a.rk-b.rk);return{L,labs}}
 function drawLondon(c,v,k,px,cl){const L=LOND.L;
   c.save();c.beginPath();c.rect(v.x,v.y,v.w,v.h);if(MAPD)c.rect(FB.x+FB.w,FB.y,-FB.w,FB.h);c.clip("evenodd");
-  c.fillStyle="#1d3324";c.fill(L.G);c.fillStyle="#1b3a52";c.fill(L.A);
+  c.fillStyle=TC().park;c.fill(L.G);c.fillStyle=TC().water;c.fill(L.A);
   c.lineCap="round";c.lineJoin="round";
-  c.setLineDash([px(6),px(4)]);c.strokeStyle="#5f6875";c.lineWidth=px(cl(1,.5,1));c.stroke(L.L);c.setLineDash([]);
-  if(k>0.12){c.strokeStyle="#3b434d";c.lineWidth=px(cl(3,.4,5));c.stroke(L.S)}
-  if(k>0.06){c.strokeStyle="#4b5460";c.lineWidth=px(cl(4,.5,6));c.stroke(L.R)}
-  c.strokeStyle="#5d6773";c.lineWidth=px(cl(4.5,.6,7));c.stroke(L.T);
-  c.strokeStyle="#8a7440";c.lineWidth=px(cl(6,.9,9));c.stroke(L.M);
+  c.setLineDash([px(6),px(4)]);c.strokeStyle=TC().rail;c.lineWidth=px(cl(1,.5,1));c.stroke(L.L);c.setLineDash([]);
+  if(k>0.12){c.strokeStyle=TC().res;c.lineWidth=px(cl(3,.4,5));c.stroke(L.S)}
+  if(k>0.06){c.strokeStyle=TC().sec;c.lineWidth=px(cl(4,.5,6));c.stroke(L.R)}
+  c.strokeStyle=TC().ter;c.lineWidth=px(cl(4.5,.6,7));c.stroke(L.T);
+  c.strokeStyle=TC().maj;c.lineWidth=px(cl(6,.9,9));c.stroke(L.M);
   c.restore()}
 function setLabels(){LABELS=[...(LOND?LOND.labs:[]),...(MAPD?MAPD.labs:[])]}
 function drawCanvas(v,W,H){const cv=$("mcv");if(!cv)return;const dpr=Math.min(window.devicePixelRatio||1,2);
   if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
   const c=cv.getContext("2d");c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);if(!MAPD&&!LOND)return;
   const k=W/v.w,s=dpr*k;c.setTransform(s,0,0,s,-v.x*s,-v.y*s);const L=MAPD?MAPD.L:null,px=n=>n/k,cl=(u,lo,hi)=>Math.max(lo,Math.min(hi,u*k));
-  c.fillStyle="#171b20";c.fillRect(v.x,v.y,v.w,v.h);
+  c.fillStyle=TC().bg;c.fillRect(v.x,v.y,v.w,v.h);
   if(LOND)drawLondon(c,v,k,px,cl);if(!L)return;
   c.save();c.beginPath();c.rect(FB.x,FB.y,FB.w,FB.h);c.clip();
   // styled to match the London-wide layer so Fulham blends in; extra detail (buildings, lanes, footpaths) only fades in close up
-  c.fillStyle="#1d3324";c.fill(L.G);c.fill(L.P);
-  c.fillStyle="#1b3a52";c.fill(L.A,"evenodd");
-  if(k>0.9){c.fillStyle="#1c2026";c.fill(L.B)}
+  c.fillStyle=TC().park;c.fill(L.G);c.fill(L.P);
+  c.fillStyle=TC().water;c.fill(L.A,"evenodd");
+  if(k>0.9){c.fillStyle=TC().bld;c.fill(L.B)}
   c.lineCap="round";c.lineJoin="round";
-  c.setLineDash([px(6),px(4)]);c.strokeStyle="#5f6875";c.lineWidth=px(cl(1,.5,1));c.stroke(L.L);
-  if(k>1.6){c.setLineDash([px(2),px(3)]);c.strokeStyle="#363d46";c.lineWidth=px(.6);c.stroke(L.F)}
+  c.setLineDash([px(6),px(4)]);c.strokeStyle=TC().rail;c.lineWidth=px(cl(1,.5,1));c.stroke(L.L);
+  if(k>1.6){c.setLineDash([px(2),px(3)]);c.strokeStyle=TC().foot;c.lineWidth=px(.6);c.stroke(L.F)}
   c.setLineDash([]);
-  if(k>0.6){c.strokeStyle="#2f363e";c.lineWidth=px(cl(2,.4,3));c.stroke(L.S)}
-  if(k>0.12){c.strokeStyle="#3b434d";c.lineWidth=px(cl(3,.4,5));c.stroke(L.R)}
-  c.strokeStyle="#5d6773";c.lineWidth=px(cl(4.5,.6,7));c.stroke(L.T);
-  c.strokeStyle="#8a7440";c.lineWidth=px(cl(6,.9,9));c.stroke(L.M);c.restore()}
+  if(k>0.6){c.strokeStyle=TC().minor;c.lineWidth=px(cl(2,.4,3));c.stroke(L.S)}
+  if(k>0.12){c.strokeStyle=TC().res;c.lineWidth=px(cl(3,.4,5));c.stroke(L.R)}
+  c.strokeStyle=TC().ter;c.lineWidth=px(cl(4.5,.6,7));c.stroke(L.T);
+  c.strokeStyle=TC().maj;c.lineWidth=px(cl(6,.9,9));c.stroke(L.M);c.restore()}
 fetch("map.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{MAPD=parseMap(t);setLabels();baseBuilt=false;mdraw()}).catch(()=>{});
 fetch("london.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{LOND=parseLondon(t);setLabels();baseBuilt=false;mdraw()}).catch(()=>{});
 function buildBase(svg){
@@ -962,18 +967,18 @@ function mdraw(){
   let PV=P.filter(p=>inV(p)||p.key===msel),capped=false;
   // ordinary places are painted on the canvas (fast at any zoom); recommended and selected ones stay as SVG on top
   PLAIN=PV.filter(p=>!p.rec&&p.key!==msel);{const cv=$("mcv"),c=cv&&cv.getContext("2d");if(c){const dpr=Math.min(window.devicePixelRatio||1,2),sc=dpr*W/v.w;c.setTransform(sc,0,0,sc,-v.x*sc,-v.y*sc);const rpx=u>6?1.6:u>2.5?2.4:u>1?3:3.5,r=rpx*u;
-    c.fillStyle="#C0C4C8";c.strokeStyle="rgba(23,27,32,.9)";c.lineWidth=(rpx>2?1:.5)*u;
+    c.fillStyle=TC().dot;c.strokeStyle=TC().dotS;c.lineWidth=(rpx>2?1:.5)*u;
     c.beginPath();for(const p of PLAIN){c.moveTo(p.x+r,p.y);c.arc(p.x,p.y,r,0,6.2832)}c.fill();if(rpx>2)c.stroke()}}
   PV=PV.filter(p=>p.rec||p.key===msel);
   $("mcount").textContent=`${P.length} on the map · ${P.filter(p=>p.rec).length} recommended`+(capped?" · zoom in to see every place here":"");
   const unr=PV.filter(p=>!p.d),rk=PV.filter(p=>p.d).sort((a,b)=>a.d.score-b.d.score);
   const pin=p=>{const sel=p.key===msel,low=false,r=3.5*u;
-    return `<circle data-k="${esc(p.key)}" cx="${p.x}" cy="${p.y}" r="${sel?r+4*u:r}" fill="#C0C4C8" stroke="${sel?"var(--ink)":"var(--map)"}" stroke-width="${(sel?2.5:1)*u}"><title>${esc(p.n)}</title></circle>`};
+    return `<circle data-k="${esc(p.key)}" cx="${p.x}" cy="${p.y}" r="${sel?r+4*u:r}" fill="var(--oth)" stroke="${sel?"var(--ink)":"var(--map)"}" stroke-width="${(sel?2.5:1)*u}"><title>${esc(p.n)}</title></circle>`};
   const star=p=>{const sel=p.key===msel,r=3.5*u;
-    return `<circle data-k="${esc(p.key)}" cx="${p.x}" cy="${p.y}" r="${sel?r+4*u:r}" fill="#4ADE80" stroke="${sel?"var(--ink)":"#1C1F1E"}" stroke-width="${(sel?2.5:1)*u}" style="cursor:pointer"><title>${esc(p.n)} (recommended)</title></circle>`};
+    return `<circle data-k="${esc(p.key)}" cx="${p.x}" cy="${p.y}" r="${sel?r+4*u:r}" fill="var(--rec)" stroke="${sel?"var(--ink)":"var(--dstroke)"}" stroke-width="${(sel?2.5:1)*u}" style="cursor:pointer"><title>${esc(p.n)} (recommended)</title></circle>`};
   g+=unr.filter(p=>!p.rec).map(pin).join("")+rk.filter(p=>!p.rec).map(pin).join("")+PV.filter(p=>p.rec).map(star).join("");
   const top=new Set(rk.slice(-5).map(p=>p.key));
-  PV.forEach(p=>{if(p.key===msel){g+=`<text x="${p.x+(p.rec?11:9)*u}" y="${p.y+4*u}" font-size="${(p.rec?13:p.d?13:11.5)*u}" font-weight="${p.d||p.rec?700:500}" fill="${p.rec?"#4ADE80":"var(--ink)"}" pointer-events="none" class="pl">${esc(p.n.length>24?p.n.slice(0,22)+"…":p.n)}</text>`}});
+  PV.forEach(p=>{if(p.key===msel){g+=`<text x="${p.x+(p.rec?11:9)*u}" y="${p.y+4*u}" font-size="${(p.rec?13:p.d?13:11.5)*u}" font-weight="${p.d||p.rec?700:500}" fill="${p.rec?"var(--rec)":"var(--ink)"}" pointer-events="none" class="pl">${esc(p.n.length>24?p.n.slice(0,22)+"…":p.n)}</text>`}});
   $("mtop").innerHTML=g;
   mcard(P.find(p=>p.key===msel));
 }
@@ -1304,16 +1309,17 @@ const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).con
   const z=box.querySelector(".zoom");if(z)z.style.display="none";
   const el=document.createElement("div");el.id="mbx";el.style.cssText="position:absolute;inset:0";box.insertBefore(el,box.firstChild);
   box.style.touchAction="auto";
-  let map=null,ready=false;
-  function init(){if(map)return;map=new mapboxgl.Map({container:el,style:"mapbox://styles/mapbox/dark-v11",center:[-0.118,51.509],zoom:10.2,attributionControl:true});
+  let map=null,ready=false;const LT=()=>document.documentElement.dataset.theme==="light",STY=()=>LT()?"mapbox://styles/mapbox/light-v11":"mapbox://styles/mapbox/dark-v11",COL=()=>LT()?{rec:"#15803D",oth:"#6B7280",st:"#FFFFFF",sel:"#111111",os:"#F1F0EB"}:{rec:"#4ADE80",oth:"#C0C4C8",st:"#1C1F1E",sel:"#ffffff",os:"#171b20"};
+  function init(){if(map)return;map=new mapboxgl.Map({container:el,style:STY(),center:[-0.118,51.509],zoom:10.2,attributionControl:true});
     map.addControl(new mapboxgl.NavigationControl({showCompass:false}),"top-right");
     map.addControl(new mapboxgl.GeolocateControl({positionOptions:{enableHighAccuracy:true},trackUserLocation:true,showUserLocation:true,showUserHeading:true}),"top-right");
-    map.on("load",()=>{map.addSource("pl",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
-      map.addLayer({id:"plain",type:"circle",source:"pl",filter:["==",["get","r"],0],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,1.6,13,3.5,16,6],"circle-color":"#C0C4C8","circle-stroke-width":["interpolate",["linear"],["zoom"],11,0,13,1],"circle-stroke-color":"#171b20"}});
-      map.addLayer({id:"rec",type:"circle",source:"pl",filter:["==",["get","r"],1],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,2,13,4,16,6.5],"circle-color":"#4ADE80","circle-stroke-width":1,"circle-stroke-color":"#1C1F1E"}});
-      map.addLayer({id:"sel",type:"circle",source:"pl",filter:["==",["get","s"],1],paint:{"circle-radius":10,"circle-color":"rgba(0,0,0,0)","circle-stroke-width":2.5,"circle-stroke-color":"#ffffff"}});
-      ["plain","rec"].forEach(l=>{map.on("click",l,e=>{const f=e.features&&e.features[0];if(f){msel=f.properties.k;mdraw()}});map.on("mouseenter",l,()=>map.getCanvas().style.cursor="pointer");map.on("mouseleave",l,()=>map.getCanvas().style.cursor="")});
-      ready=true;mdraw()})}
+    let hooked=false;map.on("style.load",()=>{const C=COL();["sel","rec","plain"].forEach(i=>{if(map.getLayer(i))map.removeLayer(i)});if(map.getSource("pl"))map.removeSource("pl");map.addSource("pl",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
+      map.addLayer({id:"plain",type:"circle",source:"pl",filter:["==",["get","r"],0],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,1.6,13,3.5,16,6],"circle-color":C.oth,"circle-stroke-width":["interpolate",["linear"],["zoom"],11,0,13,1],"circle-stroke-color":C.os}});
+      map.addLayer({id:"rec",type:"circle",source:"pl",filter:["==",["get","r"],1],paint:{"circle-radius":["interpolate",["linear"],["zoom"],9,2,13,4,16,6.5],"circle-color":C.rec,"circle-stroke-width":1,"circle-stroke-color":C.st}});
+      map.addLayer({id:"sel",type:"circle",source:"pl",filter:["==",["get","s"],1],paint:{"circle-radius":10,"circle-color":"rgba(0,0,0,0)","circle-stroke-width":2.5,"circle-stroke-color":C.sel}});
+      if(!hooked){hooked=true;["plain","rec"].forEach(l=>{map.on("click",l,e=>{const f=e.features&&e.features[0];if(f){msel=f.properties.k;mdraw()}});map.on("mouseenter",l,()=>map.getCanvas().style.cursor="pointer");map.on("mouseleave",l,()=>map.getCanvas().style.cursor="")})}
+      ready=true;lastKey="";mdraw()})}
+  window.venuThemeHook=()=>{if(map){ready=false;map.setStyle(STY(),{diff:false})}};
   let lastKey="";
   mdraw=function(){if($("v-map").hidden)return;init();map.resize();
     const pk=[...MST.type,"|",...MST.occ,"|",...MST.cuis,"|",mst.s,ALL.length,XTRA.length,RECSET().size].join(",");if(pk!==PKEY||!PCACHE){PCACHE=pins();PKEY=pk}const P=PCACHE;
@@ -1375,5 +1381,17 @@ button.open:hover{text-decoration-color:var(--ink)}button.open:focus-visible{out
 .row{cursor:pointer}
 </style>
 
+<script>
+(function(){const b=document.getElementById("thm"),R=document.documentElement;
+const SUN='<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+MOON='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.8A5.8 5.8 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3z" fill="currentColor"/></svg>';
+function label(){const l=R.dataset.theme==="light";b.innerHTML=(l?MOON:SUN)+(l?"Dark":"Light");b.setAttribute("aria-label",l?"Switch to white text on black":"Switch to black text on white");b.title=b.getAttribute("aria-label")}
+function apply(t,save){R.dataset.theme=t;if(save){try{localStorage.setItem("venu-theme",t)}catch(e){}}label();
+  try{if(window.venuThemeHook)window.venuThemeHook(t)}catch(e){}
+  try{const m=document.getElementById("v-map");if(m&&!m.hidden&&typeof mdraw==="function")mdraw()}catch(e){}}
+b.addEventListener("click",()=>apply(R.dataset.theme==="light"?"dark":"light",true));
+try{matchMedia("(prefers-color-scheme: light)").addEventListener("change",e=>{let t=null;try{t=localStorage.getItem("venu-theme")}catch(_){}if(!t)apply(e.matches?"light":"dark",false)})}catch(e){}
+label()})();
+</script>
 </body>
 </html>
