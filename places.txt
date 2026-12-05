@@ -8263,7 +8263,7 @@ w29243010	R	Refreshments House	Other		Golders Green	51.56802	-0.18497	O	Sit-down
 w29391600	P	East Putney Tavern		94-98 Upper Richmond Road, SW15 2SP	Putney	51.45974	-0.21114		Pub serving beer, wine and spirits.
 w30729269	P	The Alwyne Castle		83 St. Paul's Road, N1 2LY	Highbury	51.54659	-0.09848	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w30741911	P	The Florence			Islington	51.54077	-0.10198		Pub serving beer, wine and spirits.
-w30838121	P	Queen Adelaide		35 Putney Bridge Road, SW18 1NP	Wandsworth	51.45988	-0.19932		Pub serving Charles Wells beer, wine and spirits.
+w30838121	P	Queen Adelaide		35 Putney Bridge Road, SW18 1NP	Wandsworth	51.45988	-0.19932	S	Pub serving Charles Wells beer, wine and spirits.
 w31025059	P	The Pig & Butcher		80 Liverpool Road, N1 0QD	Islington	51.53731	-0.10674	Q	Pub serving beer, wine and spirits.
 w31052744	P	The Drapers Arms		44 Barnsbury Street, N1 1ER	Barnsbury	51.54053	-0.10845	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w31200563	P	The Tattershall Castle		Victoria Embankment, SW1A 2HR	Waterloo	51.50449	-0.12255		Pub serving beer, wine and spirits.
@@ -8362,7 +8362,7 @@ w67555374	B	Must		63 South End Road, NW3 2RR	Hampstead	51.55572	-0.16687	C	Bar s
 w67555386	R	Curry Paradise	Indian	49 South End Road, NW3 2QB	Hampstead	51.55534	-0.16665		Indian cuisine.
 w67827145	P	The Roebuck		15 Pond Street, NW3 2PN	Belsize Park	51.55382	-0.16758		Pub serving beer, wine and spirits.
 w68155984	R	Wagamama	Pan-Asian	17 Bedford Street	Covent Garden	51.51072	-0.12487		Asian cuisine.
-w68424243	P	The Alpaca		84-86 Essex Road, N1 8LU	Islington	51.53840	-0.09895	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+w68424243	P	The Alpaca		84-86 Essex Road, N1 8LU	Islington	51.53840	-0.09895	OS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w68510578	P	Myddleton Arms		52 Canonbury Road, N1 2HS	Islington	51.54179	-0.09765	O	Pub serving beer, wine and spirits. Outdoor seating.
 w68807961	P	The Theodore Bullfrog		26-30 John Adam Street, WC2N 6HL	Covent Garden	51.50883	-0.12390		Pub serving beer, wine and spirits.
 w70298958	P	The Clerk & Well		156 Clerkenwell Road, EC1R 5DU	Holborn	51.52214	-0.11065	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
@@ -8394,7 +8394,7 @@ w72041480	R	Pyrá	Spanish & tapas	6a-8a Lonsdale Road, NW6 6RD	Queen's Park	51.5
 w72140257	R	Pizza Hut	Pizza	56/59 Strand, WC2N 5LR	Covent Garden	51.50943	-0.12344		Pizza, with vegan options. Takeaway available.
 w72140289	R	Bella Italia	Italian	65-72 Strand, WC2N 5LR	Covent Garden	51.50964	-0.12288		Italian cuisine.
 w72140300	R	Zizzi	Italian	75-76 Strand, WC2R 0DE	Covent Garden	51.50992	-0.12221		Italian cuisine, with vegan options.
-w72247006	P	The Cherry Tree		31-33 Grove Vale, SE22 8EQ	East Dulwich	51.46157	-0.07902		Pub serving beer, wine and spirits.
+w72247006	P	The Cherry Tree		31-33 Grove Vale, SE22 8EQ	East Dulwich	51.46157	-0.07902	S	Pub serving beer, wine and spirits.
 w72247039	R	Chern Thai	Thai	39 Grove Vale, SE22 8EQ	East Dulwich	51.46157	-0.07870		Thai cuisine.
 w72773168	B	Brondes Age		328 Kilburn High Road, NW6 2QN	Kilburn	51.54545	-0.20183	CO	Bar serving cocktails and other drinks.
 w72849841	R	Bara	Other	44-46 Choumert Road, SE15 4SE	Peckham	51.46807	-0.06917		Sit-down restaurant.
@@ -8431,13 +8431,13 @@ w77754135	R	So Noodles	Chinese	134 Southwark Street, SE1 0SW	Southwark	51.50640	
 w77755297	P	The Founders Arms		52 Hopton Street, SE1 9JH	Southwark	51.50851	-0.10158	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w77765230	R	Mar i Terra	Spanish & tapas	14 Gambia Street, SE1 0XH	Southwark	51.50432	-0.10273		Spanish cuisine.
 w77765241	P	Lord Nelson		243 Union Street, SE1 0LR	Southwark	51.50342	-0.10267	O	Pub serving beer, wine and spirits. Outdoor seating.
-w77765242	P	UJ		225 Union Street, SE1 0LR	Southwark	51.50353	-0.10159	O	Pub serving beer, wine and spirits. Outdoor seating.
+w77765242	P	UJ		225 Union Street, SE1 0LR	Southwark	51.50353	-0.10159	OS	Pub serving beer, wine and spirits. Outdoor seating.
 w77830773	R	RSJ	Other	33 Coin Street, SE1 9NR	Waterloo	51.50609	-0.10984		Brasserie dishes.
 w78230784	P	The Red Bull		116 Peckham High Street, SE15 5ED	Peckham	51.47382	-0.06799		Pub serving beer, wine and spirits.
 w78342499	B	Social		133 Copeland Road, SE15 3SN	Peckham	51.46987	-0.06671	CO	Bar serving cocktails and other drinks.
 w78765631	P	The Nags Head		231-235 Rye Lane, SE15 4TP	Peckham	51.46718	-0.06588	S	Pub serving beer, wine and spirits.
 w79220690	R	Babette	Italian	57 Nunhead Lane, SE15 3TR	Nunhead	51.46404	-0.06201		Italian cuisine.
-w79220804	P	The Angel Oak		29-31 Peckham Rye, SE15 3NX	Nunhead	51.46462	-0.06551	O	Pub serving real ales, wine and spirits. Outdoor seating.
+w79220804	P	The Angel Oak		29-31 Peckham Rye, SE15 3NX	Nunhead	51.46462	-0.06551	OS	Pub serving real ales, wine and spirits. Outdoor seating.
 w79504992	P	The Jeremy Bentham		31 University Street, WC1E 6JL	Fitzrovia	51.52354	-0.13560	O	Pub serving beer, wine and spirits. Outdoor seating.
 w79813535	P	The Lock Tavern		35 Chalk Farm Road, NW1 8AJ	Chalk Farm	51.54284	-0.14771	O	Pub serving beer, wine and spirits. Outdoor seating.
 w80208385	P	The Sun Tavern		66 Long Acre	Covent Garden	51.51399	-0.12263		Pub serving beer, wine and spirits.
@@ -8450,7 +8450,7 @@ w82105873	P	The Golden Anchor		16 Evelina Road, SE15 2DX	New Cross Gate	51.46949
 w82459256	P	The Swan at The Globe		21 New Globe Walk, SE1 9DT	Southwark	51.50824	-0.09659	AO	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w82732716	P	George Canning		123 Grove Lane, SE5 8BG	Camberwell	51.46806	-0.08613	S	Pub serving beer, wine and spirits.
 w82770789	P	The Rake		14a Winchester Walk, SE1 9AG	The Borough	51.50619	-0.09127		Pub serving craft beer beer, wine and spirits.
-w82770796	P	The Barrowboy & Banker		6-8 Borough High Street, SE1 9QQ	The Borough	51.50625	-0.08866		Pub serving beer, wine and spirits.
+w82770796	P	The Barrowboy & Banker		6-8 Borough High Street, SE1 9QQ	The Borough	51.50625	-0.08866	S	Pub serving beer, wine and spirits.
 w82770800	R	Black & Blue	Other	Rochester Walk, SE1 9AF	The Borough	51.50594	-0.09134		Sit-down restaurant.
 w82770817	P	The Anchor		34 Bank End, SE1 9EF	Southwark	51.50726	-0.09304	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 w82770830	R	Boro Bistro	French	6-10 Borough High Street, SE1 9QQ	The Borough	51.50616	-0.08873		French cuisine.
