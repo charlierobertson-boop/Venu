@@ -18,7 +18,11 @@ ids = set(l.split("\t")[0] for l in open("places.txt", encoding="utf-8"))
 A = 'nwr["amenity"~"^(restaurant|pub|bar|cafe|nightclub|fast_food|biergarten|food_court|ice_cream)$"]'
 bb = "(51.28,-0.52,51.70,0.34)"
 q = "[out:json][timeout:300];(" + "".join(f'{A}["{t}"]{bb};' for t in ["image", "wikimedia_commons", "wikidata"]) + ");out tags;"
-ov = J("https://overpass-api.de/api/interpreter", ("data=" + urllib.parse.quote(q)).encode())
+ov = None
+for ep in ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]:
+    ov = J(ep, ("data=" + urllib.parse.quote(q)).encode())
+    if ov and "elements" in ov: break
+    time.sleep(10)
 rows = [(e["type"][0] + str(e["id"]), e.get("tags", {})) for e in ov["elements"]]
 rows = [r for r in rows if r[0] in ids]
 print("tagged venues in Venu:", len(rows))
