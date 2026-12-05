@@ -728,9 +728,12 @@ function rateForm(key,f){
 <label class="wide">Drinks<input name="dn" maxlength="120" placeholder="Wine list, cocktails, beer, mark-ups…" value="${esc(r.dn||"")}"></label>
 <div class="acts2"><button class="btn" type="submit">Save review</button><button class="btn ghost" type="button" data-acancel>Cancel</button>${OWN[key]?`<button class="btn ghost" type="button" data-adel>Remove review</button>`:""}<p class="msg">Price per head: a typical three courses with half a bottle of wine and service, to match the guide figures.</p></div></form>`;
 }
+// Search text: ignore case, accents, apostrophes and a leading "The", "A" or "An", so "robertson" finds "The Robertson" and "the robertson" finds "Robertson"
+function deart(t){return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’'`]/g,"").replace(/\s+/g," ").trim().replace(/^(the|a|an) (?=\S)/,"")}
+function nameHas(hay,q){const h=(hay||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’'`]/g,"").replace(/\s+/g," ");return h.includes(q)}
 function alist(){
-  const q=ast.q.trim().toLowerCase(),scoreOf={};ALL.forEach(d=>scoreOf[d.key]=d);
-  const L=extras().concat(FSA,LONP).filter(f=>!HID.includes(f.id)&&!(WEB_HIDE.includes(f.id)&&!OWN["o_"+f.id])&&(!ast.t||f.t===ast.t)&&(!q||(f.n+" "+f.a).toLowerCase().includes(q))&&(!ast.s||(ast.s==="done")===(!!OWN[placeKey(f.extra?{h:f.key}:f)]||(!!f.h&&false))));
+  const q=deart(ast.q),scoreOf={};ALL.forEach(d=>scoreOf[d.key]=d);
+  const L=extras().concat(FSA,LONP).filter(f=>!HID.includes(f.id)&&!(WEB_HIDE.includes(f.id)&&!OWN["o_"+f.id])&&(!ast.t||f.t===ast.t)&&(!q||nameHas(f.n+" "+f.a,q))&&(!ast.s||(ast.s==="done")===(!!OWN[placeKey(f.extra?{h:f.key}:f)]||(!!f.h&&false))));
   $("acount").textContent=`${L.length} place${L.length===1?"":"s"}${isOwner?` · ${Object.keys(OWN).filter(k=>okR(OWN[k])).length} reviewed by you`:""}`;
   $("arows").innerHTML=L.slice(0,ast.n).map(f=>{
     const key=f.extra?f.key:placeKey(f),d=scoreOf[key],mine=OWN[key];
@@ -1184,8 +1187,8 @@ const LEV=(a,b,max)=>{if(Math.abs(a.length-b.length)>max)return max+1;let p=Arra
 // Name search: 0 exact, 1 starts with, 2 a word starts with, 3 contains, 4-5 close spelling; -1 no match
 let NSQ=null,NSC=new Map();
 function nscore(d){if(!FQ)return 0;if(NSQ!==FQ){NSQ=FQ;NSC=new Map()}if(NSC.has(d.key))return NSC.get(d.key);
-  const q=NRM(FQ),n=NRM(d.n),n2=n.replace(/^the /,"");let r=-1;
-  if(!q)r=0;else if(n===q||n2===q)r=0;else if(n.startsWith(q)||n2.startsWith(q))r=1;else if((" "+n).includes(" "+q))r=2;else if(n.includes(q)||n.replace(/ /g,"").includes(q.replace(/ /g,"")))r=3;
+  const ART=/^(the|a|an) /,q0=NRM(FQ),q=q0.replace(ART,"")||q0,n=NRM(d.n),n2=n.replace(ART,"");let r=-1;
+  if(!q)r=0;else if(n===q||n2===q||n===q0)r=0;else if(n.startsWith(q)||n2.startsWith(q)||n.startsWith(q0))r=1;else if((" "+n).includes(" "+q))r=2;else if(n.includes(q)||n.replace(/ /g,"").includes(q.replace(/ /g,"")))r=3;
   else if(q.length>=3){const mx=q.length>=7?2:1,W=n.split(" ");const pre=LEV(q,n2.slice(0,q.length),mx);if(pre<=mx)r=3+pre;else{for(let i=0;i<W.length&&r<0;i++){const w=W.slice(i).join(" ").slice(0,q.length);const e=LEV(q,w,mx);if(e<=mx)r=4+e}}}
   NSC.set(d.key,r);return r}
 const fqm=d=>!FQ||nscore(d)>=0;
@@ -1252,7 +1255,7 @@ async function saveRecs(next){try{await dbRef.doc("owner/recs").set({items:next}
 let GEO=null,NEAR=null;
 const gnorm=s=>s.toLowerCase().replace(/[’']/g,"").replace(/[.]/g," ").replace(/&/g," and ").replace(/\s+/g," ").trim()
   .replace(/ (rd)$/," road").replace(/ (st)$/," street").replace(/ (ave|av)$/," avenue").replace(/ (ln)$/," lane").replace(/ (sq)$/," square").replace(/ (pl)$/," place").replace(/ (gdns)$/," gardens").replace(/ (cres)$/," crescent").replace(/ (tce)$/," terrace").replace(/^st /,"saint ").replace(/ st /," saint ");
-const gkey=s=>gnorm(s).replace(/^saint /,"st ").replace(/ saint /," st ");
+const gkey=s=>gnorm(s).replace(/^(the|a|an) (?=\S)/,"").replace(/^saint /,"st ").replace(/ saint /," st ");
 async function loadGeo(){if(GEO)return GEO;const t=await (await fetch("geo.txt")).text();GEO={};
   for(const l of t.split("\n")){const[k,n,la,lo]=l.split("\t");if(!lo)continue;const key="PSD".includes(k)?n:gkey(n);(GEO[k]=GEO[k]||new Map());const m=GEO[k];if(!m.has(key))m.set(key,[]);m.get(key).push([+la,+lo,n])}return GEO}
 const miles=(a,b)=>{const dy=(a[0]-b[0])*69.1,dx=(a[1]-b[1])*69.1*Math.cos(a[0]*Math.PI/180);return Math.hypot(dx,dy)};
@@ -1287,8 +1290,8 @@ $("rgeo").addEventListener("click",()=>{const msg=$("rnearmsg");if(!navigator.ge
 function recs(){const box=$("reclist");if(!box)return;mdraw();
   const own=false,add=$("recadd");add.hidden=true;
   if(own&&!add.dataset.on){add.dataset.on=1;add.innerHTML=`<details class="star" open><summary>Choose your recommendations</summary><p class="meta">Tap the star next to each place you recommend. Starred places appear below, in the order you star them.</p><input type="search" id="starq" placeholder="Search by name" aria-label="Search places to star" autocomplete="off"><div id="starlist"></div></details>`}
-  if(own){const have=new Set(RECS.map(r=>r.k)),q=($("starq").value||"").trim().toLowerCase();
-    const P=POOL().slice().sort((a,b)=>AZ(a.n,b.n)).filter(d=>!q||(d.n+" "+(d.a||"")).toLowerCase().includes(q));
+  if(own){const have=new Set(RECS.map(r=>r.k)),q=deart($("starq").value);
+    const P=POOL().slice().sort((a,b)=>AZ(a.n,b.n)).filter(d=>!q||nameHas(d.n+" "+(d.a||""),q));
     $("starlist").innerHTML=P.slice(0,100).map(d=>{const on=have.has(d.key);return `<div class="sr2"><button type="button" class="sbtn${on?" on":""}" data-star="${esc(d.key)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} Recommended: ${esc(d.n)}">${on?"★":"☆"}</button><span><b>${esc(d.n)}</b><span class="meta"> · ${esc(TYPEOF(d))} · ${esc(CUIS(d))}</span></span></div>`}).join("")+(P.length>100?`<p class="meta">Showing 100 of ${P.length}. Type a name or area to find the rest.</p>`:"")||`<p class="meta">No places match.</p>`;
     $("recmsg2")&&($("recmsg2").textContent=recMsg)}
   const byK=new Map(POOL().map(d=>[d.key,d]));
@@ -1297,8 +1300,8 @@ function recs(){const box=$("reclist");if(!box)return;mdraw();
   if(!ALLR.length){box.innerHTML=`<div class="empty">${own?"No recommendations yet. Add your first place above.":"Recommendations are coming soon."}</div>`;return}
   // filters: location, search, and the same Type / Occasion / Cuisine choices as Find a place
   const areaOf=d=>d.ar||(String(d.key).startsWith("l_")?"London":"Fulham");
-  const rq=($("rq").value||"").trim().toLowerCase(),ra=$("rarea").value;
-  const rmatch=(d,skip)=>(!ra||skip==="area"||areaOf(d)===ra)&&(!rq||rq.split(/\s+/).every(w=>(d.n+" "+(d.a||"")+" "+areaOf(d)+" "+CUIS(d)).toLowerCase().includes(w)))&&FG.every(g=>g.id===skip||!RST[g.id].size||g.get(d).some(v=>RST[g.id].has(v)));
+  const rq=deart($("rq").value),ra=$("rarea").value;
+  const rmatch=(d,skip)=>(!ra||skip==="area"||areaOf(d)===ra)&&(!rq||rq.split(/\s+/).every(w=>nameHas(d.n+" "+(d.a||"")+" "+areaOf(d)+" "+CUIS(d),w)))&&FG.every(g=>g.id===skip||!RST[g.id].size||g.get(d).some(v=>RST[g.id].has(v)));
   const ac={};ALLR.filter(x=>rmatch(x.d,"area")).forEach(x=>{const a=areaOf(x.d);ac[a]=(ac[a]||0)+1});
   $("rarea").innerHTML=`<option value="">All of London</option>`+Object.keys(ac).concat(ra&&!ac[ra]?[ra]:[]).sort().map(a=>`<option value="${esc(a)}"${a===ra?" selected":""}>${esc(a)} (${ac[a]||0})</option>`).join("");
   $("rchips").innerHTML=chipsHTML(RST,ALLR.map(x=>x.d),rmatch,"rg");
