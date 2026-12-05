@@ -1134,9 +1134,13 @@ function CUIS(d){if(CUIS_X[d.key])return CUIS_X[d.key];const t=TYPEOF(d);
   else if(t==="Bar"&&!d.cu)src=inner&&!/brunch/i.test(inner)?inner.toLowerCase():"bar";
   for(const[r,n]of CUIS_R)if(r.test(src))return n;
   return d.cu||d.c||"Other"}
-const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing","Outdoor seating","Dog-friendly"];
+const OCC_L=["Brunch","Bottomless brunch","Breakfast meeting","Afternoon tea","Coffee","Coffee & work","Sunday roast","Drinks","Watch sport","Live music","Late-night food","Night out & dancing","Outdoor seating","Dog-friendly"];
 const OCC_X={};
 const OCC_FL={A:"Afternoon tea",H:"Brunch",Y:"Bottomless brunch",M:"Breakfast meeting",K:"Coffee & work",L:"Live music",F:"Late-night food",D:"Dog-friendly"};
+// Coffee: dedicated coffee shops only (never restaurants, pubs, bars, bakeries or greasy spoons that happen to serve coffee)
+const COFFEE_K=new Set(["l_n10200371934", "l_n11274746222", "l_n12569504100", "l_n12572476254", "l_n13634112822", "l_n13913062903", "l_n14178877182", "l_n14181043726", "l_n1419164432", "l_n2457229991", "l_n372519553", "l_n3730488619", "l_n4185611903", "l_n443029946", "l_n5305322126", "l_n5456244922", "l_n6384451253", "l_n692190694", "l_n8112512536", "l_w153261285", "l_w155419720", "l_w224737388", "l_w276146744", "l_w366327526", "l_w823425491"]);
+const COFFEE_RX=/coffee shop|coffee chain|coffee bar|coffee house|coffee and wine|speciali?ty coffee|roasters?\b|roasting|roastery|espresso bar|filter brews?/i,COFFEE_NM=/coffee|espresso|kaff|koff|roaster|roastery|barista/i;
+function isCoffee(d){if(!d||d.t!=="Café")return false;if(COFFEE_K.has(d.key))return true;const n=d.note||"";if(/bubble tea|milk tea/i.test(n))return false;return COFFEE_RX.test(n)||COFFEE_NM.test(d.n||"")}
 function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE[d.key]||"",t=TYPEOF(d),o=[];
   if(NIGHT[d.key])o.push("Night out & dancing");
   // Cocktails: places whose description or drinks note mentions cocktails, plus cocktail bars we know serve them
@@ -1154,7 +1158,8 @@ function OCCS(d){const n=(d.note||"")+" "+(d.dn||"")+(d.basic?" "+d.n:""),V=VIBE
   
   if(V.includes("O")||d.out)o.push("Outdoor seating");
   if(d.occ)d.occ.forEach(x=>{if(!o.includes(x))o.push(x)});
-  return[...new Set(o)]}
+  const cf=isCoffee(d);if(cf)o.push("Coffee");
+  return[...new Set(o)].filter(x=>x!=="Coffee & work"||cf)}
 const VIBE_L=[["R","Romantic"],["C","Cosy"],["L","Lively"],["X","Relaxed & casual"],["F","Formal & smart"]];
 const VIBES_OF=d=>VIBE_L.filter(([c])=>(VIBE[d.key]||"").includes(c)).map(v=>v[1]);
 function EXTRAS(d){const o=[],V=VIBE[d.key]||"";if(V.includes("O")||d.out)o.push("Outdoor seating");if(CRIT[d.key])o.push("Critics' choice");if(d.byo||/\bBYO\b/.test(d.note||""))o.push("Bring your own drink");return o}
