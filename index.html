@@ -116,7 +116,7 @@ select{width:100%;height:44px;margin-top:6px;padding:0 10px;border:1px solid var
   <p class="lede">Search, or tap what you're after, and we'll show the places in <span class="an">Fulham</span> that fit.</p>
 </header>
 <section class="wrap fx" aria-label="Filters">
-  <div class="fsearch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="fq" placeholder="Search by name, e.g. Dishoom" aria-label="Search places by name" autocomplete="off"></div>
+  <div class="fsearch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="fq" placeholder="Search by name, cuisine, occasion or type, e.g. Dishoom, Thai, brunch, pub" aria-label="Search places by name, cuisine, occasion or type" autocomplete="off"></div>
   <div id="fgroups"></div>
   <div class="fbar"><span id="fcount" role="status"></span><label>Order <select id="fsort"><option value="near">Nearest first</option><option value="pick">Recommended first</option><option value="az">A to Z</option></select></label><span id="fnearmsg" class="meta" style="flex-basis:100%;font-size:14px;color:var(--mute)"></span><button type="button" class="btn ghost" id="fclear">Clear all</button></div>
 </section>
@@ -1195,7 +1195,13 @@ function nscore(d){if(!FQ)return 0;if(NSQ!==FQ){NSQ=FQ;NSC=new Map()}if(NSC.has(
   const ART=/^(the|a|an) /,q0=NRM(FQ),q=q0.replace(ART,"")||q0,n=NRM(d.n),n2=n.replace(ART,"");let r=-1;
   if(!q)r=0;else if(n===q||n2===q||n===q0)r=0;else if(n.startsWith(q)||n2.startsWith(q)||n.startsWith(q0))r=1;else if((" "+n).includes(" "+q))r=2;else if(n.includes(q)||n.replace(/ /g,"").includes(q.replace(/ /g,"")))r=3;
   else if(q.length>=3){const mx=q.length>=7?2:1,W=n.split(" ");const pre=LEV(q,n2.slice(0,q.length),mx);if(pre<=mx)r=3+pre;else{for(let i=0;i<W.length&&r<0;i++){const w=W.slice(i).join(" ").slice(0,q.length);const e=LEV(q,w,mx);if(e<=mx)r=4+e}}}
+  if((r<0||r>3)&&q.length>=3&&labelHit(d,q))r=3.5;
   NSC.set(d.key,r);return r}
+// Search also matches a place's cuisine, occasion and type labels (never its description). Every word typed must match the start of a word in the name or one of those labels.
+const LSTOP=new Set(["and","for","with","in","to","of","place","places","venue","venues","venu","venus","food","near","me","shop","shops","spot","spots","london"]);
+function labelHit(d,q){const words=q.split(" ").filter(w=>w&&!LSTOP.has(w));if(!words.length)return false;
+  const toks=(NRM(d.n)+" "+NRM([TYPEOF(d),...FG.flatMap(g=>g.get(d))].map(x=>x==="Café & coffee shop"?"Café":x).join(" "))).split(" ");
+  return words.every(w=>{const ws=w.length>3?w.replace(/(es|s)$/,""):w;return toks.some(t=>t.startsWith(w)||(ws.length>=3&&t.startsWith(ws)))})}
 const fqm=d=>!FQ||nscore(d)>=0;
 const fmatch=(d,skip)=>fqm(d)&&FG.every(g=>g.id===skip||!FST[g.id].size||g.get(d).some(v=>FST[g.id].has(v)));
 // One chip panel for Find a place, Recommended and the Map: same groups, same order, same counting, same behaviour.
@@ -1211,7 +1217,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   const RI=new Map(recOrder().map((r,i)=>[r.k,i])),ro=d=>RI.has(d.key)?RI.get(d.key):1e6;if(FSORT==="near"&&!FPOS&&!FGEO){FGEO=1;if(navigator.geolocation){navigator.geolocation.getCurrentPosition(p=>{FPOS=[p.coords.latitude,p.coords.longitude];FGEO=2;ffind()},()=>{FGEO=3;ffind()},{timeout:10000,maximumAge:300000})}else FGEO=3}
   const nm=$("fnearmsg");if(nm)nm.textContent=FSORT!=="near"?"":FPOS?"Nearest to you first.":FGEO===3?"We couldn't get your location, so recommended places come first, A to Z.":"Finding your location to show the nearest places first…";
   const FD=new Map();if(FSORT==="near"&&FPOS)L.forEach(d=>{const ll=LLK[d.key]||d.ll;FD.set(d.key,ll?miles(FPOS,ll):Infinity)});
-  if(FQ&&L.some(d=>nscore(d)<=3))L=L.filter(d=>nscore(d)<=3);if(FQ)L.sort((a,b)=>nscore(a)-nscore(b)||(FPOS&&FSORT==="near"?FD.get(a.key)-FD.get(b.key):0)||AZ(a.n,b.n));else if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
+  if(FQ&&L.some(d=>nscore(d)<=3.5))L=L.filter(d=>nscore(d)<=3.5);if(FQ)L.sort((a,b)=>nscore(a)-nscore(b)||(FPOS&&FSORT==="near"?FD.get(a.key)-FD.get(b.key):0)||AZ(a.n,b.n));else if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
   $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venus`;
   $("fclear").hidden=!any;
