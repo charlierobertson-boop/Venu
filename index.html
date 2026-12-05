@@ -207,7 +207,7 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
 .mcard .acts3{display:flex;gap:8px;flex-wrap:wrap}
 .mcard .acts3 a,.mcard .acts3 button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font-weight:600;text-decoration:none;cursor:pointer;font-size:15px}
 .mcard .acts3 a.pri{background:var(--teal);color:var(--bg);border-color:var(--teal)}
-.mnote{font-size:13px;color:var(--mute);margin:8px 0 0}
+.mnote{font-size:13px;color:var(--mute);margin:8px 0 0}.mattr{position:absolute;right:6px;bottom:4px;font-size:10px;color:var(--mute);opacity:.5;text-decoration:none;z-index:2}.mattr:hover{opacity:1}#credits{font-size:11px;color:var(--mute);opacity:.7}#credits summary{cursor:pointer;list-style:none;font-size:11px}#credits summary::-webkit-details-marker{display:none}#credits p{font-size:11px!important;margin:6px 0 0}#credits a{color:inherit}
 </style>
 <div id="v-graph" class="view" hidden>
 <header class="wrap head">
@@ -260,8 +260,9 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
     <div class="legend" aria-hidden="true"><span><i style="background:var(--rec);width:8px;height:8px"></i>Venu recommendations</span><span><i style="background:var(--oth);width:8px;height:8px"></i>Other places</span></div>
     <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zres" class="sm" aria-label="Back to the starting view">Reset</button></div>
     <div class="mcard" id="mcard" hidden></div>
+    <a class="mattr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" title="Map data © OpenStreetMap contributors">© OSM</a>
   </div>
-  <p class="mnote">Pins use each place's recorded location, which is sometimes the postcode centre, so neighbouring pins can sit together. A few places with no recorded location aren't shown. Map data © OpenStreetMap contributors.</p>
+  <p class="mnote">Pins use each place's recorded location, which is sometimes the postcode centre, so neighbouring pins can sit together. A few places with no recorded location aren't shown.</p>
 </section>
 </div>
 
@@ -356,9 +357,9 @@ h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 12px;letter-spacing
 <footer class="wrap foot">
   <div><h3>How the list is put together</h3>
     <p>Restaurants, pubs, bars and clubs across London. Descriptions, vibes and occasions come from what critics, guides and diners say about each place. </p></div>
-  <div id="credits"><h3>Sources and credits</h3>
+  <details id="credits"><summary>Sources and credits</summary>
     <p>Map data and the London list of places © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, available under the Open Database Licence. Map tiles data via <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> and <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a>. Some locations © <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">FSA, OGL</a>.</p>
-    <p>Venu is independent. Always check with the venue for current opening times and details.</p></div>
+    <p>Venu is independent. Always check with the venue for current opening times and details.</p></details>
 <span id="med" hidden></span></footer>
 
 
@@ -1037,16 +1038,17 @@ let PHOTO={};
 fetch("photos.txt").then(r=>r.ok?r.text():"").then(t=>{for(const l of t.split("\n")){const p=l.split("\t");if(p.length>=4&&/^[nwr]\d+$/.test(p[0]))PHOTO["l_"+p[0]]={id:p[0],a:p[1],l:p[2],u:p[3],b:p[4]||""}}if(Object.keys(PHOTO).length){try{ffind()}catch(e){}try{recs()}catch(e){}try{favRender()}catch(e){}if(detKey&&$("det").open)openDet(detKey)}}).catch(()=>{});
 const PHI={Restaurant:'<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8M9 3v8M16 21V3c2 1 3 4 3 7h-3"/>',Pub:'<path d="M6 7h9v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM15 10h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M6 7c0-2 2-3 4-3s3 1 5 1"/>',Bar:'<path d="M5 4h14l-7 8zM12 12v8M8 20h8"/>',"Café":'<path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M11 3v3"/>'};
 function phIcon(d){const t=TYPEOF(d);return `<svg viewBox="0 0 24 24" aria-hidden="true">${PHI[t]||PHI[d.t]||PHI.Restaurant}</svg>`}
-function phFail(img){const b=img.closest(".pth,.pdet");if(b){b.classList.add("none");img.remove();const c=b.parentElement&&b.parentElement.querySelector(".pcr");if(c)c.remove()}}
+function phFail(img){const b=img.closest(".pth,.pdet");if(b){const c=b.parentElement&&b.parentElement.querySelector(".pcr");if(c)c.remove();b.remove()}}
 // Where photos come packed in bundles (pb/NNN.json, id -> base64 JPEG), images load from the bundle once they scroll into view.
 const PBC={},PBU={};
 function pbLoad(b){return PBC[b]||(PBC[b]=fetch("pb/"+b.padStart(3,"0")+".json").then(r=>r.ok?r.json():{}).then(j=>{for(const id in j){try{const bin=atob(j[id]),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);PBU[id]=URL.createObjectURL(new Blob([u],{type:"image/jpeg"}))}catch(e){}}}).catch(()=>{}))}
 const PIO=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const img=e.target;PIO.unobserve(img);const id=img.dataset.pid,b=img.dataset.pb;pbLoad(b).then(()=>{if(PBU[id])img.src=PBU[id];else phFail(img)})})},{rootMargin:"300px"}):null;
 const PMO=new MutationObserver(()=>{document.querySelectorAll("img[data-pid]:not([data-pw])").forEach(img=>{img.dataset.pw=1;if(PBU[img.dataset.pid]){img.src=PBU[img.dataset.pid];return}if(PIO)PIO.observe(img);else pbLoad(img.dataset.pb).then(()=>{if(PBU[img.dataset.pid])img.src=PBU[img.dataset.pid]})})});PMO.observe(document.body,{childList:true,subtree:true});
 const psrc=P=>P.b?`data-pid="${P.id}" data-pb="${esc(P.b)}"`:`src="photos/${P.id}.jpg"`;
-function thumb(d){const P=PHOTO[d.key];return P?`<div class="pth"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" loading="lazy" decoding="async" onerror="phFail(this)"></div>`:`<div class="pth none" title="No photo yet">${phIcon(d)}</div>`}
-function pcredit(d){const P=PHOTO[d.key];return P?`<p class="pcr">Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)}</a></p>`:""}
-function detPhoto(d){const P=PHOTO[d.key];return P?`<figure class="pdet"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" onerror="phFail(this)"><figcaption class="pcr">Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)} via Wikimedia Commons</a></figcaption></figure>`:`<div class="pdet none">${phIcon(d)}<span>No photo yet</span></div>`}
+function thumb(d){const P=PHOTO[d.key];return P?`<div class="pth"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" loading="lazy" decoding="async" onerror="phFail(this)"><button type="button" class="pci" aria-label="Photo credit" title="Photo credit" onclick="pcT(this,event)">©</button></div>`:""}
+function pcT(b,e){e.preventDefault();e.stopPropagation();const c=b.closest("article,figure");const r=c&&c.querySelector(".pcr");if(r)r.hidden=!r.hidden}
+function pcredit(d){const P=PHOTO[d.key];return P?`<p class="pcr" hidden>Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)}</a></p>`:""}
+function detPhoto(d){const P=PHOTO[d.key];return P?`<figure class="pdet"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" onerror="phFail(this)"><button type="button" class="pci" aria-label="Photo credit" title="Photo credit" onclick="pcT(this,event)">©</button><figcaption class="pcr" hidden>Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)} via Wikimedia Commons</a></figcaption></figure>`:""}
 const VLBL={8:"Exceptional",7:"Worth a visit",6:"Decent",5:"Not so much"};
 function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key);if(!d)return;
   const q=encodeURIComponent(d.n+" "+(d.a||"")+" London");
@@ -1428,7 +1430,7 @@ const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).con
 .pth img{width:100%;height:100%;object-fit:cover;display:block}
 .pth.none svg,.pdet.none svg{width:30px;height:30px;fill:none;stroke:var(--dot);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .fc::after{content:"";display:block;clear:both}
-.pcr{font-size:12px!important;color:var(--mute);margin:6px 0 0!important}.pcr a{color:inherit}
+.pcr{font-size:11px!important;color:var(--mute);opacity:.8;margin:6px 0 0!important}.pcr[hidden]{display:none!important}.pth,.pdet{position:relative}.pci{position:absolute;right:4px;bottom:4px;width:18px;height:18px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.35);color:rgba(255,255,255,.75);font-size:11px;line-height:18px;text-align:center;cursor:pointer;opacity:.55}.pci:hover,.pci:focus-visible{opacity:1}.pcr a{color:inherit}
 .pdet{margin:0 0 14px;border-radius:12px;overflow:hidden;background:var(--panel)}
 .pdet img{width:100%;max-height:300px;object-fit:cover;display:block}.pdet figcaption{padding:6px 10px 8px;margin:0!important}
 .pdet.none{height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--mute);font-size:13px}
