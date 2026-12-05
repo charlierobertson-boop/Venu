@@ -713,7 +713,7 @@ n402386714		https://www.pocket434.co.uk/	+44 20 8749 0313
 n427211052		https://turtlebay.co.uk/restaurants/ealing	+44 20 3067 0007
 n447755886		http://www.rajputrestaurant.com/	+44 20 8740 9036
 n499277637			+44 20 8991 9900
-n540414280		https://www.dukeofkent.co.uk/
+n540414280	https://www.dukeofkent.co.uk/#booking-A25FD595796941E0B671A57D14256354-indoor	https://www.dukeofkent.co.uk/
 n566968127		http://www.munsonscoffee.com/
 n567052196		https://www.butlersthai.co.uk/	+442085798803
 n567052203		https://www.tiramisucafe.co.uk/	+44 20 3302 8688
@@ -1079,7 +1079,7 @@ n12842476349		https://www.thegreyhoundkew.co.uk/
 n12846794692		https://joeblakes.com/
 n13009710262			+44 7799 522460
 n13040635454		https://www.finnegansworld.co.uk/
-n13078557129		https://www.roseviewtandoori.com/	+44 208 6163340
+n13078557129		-	+44 208 6163340
 n13274221224		https://emathcafe.com	+44 20 8259 3844
 n13285076490			+44 20 8995 4944
 n13287700159		https://www.mahabacafe.org/
@@ -1087,10 +1087,10 @@ n13335792701			+44 20 8389 5811
 n13336395275			+44 20 8894 7966
 n13392068453	https://www.pizzaexpress.com/book?restaurantId=3489	https://www.pizzaexpress.com/uxbridge-high-street
 n13419231234		https://www.cookfood.net/shops/chiswick	+44 20 8994 2820
-n13522407804		https://masalchi.co.uk
-n13522407806		https://thelounges.co.uk/estadio
+n13522407804	https://www.sevenrooms.com/explore/masalchi/reservations/create/search/	https://masalchi.co.uk
+n13522407806	https://thelounges.co.uk/estadio#book:e0308160-390b-4c7c-9db5-6b9528c681de	https://thelounges.co.uk/estadio
 n13607874637		https://sites.google.com/suzettelondon.co.uk/suzette-london/home
-n13609518583		https://thehuddletwickenham.co.uk/	+44 208 891 8200
+n13609518583	https://thehuddletwickenham.co.uk/book-a-table/	https://thehuddletwickenham.co.uk/	+44 208 891 8200
 n13683353601		https://ymcastpaulsgroup.org/community-cafes/cafe-at-ymca-hawker/
 n13725687260		https://emirates.com
 n13801474287		https://www.yumasushi.co.uk/	+44 20 8995 7494
@@ -1099,7 +1099,7 @@ n13820583223		https://debbiejolondon.com
 n13918193038		https://www.facebook.com/DivinaCaffe/	+44 20 8748 1003
 n13982941020		https://www.nillebanese.co.uk/
 n13982941022		https://www.dayfreshuk.com/
-n14054773137		https://raaga.uk
+n14054773137	https://order.raaga.uk/Feltham/booking-table/1	https://raaga.uk
 n14058099937		https://www.embassyw5.com	+44 20 3011 1000
 n14067129903		https://www.urbanbaristas.co.uk/tools/locations/locations/hounslow
 n14170638892		https://blacksheepcoffee.co.uk	+44 20 39886994
@@ -1110,16 +1110,16 @@ n14380445829		https://www.nessysandnormans.com/
 n14403497756		https://heavenlydesserts.co.uk	+442037007231
 n14403639383		https://superchai.uk	+442087070059
 n14403639384		https://agrawalarestaurant.co.uk	+447466877547
-n14404047183		https://theroyalchilli.com	+442087973044
+n14404047183	https://www.theroyalchilli.com/reservations	https://theroyalchilli.com	+442087973044
 n14407717201		http://mothersbakehouse.com
 w4805648		https://www.kew.org/read-and-watch/pavilion-bar-and-grill
 w23404432		https://www.oodles-noodlesldn.co.uk/
-w23404433		https://turkuazfeltham.co.uk
+w23404433	https://www.thefork.co.uk/restaurant/turkuaz-restaurant-feltham-r825545	https://turkuazfeltham.co.uk
 w23404435		https://www.pizzahut.co.uk/restaurants/find/details/felthamleisurepark	+44 20 8890 1117
 w62270985	https://www.greeneking.co.uk/pubs/middlesex/myllet-arms/book	https://www.greeneking.co.uk/pubs/middlesex/myllet-arms
 w88866345		https://www.risingsunisleworth.co.uk/
 w91044459		https://www.richmond.stein-s.com/	+44 20 3746 6240
-w91044524		https://gauchorestaurants.com/restaurants/richmond/
+w91044524	https://gauchorestaurants.com/reserve	https://gauchorestaurants.com/restaurants/richmond/
 w92482681		https://www.eatdrinkpulp.com/
 w93507670		https://dragoninnorder.co.uk/	+44 20 8568 8838
 w138701168		https://www.red-lion-barnes.co.uk/
@@ -1133,7 +1133,7 @@ w175629798		https://www.oldpackhorsechiswick.co.uk/	+44 20 8994 2872
 w175632028		http://www.expresstavern.co.uk/	+44 20 8560 8484
 w175632029		https://www.beehivebrentford.co.uk/	+44 20 8560 2215
 w176677099		https://www.oldshiphammersmith.co.uk/	+44 20 8748 2593
-w190469281		https://everestspicelounge.co.uk/	+44 20 4618 9952
+w190469281	https://everestspicelounge.co.uk/booking-page/	https://everestspicelounge.co.uk/	+44 20 4618 9952
 w191632542		https://www.tapontheline.co.uk/
 w193105720		https://www.chickenluxelondon.com/	+44 20 8574 0861
 w205143219		https://www.caffenero.com/uk/stores/chiswick-park	+44 20 8742 8495
@@ -1142,10 +1142,10 @@ w205145205			+44 20 8797 0047
 w205145206		https://thesushico.com	+44 20 3875 5055
 w205562545		https://www.connollysofchiswick.com/	+44 20 8994 3980
 w205562546		http://www.faanoosrestaurant.com	+44 20 8994 4217
-w205562555		https://www.kuyamoto.co.uk/	+44 208 987 8874
+w205562555	https://www.kuyamoto.co.uk/book-a-table	https://www.kuyamoto.co.uk/	+44 208 987 8874
 w205562566		https://www.singaporegardenexpress.com/	+44 20 8994 2222
 w205702905		https://waftcoffee.com/	+44 20 8747 8215
-w205748412		https://www.no197chiswickfirestation.co.uk/
+w205748412	https://www.no197chiswickfirestation.co.uk/book/	https://www.no197chiswickfirestation.co.uk/
 w205748425		https://www.nandos.co.uk/restaurants/chiswick
 w205748428	https://www.pizzaexpress.com/book?restaurantId=1401	https://www.pizzaexpress.com/chiswick-high-road	+44 20 8747 0193
 w205902790		https://www.caffenero.com/uk/stores/chiswick
@@ -1804,7 +1804,7 @@ n430832360		https://www.theunderworldcamden.co.uk/	+44 20 7482 1932	https://www.
 n434557518		http://www.restaurant-michaelnadra.co.uk/primrose/
 n441193903		https://bananatree.co.uk/restaurants/battersea/
 n441194481		https://www.nandos.co.uk/restaurants/clapham-northcote-road
-n441202439		https://www.thedukeofcambridge.com/	+44 20 7223 5662
+n441202439	https://www.sevenrooms.com/reservations/thedukeofcambridge	https://www.thedukeofcambridge.com/	+44 20 7223 5662
 n441210297		https://vagabondwines.co.uk/clapham/
 n441698041		https://evrestaurant.co.uk/	+44 20 7620 6191
 n442538227		http://www.dragoncastle.co.uk
@@ -1856,7 +1856,7 @@ n472663717		https://www.bastalondon.com/
 n475381380		https://www.nannabiryani.co.uk/	+44 207 375 3998
 n475381384			+44 20 7377 1441
 n475578739		https://sacredcafe.co.uk/highbury/	+44 20 7700 1628
-n475868738		https://thewinemakersclub.co.uk/
+n475868738	https://www.thewinemakersclub.co.uk/pages/book-menu	https://thewinemakersclub.co.uk/
 n475933772		https://www.thecastlefarringdon.co.uk/
 n476025055	https://www.pizzaexpress.com/book?restaurantId=2851	https://www.pizzaexpress.com/london-bishopsgate
 n479652522		https://www.railwaytelegraph.co.uk/	+44 20 8699 5504
@@ -1864,9 +1864,9 @@ n479652529		https://thefoxandhoundspub.com/	+44 20 8291 0482
 n479652533		https://www.hibagonsushiandgrill.com/
 n479652541		https://www.cobbscornercafe.com/	+44 20 8659 6016
 n481643810			+44 20 7703 1941
-n489706578		https://www.themitrew11.co.uk/	+44 20 7727 6332
-n489826802		https://www.thechesterfieldarms.com/	+44 20 7499 3017
-n497149330		https://www.nordicbar.com/	+44 20 7631 3174
+n489706578	https://www.themitrew11.co.uk/book-a-table	https://www.themitrew11.co.uk/	+44 20 7727 6332
+n489826802	https://www.thechesterfieldarms.com/book-a-table	https://www.thechesterfieldarms.com/	+44 20 7499 3017
+n497149330	https://nordicbar.com/#book-now	https://www.nordicbar.com/	+44 20 7631 3174
 n497232352		http://feraatclaridges.co.uk/
 n498694151		https://www.bluebird-restaurant.co.uk/
 n498694201		https://www.madeinitalygroup.co.uk/	+44 20 7352 1880
@@ -1909,7 +1909,7 @@ n534691690		https://www.alleatapp.com/menu-casa-mia-restaurant	+44 20 7221 8045
 n534692055		http://mandarinkitchen.co.uk/	+44 20 7727 9012
 n534763981		https://www.gordonramsayrestaurants.com/maze-grill-royal-hospital-road/	+44 20 7352 4448
 n534907516		https://www.caffenero.com/uk/stores/paternoster-sq
-n534962782		http://sheaf.london/
+n534962782		-
 n534962783		http://www.katzenjammers.co.uk/	+44 777 1363 542
 n534964186		https://www.caffenero.com/uk/stores/golden-hind
 n535956143		https://www.farmacylondon.com/
@@ -1921,7 +1921,7 @@ n540705964		https://cafe.hardrock.com/london/	+44 20 7514 1700
 n544456208		https://www.caffenero.com/uk/stores/portcullis-house	+44 20 7925 0781
 n544460891			+44 20 7928 4557
 n544460892		https://troia-restaurant.co.uk/	+44 20 7633 9309
-n550437192		https://www.tropicallondon.com/
+n550437192	https://web.dojo.app/create_booking/vendor/X84dr4gTlpXCNU1IkW8cO7Ic4rgCwCtZ5JoekBpaHAY_restaurant	https://www.tropicallondon.com/
 n553018115		http://www.bavarian-beerhouse.com
 n553311934		https://icco.co.uk/	+44 20 7580 9688
 n554138077		https://www.simpsonsinthestrand.co.uk/	+44 20 7836 9112
@@ -1932,7 +1932,7 @@ n565470149		https://www.theroyalgeorgewc2.co.uk/	+44 20 7734 8837
 n566152754		https://scootercaffe.com/	+44 20 7620 1421
 n566313869	https://www.greeneking.co.uk/pubs/greater-london/punch-and-judy/book	https://www.greeneking.co.uk/pubs/greater-london/punch-and-judy	+44 20 7379 0923
 n567195997		https://nocirestaurant.co.uk
-n569524162		https://www.slugandlettuce.co.uk/county-hall	+44 20 3375 6334
+n569524162	https://www.slugandlettuce.co.uk/bars/waterloo?bookings=true	https://www.slugandlettuce.co.uk/county-hall	+44 20 3375 6334
 n569524165		https://www.allbarone.co.uk/
 n573854610	https://www.nicholsonspubs.co.uk/restaurants/london/thehenryaddingtoncanarywharflondon/bookings	https://www.nicholsonspubs.co.uk/restaurants/london/thehenryaddingtoncanarywharflondon	+44 20 7719 1114
 n576403603			+44 20 7802 8391
@@ -1954,7 +1954,7 @@ n582764944		https://durbaronline.com/	+44 20 7727 1947
 n582766262		https://www.wagamama.com/restaurants/london/high-street-kensington	+44 20 7376 1717
 n587741450		http://www.jackslounge.co.uk
 n587754447		https://www.cubana.co.uk/find-us/	+44 7474 968275
-n587760188		https://www.thehercules.co.uk/	+44 1909 303688
+n587760188	https://www.thehercules.co.uk/#booking-C8D8F777391C42FE80EEBF120B0F1ECC-indoor	https://www.thehercules.co.uk/	+44 1909 303688
 n587761906		https://www.mrcharcoaluk.co.uk/	+44 20 3795 9921
 n587768723		http://www.localerestaurants.com	+44 20 7401 6734
 n587775005		https://cucina-restaurant.com/	+44 20 7921 9352
@@ -1962,7 +1962,7 @@ n587850226		https://www.spitandsawdust.pub/
 n591974938	https://www.greeneking.co.uk/pubs/greater-london/monument/book	https://www.greeneking.co.uk/pubs/greater-london/monument	+44 20 7929 5880
 n592029659		https://www.crafted-social.co.uk/britannia-monument-london	+44 20 7623 8572
 n592030782		https://www.rajasthan1.co.uk/	+44 20 7626 1920
-n592036684		http://mirafloreslondon.co.uk/
+n592036684	https://web.dojo.app/create_booking/vendor/7du-kWDS6dkgz4T5A89XDUwPQ4Ix2z5TzjjzB83I44w_restaurant	http://mirafloreslondon.co.uk/
 n592642006	https://www.beatone.co.uk/bars/monument?bookings=true	https://www.beatone.co.uk/monument
 n593364313			+44 20 3535 8301
 n593553106		https://www.sportsbarandgrill.co.uk/farringdon
@@ -1973,16 +1973,16 @@ n595303504	https://www.pizzaexpress.com/book?restaurantId=3131	https://www.pizza
 n595303835		https://www.caffenero.com/uk/stores/haymarket
 n595696911		https://www.barrafina.co.uk/restaurants/adelaide-street
 n596791858		https://www.fleettavern.com/
-n596791860		https://www.themagdala.co.uk/	+442074338322
+n596791860	https://www.themagdala.co.uk/contact-reservations	https://www.themagdala.co.uk/	+442074338322
 n597316522		http://www.thethamesrestaurant.com/	+44 20 7928 3856
 n597342965		https://www.roast-restaurant.com/	+44 20 3371 3120
-n601523012		https://frontierpubs.co.uk/pub/the-ship/
+n601523012		-
 n603128624		https://www.caffenero.com/uk/stores/cranbourn-st
 n603129378		http://www.frenchrestaurantlondon.co.uk/	+44 20 7240 7649
 n603756842		https://www.titurestaurant.com/
 n610464569		https://www.belushis.com/bars/london/shepherds-bush	+44 20 8735 0270
 n610923040		https://www.mycocotte.uk/	+44 20 3220 0076
-n616235574		http://croftonparktavern.co.uk/
+n616235574	https://croftonparktavern.co.uk/booking/	http://croftonparktavern.co.uk/
 n618652275		https://www.caraffini.co.uk/	+44 20 7259 0235
 n618653277		https://www.kanada-ya.com/	+44 20 7288 2787
 n618653525		https://www.jdwetherspoon.com/pubs/all-pubs/england/london/wetherspoons-victoria-station-concourse
@@ -2001,12 +2001,12 @@ n624064568		https://www.instagram.com/honeymoondessert_uk/
 n629381061		https://www.pizzaeast.com/shoreditch	+44 20 7729 1888
 n630502026		https://bananatree.co.uk/restaurants/west-hampstead/
 n630503145			+44 20 7431 8818
-n631298804		https://www.distillershammersmith.co.uk/
+n631298804	https://www.distillershammersmith.co.uk/#booking-094DEE7E1D76479EBF5E18AE49503FFB-indoor	https://www.distillershammersmith.co.uk/
 n632682021			+44 20 7277 2734
 n638925838		https://candidarts.wordpress.com/cafe/	+44 20 7278 9368
 n639111707		https://shop.wingmans.co.uk/	+44 20 7437 7284
 n639113854			+44 20 7183 5467
-n639114112		https://www.barsoho.co.uk/london-bar
+n639114112	https://www.barsoho.co.uk?bookings=true	https://www.barsoho.co.uk/london-bar
 n639118129		http://www.garlicandshots.com/	+44 20 7734 9505
 n639122288		https://littleitalysoho.co.uk/	+44 20 7734 4737
 n644625847		https://studentsunionucl.org/eat-drink-shop/cafes/bloomsbury-cafe
@@ -2037,11 +2037,11 @@ n662185232		https://chicome.co.uk/	+44 20 3031 7601
 n662188966		-
 n663260803		https://www.swaybar.co.uk/london
 n666209570		https://www.berneliaiuk.co.uk/languages-beckton
-n666475908		https://www.thesaint-bow.co.uk/
+n666475908	https://www.thesaint-bow.co.uk/#booking-14F6737EBD8C44AA9C55D2FDAC737521-indoor	https://www.thesaint-bow.co.uk/
 n666475916		https://www.cafebelow.co.uk/	+44 20 7329 0789
 n666745313		http://www.constancia.co.uk	+44 20 7234 0676
 n666749188		https://www.starbucks.com/store-locator/store/2678/minories-48-50-minories-london-eng-ec-3-n-1-jj-gb
-n666918951		https://www.thechamberlainhotel.co.uk/
+n666918951	https://www.thechamberlainhotel.co.uk/#booking-12879E8B60DF47F6B5BD3D64FAF92952-indoor	https://www.thechamberlainhotel.co.uk/
 n666918952		https://www.maryjanesbar.com/
 n666920103		https://www.slugandlettuce.co.uk/aldgate
 n667461790		https://www.humblegrape.co.uk/wine-bar/islington/	+44 20 7226 9400
@@ -8132,7 +8132,7 @@ n448921712	https://www.elephantinnfinchley.co.uk/#booking-859DC12550F3474AA92A78
 n467699596		https://holybellacafebistro.co.uk
 n469456600		https://www.nandos.co.uk/restaurants/finsbury-park
 n477938811		https://www.alexandrapalace.com/food-drink/phoenix-bar-pizzeria/
-n520913454		https://www.antwerparms.co.uk/	+44 20 8216 9289
+n520913454	https://web.dojo.app/create_booking/vendor/BOn3HHL4JnO7D1-x91rzmlJmU83pluVh3dP3G9oE1k0_restaurant	https://www.antwerparms.co.uk/	+44 20 8216 9289
 n528136420		https://www.baltrewards.com
 n529116451			+44 20 8363 1111
 n529116454			+44 20 8880 9212
