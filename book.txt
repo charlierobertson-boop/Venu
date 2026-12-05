@@ -1924,19 +1924,19 @@ n544460892		https://troia-restaurant.co.uk/	+44 20 7633 9309
 n550437192	https://web.dojo.app/create_booking/vendor/X84dr4gTlpXCNU1IkW8cO7Ic4rgCwCtZ5JoekBpaHAY_restaurant	https://www.tropicallondon.com/
 n553018115		http://www.bavarian-beerhouse.com
 n553311934		https://icco.co.uk/	+44 20 7580 9688
-n554138077		https://www.simpsonsinthestrand.co.uk/	+44 20 7836 9112
+n554138077	https://www.simpsonsinthestrand.co.uk/reservations/	https://www.simpsonsinthestrand.co.uk/	+44 20 7836 9112
 n559520875		https://www.caffenero.com/uk/stores/trafalgar-sq
 n559522541	https://www.prezzo.co.uk/restaurants/london-northumberland-avenue/book-a-table	https://www.prezzo.co.uk/restaurants/london-northumberland-avenue/	+44 20 7930 4288
 n565435295			+44 20 7359 8019
 n565470149		https://www.theroyalgeorgewc2.co.uk/	+44 20 7734 8837
 n566152754		https://scootercaffe.com/	+44 20 7620 1421
 n566313869	https://www.greeneking.co.uk/pubs/greater-london/punch-and-judy/book	https://www.greeneking.co.uk/pubs/greater-london/punch-and-judy	+44 20 7379 0923
-n567195997		https://nocirestaurant.co.uk
+n567195997	https://nocirestaurant.co.uk/book-a-table/	https://nocirestaurant.co.uk
 n569524162	https://www.slugandlettuce.co.uk/bars/waterloo?bookings=true	https://www.slugandlettuce.co.uk/county-hall	+44 20 3375 6334
 n569524165		https://www.allbarone.co.uk/
 n573854610	https://www.nicholsonspubs.co.uk/restaurants/london/thehenryaddingtoncanarywharflondon/bookings	https://www.nicholsonspubs.co.uk/restaurants/london/thehenryaddingtoncanarywharflondon	+44 20 7719 1114
 n576403603			+44 20 7802 8391
-n576403614		https://www.damario.co.uk/	+44 20 7584 9078
+n576403614	https://web.dojo.app/create_booking/vendor/TItNjf9QU-KPm6RhasuVHLScDujD1yeGGGaDDH2FIWA_restaurant	https://www.damario.co.uk/	+44 20 7584 9078
 n581005278	https://www.opentable.co.uk/restref/client/?rid=96150	https://thequalitychophouse.com/	+44 20 7278 1452
 n581057258			+44 20 7928 0990
 n581058547		https://www.admiraltytrafalgar.co.uk/
@@ -1947,13 +1947,13 @@ n582582173		https://www.academymusicgroup.com/o2academyislington/		https://www.a
 n582630405		https://www.costa.co.uk/stores/argyll-street
 n582758999		https://www.herefordroad.org/	+44 20 7727 1144
 n582761969			+44 20 7229 4422
-n582761970		http://www.aphroditerestaurant.co.uk/	+44 20 7229 2206
-n582764942		https://hafezrestaurant.co.uk/	+44 20 7221 3167
+n582761970	https://live.tebi.co/ecom/reservations/767298_b58a7a90b9d8398eb7b2d088e1456df7e7fb530431b75e82edbb1292ff1c76cf	http://www.aphroditerestaurant.co.uk/	+44 20 7229 2206
+n582764942	https://hafezrestaurant.co.uk/bookings/	https://hafezrestaurant.co.uk/	+44 20 7221 3167
 n582764943		https://moroccansahararestaurant.jimdo.com/	+44 20 7792 0770
 n582764944		https://durbaronline.com/	+44 20 7727 1947
 n582766262		https://www.wagamama.com/restaurants/london/high-street-kensington	+44 20 7376 1717
 n587741450		http://www.jackslounge.co.uk
-n587754447		https://www.cubana.co.uk/find-us/	+44 7474 968275
+n587754447	https://www.cubana.co.uk/book-a-table-waterloo/	https://www.cubana.co.uk/find-us/	+44 7474 968275
 n587760188	https://www.thehercules.co.uk/#booking-C8D8F777391C42FE80EEBF120B0F1ECC-indoor	https://www.thehercules.co.uk/	+44 1909 303688
 n587761906		https://www.mrcharcoaluk.co.uk/	+44 20 3795 9921
 n587768723		http://www.localerestaurants.com	+44 20 7401 6734
