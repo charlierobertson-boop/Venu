@@ -2094,7 +2094,7 @@ n1998691305	P	Ebb & Flow		59-61 High Street, SM1 1DT	Sutton	51.36167	-0.19246	S	
 n2002787538	R	Kurumaya	Japanese	76-77 Watling Street, EC4M 9BJ	Southwark	51.51316	-0.09416		Japanese cuisine.
 n2002818970	R	Anglo	British	30 St Cross Street, EC1N 8UH	Holborn	51.52060	-0.10939		British cuisine.
 n2003050753	R	Eat Tokyo	Japanese	50 Red Lion Street, WC1R 4PF	Holborn	51.51982	-0.11745		Japanese cuisine.
-n2018688106	P	BrewDog		2 Churchill Place, E14 5RB	Canary Wharf	51.50464	-0.01470		Pub serving BrewDog beer, wine and spirits, plus barbecue and smoked meats.
+n2018688106	P	BrewDog		2 Churchill Place, E14 5RB	Canary Wharf	51.50464	-0.01470	S	Pub serving BrewDog beer, wine and spirits, plus barbecue and smoked meats.
 n2024044311	R	Obica	Italian	35 Bank Street, E14 5NW	Canary Wharf	51.50265	-0.02026		Italian cuisine and pizza.
 n2035021850	R	Pita Time	Greek	783 High Road, N12 8JY	North Finchley	51.61538	-0.17694		Greek cuisine. Takeaway available.
 n2036576874	R	Rosa's Thai Cafe	Thai	33 Haven Green, W5 2NX	Ealing	51.51583	-0.30207	O	Thai cuisine. Takeaway available. Outdoor seating.
@@ -2112,7 +2112,7 @@ n2070674723	B	The Crows Nest Bar			Crystal Palace	51.41993	-0.08035	C	Bar servin
 n2075405385	R	Buen Ayre	Argentinian	50 Broadway Market, E8 4QJ	Bethnal Green	51.53686	-0.06147		Argentinian cuisine, with vegetarian options.
 n2075477230	B	Shooshh...	Drinks	20 Crown Hill, CR0 1RZ	Croydon	51.37370	-0.10136	N	Club with a dance floor and a bar serving drinks late into the night.
 n2080592566	R	Checkmate Bar & Restaurant	Other	127-129 Cromwell Road, SW7 4DS	South Kensington	51.49453	-0.18696		Restaurant and bar.
-n2080592567	P	Tavern Pub		97 Cromwell Road, SW7 4DN	South Kensington	51.49453	-0.18496		Pub serving beer, wine and spirits.
+n2080592567	P	Tavern Pub		97 Cromwell Road, SW7 4DN	South Kensington	51.49453	-0.18496	S	Pub serving beer, wine and spirits.
 n2090422183	P	Ridgeway			Enfield	51.66270	-0.10393		Pub serving beer, wine and spirits.
 n2091312828	R	Taxim	Turkish	80 George Lane, E18 1JJ	South Woodford	51.59164	0.02793		Turkish cuisine.
 n2091367234	R	Jaipur	Indian	65 George Lane	South Woodford	51.59157	0.02838		Indian cuisine.
@@ -2283,7 +2283,7 @@ n2445357799	R	Chennai Spice	Indian	213-217 Hertford Road, N9 7ER	Edmonton	51.631
 n2445372588	R	Kervan Sofrasi	Mediterranean	181 Hertford Road	Edmonton	51.63082	-0.05585		Mediterranean cuisine.
 n2445372589	R	Acora	Turkish	187 Hertford Road	Edmonton	51.63132	-0.05550		Turkish cuisine. Takeaway available.
 n2447053256	R	Little Vietnam	Vietnamese	1 Kingston Road, SW19 1JX	Merton	51.41570	-0.19295		Vietnamese cuisine.
-n2447618917	P	Prince Alfred		178 Sydenham Road, SE26 5RP	Sydenham	51.42573	-0.04363		Pub serving beer, wine and spirits.
+n2447618917	P	Prince Alfred		178 Sydenham Road, SE26 5RP	Sydenham	51.42573	-0.04363	S	Pub serving beer, wine and spirits.
 n2447708108	R	Pizza King Kebab House	Turkish	109	Edmonton	51.62859	-0.05642		Kebabs.
 n2448121430	R	Dal Romano	Italian		Balham	51.45013	-0.15772		Italian cuisine.
 n2451260039	R	Kaimoto	Other	29 Edmonton Green	Edmonton	51.62467	-0.05999		Sit-down restaurant. Takeaway available.
@@ -2307,7 +2307,7 @@ n2485002540	R	Legends American Grill & Bar	American	90 Eltham High Street, SE9 1
 n2485002555	R	Golden Chopsticks	Chinese		Eltham	51.45065	0.05256		Chinese cuisine.
 n2485569933	R	Eltham Grill Restaurant	Grill	Chequers Parade	Eltham	51.45035	0.05340		Grilled meats.
 n2491588809	R	Nando's	Burgers & chicken	1A Romford Road, E15 4LJ	Stratford	51.54232	0.00414	O	Portuguese cuisine and chicken dishes, with vegan options. Takeaway available. Outdoor seating.
-n2492718707	P	Brewdog Paddington		Unit 1 West End Quay, W2 1JX	Paddington	51.51905	-0.17056	O	Pub serving beer, wine and spirits. Outdoor seating.
+n2492718707	P	Brewdog Paddington		Unit 1 West End Quay, W2 1JX	Paddington	51.51905	-0.17056	OS	Pub serving beer, wine and spirits. Outdoor seating.
 n2493953454	R	Spice Village Harrow	Pan-Asian	Station Road, HA1 2TR	Harrow	51.58597	-0.33256		Asian cuisine.
 n2493953542	R	Sakonis	Indian	5-8 Station Road, HA1 2TR	Harrow	51.58622	-0.33251		Indian cuisine and vegetarian food.
 n2494430499	R	Qaboli	Other	13 Station Road	Wealdstone	51.58867	-0.33264		Sit-down restaurant.
@@ -2544,7 +2544,7 @@ n2967342477	R	Nando's	Burgers & chicken	27 Lime Street, EC3M 7HR	Finsbury	51.512
 n2967342480	R	Barcelona	Spanish & tapas	24 Lime Street, EC3M 7HS	Finsbury	51.51184	-0.08359		Tapas.
 n2967342482	R	Honi Poke	Other	155 Fenchurch Street, EC3M 6AL	Finsbury	51.51172	-0.08322		Poke bowls.
 n2976988603	R	Vapiano	Italian	84 Wardour Street, W1F 0TQ	Soho	51.51329	-0.13372		Italian restaurant with fresh pasta and pizza made to order.
-n2979737106	B	Tank & Paddle		201 Bishopsgate, EC2M 3AB	Shoreditch	51.52074	-0.07911	C	Bar serving cocktails and other drinks, plus pizza.
+n2979737106	B	Tank & Paddle		201 Bishopsgate, EC2M 3AB	Shoreditch	51.52074	-0.07911	CS	Bar serving cocktails and other drinks, plus pizza.
 n2982686177	R	Honest Burgers	Burgers & chicken	42-46 High Street, KT1 1HN	Kingston upon Thames	51.40780	-0.30780		Burgers. Takeaway available.
 n2985830592	R	Three Uncles	Chinese	12 Devonshire Row, EC2M 4RH	Finsbury	51.51691	-0.08015		Chinese cuisine.
 n2993795433	B	The Roxy	Drinks	3-5 Rathbone Place, W1T 1HJ	Soho	51.51662	-0.13307	N	Late-night Soho bar and club with DJs and dancing.
@@ -2650,7 +2650,7 @@ n3223597494	R	Gochisou	Japanese		Chiswick	51.49570	-0.27603		Japanese cuisine.
 n3224663477	R	3 Gorges	Chinese	36 Goodge Street, W1T 2QN	Fitzrovia	51.51965	-0.13528	O	Chinese cuisine. Outdoor seating.
 n3224669084	R	Ippudo	Japanese	40 Goodge Street, W1T 2QP	Fitzrovia	51.51959	-0.13543	O	Ramen, with vegetarian options. Outdoor seating.
 n3224695461	R	Roka	Other	37 Charlotte Street, W1T 1RR	Fitzrovia	51.51894	-0.13543	O	Japanese cuisine. Outdoor seating.
-n3226659717	P	The Drayton Court		2 The Avenue, W13 8PH	Ealing	51.51424	-0.31928	G	Pub serving beer, wine and spirits. Beer garden.
+n3226659717	P	The Drayton Court		2 The Avenue, W13 8PH	Ealing	51.51424	-0.31928	GS	Pub serving beer, wine and spirits. Beer garden.
 n3229808681	R	Caribbean Junction	Caribbean	6 Cheapside	Bowes	51.61675	-0.08749		Caribbean cuisine.
 n3230539780	R	Nando's	Burgers & chicken	Station Road, TW11 9AD	Teddington	51.42661	-0.33383		Portuguese cuisine and chicken dishes.
 n3230581099	R	Angoletto Trattoria Italiana	Italian	50 Battersea Park Road, SW11 4JP	Battersea	51.47554	-0.15101		Italian cuisine.
@@ -2704,7 +2704,7 @@ n3310086156	R	The Breakfast Club	American		King's Cross	51.53076	-0.12615	H	Amer
 n3310091761	R	Mi+Me	Other		King's Cross	51.53008	-0.12561	O	Sit-down restaurant. Outdoor seating.
 n3312943877	R	Nicky's Restaurant	Other		Worcester Park	51.37367	-0.22535		Sit-down restaurant.
 n3312994971	R	Star of India	Other		Heston	51.49594	-0.37487		Sit-down restaurant.
-n3314587634	P	Prince of Wales		202 Western Road, UB2 5ED	Southall	51.49900	-0.39190		Pub serving beer, wine and spirits, plus Indian cuisine.
+n3314587634	P	Prince of Wales		202 Western Road, UB2 5ED	Southall	51.49900	-0.39190	S	Pub serving beer, wine and spirits, plus Indian cuisine.
 n3320744028	B	Balls Brothers		10 Austin Friars, EC2N 2HG	Finsbury	51.51567	-0.08530	C	Bar serving cocktails and other drinks.
 n3321804858	R	The French Table	French	85 Maple Road, KT6 4AW	Surbiton	51.39507	-0.30780		French cuisine.
 n3321804860	R	Cento Uno	Italian	101 Maple Road, KT6 4AW	Surbiton	51.39547	-0.30734	O	Italian cuisine. Outdoor seating.
@@ -2792,7 +2792,7 @@ n3520755723	R	Lantana	Other	13 Charlotte Place, W1T 1SN	Fitzrovia	51.51895	-0.13
 n3524361499	R	Wigmore Hall Restaurant	Other		Marylebone	51.51658	-0.14827		Sit-down restaurant.
 n3527007903	B	The Bear		29 Spring Street, W2 1JA	Paddington	51.51487	-0.17569	CO	Bar serving cocktails and other drinks.
 n3531929143	R	OKA Restaurant	Other	19 New Cavendish Street, W1G 9TZ	Marylebone	51.51890	-0.15038		Japanese cuisine.
-n3537180023	B	The Althorp		20 Bellevue Road, SW17 7EB	Balham	51.44494	-0.16674	C	Bar serving cocktails and other drinks.
+n3537180023	B	The Althorp		20 Bellevue Road, SW17 7EB	Balham	51.44494	-0.16674	CS	Bar serving cocktails and other drinks.
 n3542147896	R	Côte Brasserie	French	26-27 Devonshire Street, W1G 6PL	Marylebone	51.52120	-0.15143		French cuisine, with vegan options and gluten-free options.
 n3546349672	B	The American Bar, The Stafford Hotel			Mayfair	51.50587	-0.13992	CE	Bar serving cocktails and other drinks.
 n3546349673	R	Hake No Sana	Other		Mayfair	51.50668	-0.13920		Sit-down restaurant.
@@ -2944,7 +2944,7 @@ n3786151741	R	The Collab	Other	198 Hoe Street, E17 4BF	Walthamstow	51.58537	-0.0
 n3787420113	B	TwoRuba		5 More London Place, SE1 2BY	The Borough	51.50469	-0.08245	C	Bar serving cocktails and other drinks.
 n3787579781	R	Pan Aroma	Other	18 Victoria Road	Walthamstow	51.59402	-0.00764		Italian cuisine.
 n3790251763	R	Bar + Block Steakhouse	Other	232 Shepherds Bush Road, W6 7AN	Hammersmith	51.49380	-0.22376		Steaks.
-n3790295357	B	Belushi's		28 Hammersmith Broadway, W6 7AB	Hammersmith	51.49330	-0.22444	CO	Bar serving cocktails and other drinks.
+n3790295357	B	Belushi's		28 Hammersmith Broadway, W6 7AB	Hammersmith	51.49330	-0.22444	COS	Bar serving cocktails and other drinks.
 n3790320558	R	Los Molinos	Spanish & tapas	127 Shepherds Bush Road	Brook Green	51.49738	-0.22243		Tapas.
 n3790320757	B	Smith's Cocktail Bar		170 Shepherds Bush Road	Brook Green	51.49725	-0.22303	C	Bar serving cocktails and other drinks.
 n3790321057	R	Tartufo e Vino	Other	119 Shepherds Bush Road	Brook Green	51.49759	-0.22238	W	Food and wine.
