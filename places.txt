@@ -7102,8 +7102,8 @@ n12633147085	R	Melange	French	45 Tottenham Lane	Crouch End	51.58132	-0.12189		Fr
 n12633147087	P	The Queens		26 Tottenham Lane, N8 9DE	Crouch End	51.58098	-0.12192	O	Pub serving real ales, wine and spirits, plus British cuisine and pub food. Outdoor seating.
 n12633147096	R	Paesan	Italian		Crouch End	51.57964	-0.12307		Italian cuisine.
 n12633199506	R	Cortes - Bar de Tapas	Spanish & tapas	59 The Broadway, N8 8DT	Crouch End	51.58026	-0.12411		Tapas.
-n12633199507	P	The Fox at Crouch End		2 Park Road, N8 8TD	Crouch End	51.58056	-0.12398		Pub serving beer, wine and spirits.
-n12633199509	P	Maynard Arms		70 Park Road, N8 8SX	Crouch End	51.58173	-0.12632	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+n12633199507	P	The Fox at Crouch End		2 Park Road, N8 8TD	Crouch End	51.58056	-0.12398	S	Pub serving beer, wine and spirits.
+n12633199509	P	Maynard Arms		70 Park Road, N8 8SX	Crouch End	51.58173	-0.12632	OS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 n12633199521	B	Floral Hall			Crouch End	51.57777	-0.12337	C	Bar serving cocktails and other drinks.
 n12633199535	P	The Railway Tavern		23 Crouch End Hill, N8 8DH	Crouch End	51.57765	-0.12445		Pub serving beer, wine and spirits.
 n12633199536	R	Roshan's Kitchen	Sri Lankan	23 Crouch End Hill, N8 8DH	Crouch End	51.57765	-0.12440		Sri Lankan and Caribbean cuisine.
@@ -7222,7 +7222,7 @@ n12827193551	P	Big J's Biltong Bar		29 Deptford High Street, SE8 4AD	Deptford	51
 n12836989701	B	Four Quarters			Southwark	51.50417	-0.09519	CD	Bar serving cocktails and other drinks.
 n12839270042	R	Comalera	Mexican	35 St James Street, E17 7FY	Walthamstow	51.58063	-0.03217		Mexican cuisine.
 n12840823791	R	Locatelli's	Italian	WC2N 5DN	Covent Garden	51.50857	-0.12985		Italian cuisine, with vegan options.
-n12842476349	P	The Greyhound		82 Kew Green, TW9 3AP	Kew	51.48517	-0.28612	O	Pub serving beer, wine and spirits. Outdoor seating.
+n12842476349	P	The Greyhound		82 Kew Green, TW9 3AP	Kew	51.48517	-0.28612	OS	Pub serving beer, wine and spirits. Outdoor seating.
 n12843889101	R	Everest Spice	Indian	178 Honeypot Lane, HA7 1EF	Kenton	51.59355	-0.28989		Indian cuisine.
 n12847089778	B	Swirl E10		148 Tilbury Road, E10 6RE	Leyton	51.57023	-0.00911	C	Bar serving cocktails and other drinks.
 n12847089779	B	Leyton Calling		145 Tilbury Road, E10 6RE	Leyton	51.57036	-0.00942	C	Bar serving cocktails and other drinks.
@@ -7242,7 +7242,7 @@ n12877542100	P	Golden Goose		13-15 Leadenhall Market	Finsbury	51.51274	-0.08309	
 n12889012255	P	Duke of York		47 Borough Road, SE1 1DR	Elephant and Castle	51.49924	-0.09961	O	Pub serving beer, wine and spirits. Outdoor seating.
 n12889145547	R	Tas Restaurant	Turkish	72-74 Borough High Street, SE1 1XF	The Borough	51.50381	-0.09137		Turkish cuisine.
 n12890502853	P	The Prince Of Greenwich		70,72 Royal Hill, SE10 8RT	Greenwich	51.47618	-0.00986	O	Pub serving beer, wine and spirits. Outdoor seating.
-n12890502854	P	Richard I		52,54 Royal Hill, SE10 8RT	Greenwich	51.47657	-0.00962	D	Pub serving Fuller's beer, wine and spirits.
+n12890502854	P	Richard I		52,54 Royal Hill, SE10 8RT	Greenwich	51.47657	-0.00962	DS	Pub serving Fuller's beer, wine and spirits.
 n12890502869	P	Morden Arms		1 Brand Street, SE10 8SP	Deptford	51.47699	-0.01158	O	Pub serving beer, wine and spirits. Outdoor seating.
 n12890502872	R	The Hill	International	89 Royal Hill, SE10 8SE	Deptford	51.47556	-0.01049		Mediterranean cuisine and an international menu.
 n12892234883	B	Bar 1790		St Swithin's Lane	Southwark	51.51201	-0.08895	C	Bar serving cocktails and other drinks.
@@ -7282,7 +7282,7 @@ n12949418923	R	Sushi Sprint	Japanese		Shoreditch	51.52629	-0.07739		Sushi, with 
 n12949901342	B	Vintners Yard Bar		Vintners Yard, SE10 8JA	Deptford	51.47764	-0.01499	CO	Bar serving cocktails and other drinks, plus bar food.
 n12950456718	R	Nawroz Lounge	Other	127 Ballards Lane, N3 1LJ	Church End	51.60483	-0.18884		Shawarma. Takeaway available.
 n12952885350	P	The Lost Hour		217-219 Greenwich High Road, SE10 8NB	Greenwich	51.47844	-0.01148	O	Pub serving beer, wine and spirits. Outdoor seating.
-n12953571736	B	The Union		11 Triton Street, NW1 3BF	Fitzrovia	51.52464	-0.14238	C	Bar serving cocktails and other drinks.
+n12953571736	B	The Union		11 Triton Street, NW1 3BF	Fitzrovia	51.52464	-0.14238	CS	Bar serving cocktails and other drinks.
 n12957226939	R	Vapiano	Italian	Potters Fields, SE1 2SG	The Borough	51.50395	-0.07767		Italian cuisine.
 n12957259113	R	Nando's	Burgers & chicken	3 St Mark's Square, BR2 9UY	Bromley	51.39975	0.01495		Portuguese cuisine and chicken dishes.
 n12958953203	R	Mahdi Restaurant	Other		Hammersmith	51.49277	-0.23506		Sit-down restaurant.
@@ -7316,7 +7316,7 @@ n12994715468	R	Warung Nusantara London	Indonesian		Fitzrovia	51.52206	-0.14047		
 n12996594395	R	Tea Lounge at St. Ermin's	Other	2 Caxton Street, SW1H 0QW	Victoria	51.49900	-0.13456		Tea.
 n12996650665	R	Caffetteria Maruzzella	Italian		Surbiton	51.38974	-0.29766		Italian cuisine.
 n12997262848	R	Wild Olive	Other		Bedfont	51.45934	-0.44831		Sit-down restaurant.
-n12997749797	P	The Pineapple		53 Hercules Road, SE1 7DZ	Lambeth	51.49719	-0.11388	OD	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
+n12997749797	P	The Pineapple		53 Hercules Road, SE1 7DZ	Lambeth	51.49719	-0.11388	ODS	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 n12997756180	P	The Three Stags		67-69 Kennington Road, SE1 7PZ	Lambeth	51.49669	-0.11127	O	Pub serving beer, wine and spirits, plus pub food. Outdoor seating.
 n12997774502	P	Flowers of the Forest		14 Westminster Bridge Road, SE1 7QX	Waterloo	51.49870	-0.10651	O	Pub serving beer, wine and spirits. Outdoor seating.
 n12997774504	P	Albert Arms		1 Gladstone Street, SE1 6EY	Elephant and Castle	51.49740	-0.10393		Pub serving beer, wine and spirits, plus pub food.
@@ -7508,7 +7508,7 @@ n13318523801	R	Taste of ChongQing	Chinese	40-42 Woburn Place, WC1H 0JR	St Pancra
 n13326158089	R	Bahubali	Indian	41 Perth Road	Gants Hill	51.57601	0.06747		Indian cuisine.
 n13326164144	R	Moldova	Other		Gants Hill	51.57645	0.06781		Sit-down restaurant.
 n13326164146	R	Mr Singh's	Pizza		Gants Hill	51.57647	0.06768		Pizza.
-n13327212416	P	Three Colts Tavern		199 Cambridge Heath Road, E2 0EL	Bethnal Green	51.52469	-0.05511		Pub serving beer, wine and spirits.
+n13327212416	P	Three Colts Tavern		199 Cambridge Heath Road, E2 0EL	Bethnal Green	51.52469	-0.05511	S	Pub serving beer, wine and spirits.
 n13328314301	R	Summer Dumpling	Pan-Asian	248 St. John Street	Islington	51.53163	-0.10606		Asian and Chinese cuisine.
 n13333361997	R	Fency	Pan-Asian		Shepherd's Bush	51.51027	-0.22335		Asian cuisine.
 n13333760101	B	Bon appetit sandwich bar			Bethnal Green	51.52851	-0.04894	C	Bar serving cocktails and other drinks.
