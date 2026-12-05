@@ -1236,7 +1236,7 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   const FD=new Map();if(FSORT==="near"&&FPOS)L.forEach(d=>{const ll=LLK[d.key]||d.ll;FD.set(d.key,ll?miles(FPOS,ll):Infinity)});
   if(FQ&&L.some(d=>nscore(d)<=3.5))L=L.filter(d=>nscore(d)<=3.5);if(FQ)L.sort((a,b)=>nscore(a)-nscore(b)||(FPOS&&FSORT==="near"?FD.get(a.key)-FD.get(b.key):0)||AZ(a.n,b.n));else if(FSORT==="near"&&FPOS)L.sort((a,b)=>FD.get(a.key)-FD.get(b.key));else L.sort(FSORT==="cheap"?(a,b)=>(a.main??999)-(b.main??999):FSORT==="az"?(a,b)=>AZ(a.n,b.n):(a,b)=>(RI.has(b.key)-RI.has(a.key))||AZ(a.n,b.n));
   const any=!!FQ||FG.some(g=>FST[g.id].size);
-  $("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venus`;
+  $("fgo").textContent=`Show ${L.length.toLocaleString("en-GB")} place${L.length===1?"":"s"} ↓`;$("fcount").textContent=any?`${L.length} place${L.length===1?"":"s"} match`:`All ${L.length.toLocaleString("en-GB")} venus`;
   $("fclear").hidden=!any;
   if(!L.length){$("flist").innerHTML=`<div class="empty">Nothing fits all of that. Try ${FQ?"a different search":""}${FQ&&FG.some(g=>FST[g.id].size)?" or ":""}${FG.some(g=>FST[g.id].size)?"removing one of your choices: "+FG.flatMap(g=>[...FST[g.id]]).map(esc).join(", "):""}.</div>`;return}
   const more=L.length-FLIM;
@@ -1468,6 +1468,29 @@ nav .tabs{overflow-x:auto;scrollbar-width:none;max-width:100%}nav .tabs::-webkit
 button.open{all:unset;cursor:pointer;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
 button.open:hover{text-decoration-color:var(--ink)}button.open:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
 .row{cursor:pointer}
+
+/* ---- Layout for phone, tablet, laptop and desktop ---- */
+#det .dx{position:sticky;top:0;display:block;z-index:5;margin:-14px -8px 8px auto;background:#111;color:#fff;border:2px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.55);font-size:26px;font-weight:600}
+#det .dx:hover,#det .dx:focus-visible{background:#000}
+#det .pdet{clear:both}
+@media(max-width:560px){
+ nav .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;border-radius:16px;overflow:visible;width:100%}
+ nav .tabs a{flex-direction:column;justify-content:center;gap:3px;min-height:54px;padding:4px 2px;border-radius:13px;font-size:11.5px;white-space:normal;text-align:center;line-height:1.15}
+ nav .tabs svg{width:18px;height:18px}
+ #det{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;border:0;margin:0}
+ #det .dw{max-height:100dvh;padding-top:22px}
+}
+@media(min-width:1100px){
+ #flist,#reclist,#favlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;align-content:start}
+ #flist .showmore,#reclist .showmore,#favlist .showmore,#favlist .empty{grid-column:1/-1;justify-self:center}
+ .mapv{display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:24px;align-items:start}
+ .mapv>h2,.mapv>.lede,.mapv>.mnote{grid-column:1/-1}
+ .mapv>.mtools{grid-column:1;grid-row:3;flex-direction:column;align-items:stretch}
+ .mapv>.mtools .cnt{margin-left:0}
+ .mapv>.mchips{grid-column:1;grid-row:4}
+ .mapv>.mapbox{grid-column:2;grid-row:3/span 3;margin-top:12px;height:max(560px,calc(100vh - 230px))}
+}
+@media(min-width:1600px){.wrap{max-width:1480px}#flist,#reclist,#favlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 
 <script>
