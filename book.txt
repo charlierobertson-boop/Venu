@@ -681,7 +681,7 @@ n76660110	https://www.greeneking.co.uk/pubs/greater-london/greystoke/book	https:
 n130577747		https://www.chefandbrewer.com/pubs/greater-london/bulls-head
 n242925249		https://www.grosvenorpub.com/	+442088400007
 n242938605		https://www.thegreenw7.com/
-n243512067		http://www.dukeathattoncross.com/	+44 20 8893 1370
+n243512067		-	+44 20 8893 1370
 n249257137		https://www.ploughnorthfields.co.uk/
 n249573138		https://www.lilnashville.co.uk/	+44 20 4619 8285
 n249786782			+44 20 8567 4446
@@ -693,8 +693,8 @@ n257807923		https://www.griffinbrentford.co.uk/
 n262083093		https://www.colicci.co.uk/locations/richmond-park	+44 20 8876 7933
 n262702979		https://www.brunningandprice.co.uk/roebuck/	+44 20 3978 2162
 n264010568		https://www.slugandlettuce.co.uk/richmond
-n264010823		https://thisistowerhouse.com/	+44 2046369696
-n265255741		https://www.take-sushi.co.uk/	+44 20 8075 8877
+n264010823	https://www.sevenrooms.com/explore/towerhouserichmond/reservations	https://thisistowerhouse.com/	+44 2046369696
+n265255741	https://www.take-sushi.co.uk/book-a-table/	https://www.take-sushi.co.uk/	+44 20 8075 8877
 n265255759		https://www.nandos.co.uk/restaurants/ealing-common	+44 20 8992 2290
 n266284078		https://www.turksheadtwickenham.co.uk/
 n288041082		https://www.aeronaut.pub/
@@ -720,12 +720,12 @@ n567052203		https://www.tiramisucafe.co.uk/	+44 20 3302 8688
 n678240182		https://gails.com/pages/kew
 n702964675			+44 20 8995 3300
 n702964685		https://www.curryleaftakeaway.com	+44 20 8742 2681
-n752051425		https://www.princeofwalesuxbridge.co.uk/	+44 1895 472 232
+n752051425	https://princeofwalesuxbridge.co.uk/book-a-table/	https://www.princeofwalesuxbridge.co.uk/	+44 1895 472 232
 n762338262		http://www.goldenempire.co.uk/	+44 20 8890 8886
 n940335841		https://www.starbucks.co.uk/store-locator/12953-140504	+44 20 8567 5733
-n940335842		https://www.cote.co.uk/restaurant/ealing	+44 20 8579 3115
+n940335842	https://www.cote.co.uk/book-a-table?brasserieId=175650	https://www.cote.co.uk/restaurant/ealing	+44 20 8579 3115
 n940335844		https://www.thefarmw5.co.uk/	+44 20 8566 1965
-n948208799		https://www.tsarettaspice.com	+44 20 8892 1096
+n948208799	https://www.opentable.co.uk/restref/client/?restref=185208	https://www.tsarettaspice.com	+44 20 8892 1096
 n974027395			+44 20 8964 4873
 n989975954		https://www.swiss-bread.com/
 n1097944708		https://www.starbucks.com/store-locator/store/2523/kew-station-parade-station-parade-london-eng-tw-9-3-ps-gb
@@ -735,9 +735,9 @@ n1097959372		https://www.revivalcafelondon.co.uk/
 n1098161915		https://www.electriccoffee.co.uk/	+44 20 8991 1010
 n1117171563			+44 20 8567 1773
 n1117274835	https://www.pizzaexpress.com/book?restaurantId=671	https://www.pizzaexpress.com/ealing-bond-street	+44 20 8567 7690
-n1117274853		https://www.hareandtortoise.co.uk/ealing	+44 20 8810 7066
+n1117274853	https://www.sevenrooms.com/explore/hareandtortoiseealing/reservations/create/search/	https://www.hareandtortoise.co.uk/ealing	+44 20 8810 7066
 n1117274858		https://www.caffenero.com/uk/stores/ealing-broadway	+44 20 8579 3730
-n1117274866		https://phosaigon.co.uk/	+44 20 3659 8143
+n1117274866	https://phosaigon.co.uk/reserve-a-table/	https://phosaigon.co.uk/	+44 20 3659 8143
 n1117274890		https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-sir-michael-balcon-ealing
 n1117274897		https://www.nandos.co.uk/restaurants/ealing-bond-street
 n1117274907		https://www.puccinosworldwide.com/sites/ealing-broadway/
@@ -746,9 +746,9 @@ n1123286806		https://montysoflondon.co.uk/	+44 20 8567 8122
 n1127887775		http://northalafieldscafe.co.uk/
 n1419136870		https://www.molanarestaurant.co.uk	+44 20 8566 5815
 n1419164432		https://www.artisancoffee.co.uk/	+44 771 265 7475
-n1419164449		https://www.angridthai.com/	+44 20 4568 0253
+n1419164449		-	+44 20 4568 0253
 n1419164450		https://www.phocafe.co.uk/locations/ealing/	+44 20 3058 2778
-n1419213093		https://boofrestaurant.co.uk/	+44 20 8567 5577
+n1419213093	https://www.boofrestaurant.co.uk/ealing/book.html	https://boofrestaurant.co.uk/	+44 20 8567 5577
 n1419213102		https://www.caffenero.com/uk/stores/ealing-town-hall	+44 20 8567 9100
 n1419213115		https://www.honestburgers.co.uk/locations/ealing/	+44 20 4542 5730
 n1419213131		https://www.goodfortuneclub.co.uk/	+44 20 8079 3296
@@ -7929,8 +7929,8 @@ w967287442			+44 20 8298 0755
 w990534520	https://www.greeneking.co.uk/pubs/kent/we-anchor-in-hope/book	https://www.greeneking-pubs.co.uk/pubs/kent/we-anchor-in-hope/
 w992768910		https://teddybearbubbletea.co.uk/
 w998798353		https://theironhorseuk.com/	+44 20 8302 8217
-w1079882786	https://www.greeneking.co.uk/pubs/essex/albion/book	https://www.greeneking.co.uk/pubs/essex/albion
-w1119244237	https://www.greeneking.co.uk/pubs/kent/yacht/book	https://www.greeneking.co.uk/pubs/kent/yacht
+w1079882786	https://www.flaminggrillpubs.co.uk/pubs/essex/albion/book	https://www.greeneking.co.uk/pubs/essex/albion
+w1119244237	https://www.flaminggrillpubs.co.uk/pubs/kent/yacht/book	https://www.greeneking.co.uk/pubs/kent/yacht
 w1133768512		https://www.thequeenshouse.co.uk/new-opening-barking
 w1155902617		https://www.starbucks.com/store-locator/store/1052471/ilford-hainault-st-225-high-road-ilford-eng-ig-1-1-lx-gb
 w1296633405		https://www.vintageinn.co.uk/restaurants/london/thethatchedhouseupminster
@@ -8074,7 +8074,7 @@ w628144636		http://www.izgara.uk	+44 20 8421 1525
 w628144637			+44 20 8421 6821
 w651500609	https://www.millerandcarter.co.uk/restaurants/london/millerandcarterruislip/tablebooking	https://www.millerandcarter.co.uk/restaurants/london/millerandcarterruislip	+44 1895 635318
 w671115966		https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-moon-under-water-colindale
-w806213988	https://www.greeneking.co.uk/pubs/middlesex/torch/book	https://www.greeneking.co.uk/pubs/middlesex/torch
+w806213988	https://www.flaminggrillpubs.co.uk/pubs/middlesex/torch/book	https://www.greeneking.co.uk/pubs/middlesex/torch
 w813087122	https://www.emberinns.co.uk/nationalsearch/london/the-three-hammers-hammers-lane/tablebooking	https://www.emberinns.co.uk/nationalsearch/london/the-three-hammers-hammers-lane
 w824613041		https://www.namastelounge.com/	+44 1923 840157
 w967407704			+44 1895 625088
@@ -8827,7 +8827,7 @@ w680295884		https://www.thevoujon.co.uk/
 w680295885		https://cypriotheights.co.uk/
 w680363356		https://www.hungryhorse.co.uk/pubs/greater-london/greene-man/
 w681099015		https://www.caffenero.com/uk/stores/chingford
-w681581511	https://www.greeneking.co.uk/pubs/greater-london/county-arms/book	https://www.greeneking.co.uk/pubs/greater-london/county-arms
+w681581511	https://www.cornerstonepubs.co.uk/pubs/greater-london/county-arms/book	https://www.greeneking.co.uk/pubs/greater-london/county-arms
 w684360609		http://mobile.dudasite.com/site/autografbiz	+44 20 8889 2999
 w684584616		https://www.craftunionpubs.com/wishing-well-chingford
 w685395571		https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-kings-ford-chingford
@@ -8963,7 +8963,7 @@ w858925607		https://www.nandos.co.uk/restaurants/goodmayes-retail-park
 w957230558	https://www.tobycarvery.co.uk/restaurants/london/mobydickromford/tablebooking	https://www.tobycarvery.co.uk/restaurants/london/mobydickromford
 w1128940663		https://www.greatukpubs.co.uk/fatling-hornchurch
 w1135278013		https://www.jdwetherspoon.com/pubs/all-pubs/england/essex/the-great-spoon-of-ilford-ilford	+44 20 8518 0535
-w1135490946	https://www.greeneking.co.uk/pubs/essex/king-george-v/book	https://www.greeneking.co.uk/pubs/essex/king-george-v
+w1135490946	https://www.cornerstonepubs.co.uk/pubs/essex/king-george-v/book	https://www.greeneking.co.uk/pubs/essex/king-george-v
 w1137432542		https://www.unicornilford.co.uk/index
 w1144033921	https://www.emberinns.co.uk/nationalsearch/eastofengland/the-ardleigh-hornchurch/tablebooking	https://www.emberinns.co.uk/nationalsearch/eastofengland/the-ardleigh-hornchurch
 w1156329839		https://www.aladdinsshisha.co.uk/	+44 20 8911 8101
