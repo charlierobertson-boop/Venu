@@ -1059,12 +1059,14 @@ function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key
 ${""}
 ${d.basic?"":`<div class="big"><div><b>${PRICE(d)}</b><span>price level${d.chk?" · checked on the menu ✓":" · estimate"}</span></div></div>`}
 <div class="acts">${bk?`<a class="pri" href="${esc(bk)}" target="_blank" rel="noopener">Book a table ↗</a>`:""}${tk?`<a${bk?"":` class="pri"`} href="${esc(tk)}" target="_blank" rel="noopener">Buy tickets ↗</a>`:""}${web?`<a${bk||tk?"":` class="pri"`} href="${esc(web)}" target="_blank" rel="noopener">Website ↗</a>`:`<a${bk||tk?"":` class="pri"`} href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Find website ↗</a>`}${tel?`<a href="tel:${esc(tel.replace(/[^+\d]/g,""))}">Call ${esc(tel)}</a>`:""}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a></div>
+<div id="dmapw"></div>
 ${NOTE(d)?`<h3>About</h3><p>${esc(NOTE(d))}</p>`:""}
 ${d.dn?`<p><b>Drinks:</b> ${esc(d.dn)}</p>`:""}
 ${vib.length?`<h3>Vibe</h3><div class="tags">${vib.map(v=>`<span>${esc(v)}</span>`).join("")}</div>`:""}
 
 <div id="revbox"></div><h3>Where this comes from</h3><p class="meta">${d.src==="you"?"Your own review.":"Based on "+esc(d.srcs||"online reviews")+"."}${d.basic?"":d.chk?" Average main course checked: "+esc(d.chk)+".":" Average main course is an estimate."}${d.atmN?" Atmosphere measured from "+d.atmN+" mentions in reliable reviews.":""}</p>`;
-  detKey=key;revUI();const dl=$("det");if(dl.showModal&&!dl.open)dl.showModal();else dl.setAttribute("open","");}
+  detKey=key;revUI();const dl=$("det");if(dl.showModal&&!dl.open)dl.showModal();else dl.setAttribute("open","");
+  if(window.detMap)window.detMap(d,key);}
 $("detx").addEventListener("click",()=>$("det").close());
 $("det").addEventListener("click",e=>{if(e.target.id==="det")$("det").close()});
 
@@ -1403,6 +1405,49 @@ const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).con
     if(ready){const k=pk+"#"+msel;if(k!==lastKey){lastKey=k;map.getSource("pl").setData({type:"FeatureCollection",features:P.filter(p=>p.ll).map(p=>({type:"Feature",geometry:{type:"Point",coordinates:[p.ll[1],p.ll[0]]},properties:{k:p.key,r:p.rec?1:0,s:p.key===msel?1:0}}))})}}
     mcard(P.find(p=>p.key===msel))};
 })();
+// Venue page map: the venue, and where you are now when the browser shares your location.
+(function(){
+  if(!window.mapboxgl||!MAPBOX_TOKEN)return;
+  let map=null,sty="",vm=null,um=null,ME=null,meAt=0,asking=false,cur="";
+  const el=document.createElement("div");el.className="dmap";
+  const STY=()=>document.documentElement.dataset.theme==="light"?"mapbox://styles/mapbox/light-v11":"mapbox://styles/mapbox/dark-v11";
+  const LL=ll=>[ll[1],ll[0]];
+  const say=h=>{const m=$("dmapmsg");if(m)m.innerHTML=h};
+  function fit(ll){
+    if(ME&&miles(ME,ll)<40){const b=new mapboxgl.LngLatBounds(LL(ll),LL(ll));b.extend(LL(ME));map.fitBounds(b,{padding:{top:48,bottom:36,left:36,right:36},maxZoom:16,duration:0})}
+    else map.jumpTo({center:LL(ll),zoom:15});
+  }
+  function show(ll){
+    if(!ME){if(um){um.remove();um=null}fit(ll);return}
+    if(!um){const e=document.createElement("div");e.className="dme";e.title="You are here";um=new mapboxgl.Marker({element:e})}
+    um.setLngLat(LL(ME)).addTo(map);fit(ll);
+    const mi=miles(ME,ll);
+    say(`<span class="dkey"><i class="dk-you"></i>You</span><span class="dkey"><i class="dk-ven"></i>${esc(cur.n)}</span> `+(mi<0.05?"You're right there.":mi>=40?`You're about ${Math.round(mi)} miles away, so the map shows just the venue.`:`About ${mi<10?mi.toFixed(1):Math.round(mi)} miles from you${mi<=2.5?`, roughly a ${Math.max(1,Math.round(mi*20))} min walk`:""}.`));
+  }
+  function locate(ll,key){
+    if(ME&&Date.now()-meAt<300000){show(ll);return}
+    if(typeof FPOS!=="undefined"&&FPOS){ME=FPOS;meAt=Date.now();show(ll);return}
+    if(!navigator.geolocation){say("Your browser can't share your location, so the map shows just the venue.");return}
+    if(asking)return;asking=true;say("Finding your location…");
+    navigator.geolocation.getCurrentPosition(p=>{asking=false;ME=[p.coords.latitude,p.coords.longitude];meAt=Date.now();if(cur.key===key&&$("det").open)show(ll)},
+      e=>{asking=false;if(cur.key!==key)return;say(e&&e.code===1?"To see where you are, allow location for this site in your browser settings.":"Couldn't find your location just now, so the map shows just the venue.")},
+      {enableHighAccuracy:true,timeout:10000,maximumAge:120000});
+  }
+  window.detMap=function(d,key){
+    const w=$("dmapw");if(!w)return;const ll=LLK[key]||d.ll;
+    if(!ll){w.remove();return}
+    cur={key,n:d.n};
+    w.innerHTML=`<h3>Where it is</h3>`;w.appendChild(el);w.insertAdjacentHTML("beforeend",`<p class="meta dmsg" id="dmapmsg"></p>`);
+    if(!map){sty=STY();map=new mapboxgl.Map({container:el,style:sty,center:LL(ll),zoom:15,cooperativeGestures:true,attributionControl:true});
+      map.addControl(new mapboxgl.NavigationControl({showCompass:false}),"top-right");
+      const ve=document.createElement("div");ve.className="dven";ve.innerHTML='<svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0z"/><circle cx="12" cy="12" r="4.5"/></svg>';
+      vm=new mapboxgl.Marker({element:ve,anchor:"bottom"})}
+    else if(STY()!==sty){sty=STY();map.setStyle(sty)}
+    vm.setLngLat(LL(ll)).addTo(map);
+    requestAnimationFrame(()=>{map.resize();fit(ll);if(ME)show(ll)});
+    locate(ll,key);
+  };
+})();
 
 }
 </script>
@@ -1450,6 +1495,11 @@ nav .tabs{overflow-x:auto;scrollbar-width:none;max-width:100%}nav .tabs::-webkit
 <style>
 #det{border:1px solid var(--rule);border-radius:18px;background:var(--bg);color:var(--ink);padding:0;width:min(640px,94vw);max-height:90vh}
 #det::backdrop{background:rgba(0,0,0,.6)}
+#det .dmap{position:relative;height:260px;border-radius:12px;overflow:hidden;border:1px solid var(--rule);background:var(--panel)}@media(max-width:560px){#det .dmap{height:220px}}
+#det .dmsg{margin-top:8px}#det .dkey{display:inline-flex;align-items:center;gap:5px;margin-right:12px;font-weight:600;color:var(--ink)}#det .dkey i{display:inline-block;width:11px;height:11px;border-radius:50%}
+#det .dk-you,.dme{background:#2F80ED;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}#det .dk-ven{background:var(--claret)}
+.dme{width:18px;height:18px;border-radius:50%;border-width:3px;box-shadow:0 0 0 6px rgba(47,128,237,.25),0 1px 4px rgba(0,0,0,.4)}
+.dven svg{display:block;width:26px;height:34px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}.dven path{fill:var(--claret)}.dven circle{fill:#fff}
 #det .dw{position:relative;padding:28px clamp(18px,4vw,32px) 28px;overflow:auto;max-height:90vh}
 #det .dx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
 #det h2{font-size:clamp(28px,5vw,38px);line-height:1.1;margin:0 48px 6px 0}
