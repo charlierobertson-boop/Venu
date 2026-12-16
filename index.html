@@ -1033,28 +1033,12 @@ ${(()=>{const e=d||XTRA.find(x=>x.key===p.key);return `${d&&PRICE(d)?`<div class
 const SITE={"o_345388":"https://cocktavern.co.uk","o_344960":"https://www.thegoldenlionfulham.co.uk","o_1513034":"https://abugida.co.uk","o_1055879":"https://www.thelittlebluedoor.co.uk","h_koji":"https://www.koji.restaurant","o_1823929":"https://www.jdwetherspoon.com/?p=20568","o_346001":"https://manukakitchen.com"};
 let BOOK={};const BOOKABLE=d=>{const t=TYPEOF(d);return t==="Restaurant"||t==="Pub"||t==="Bar"};
 fetch("book.txt").then(r=>r.ok?r.text():"").then(t=>{for(const l of t.split("\n")){const p=l.split("\t");if(p.length>1)BOOK[p[0]]=p.slice(1)}if(detKey&&$("det").open)openDet(detKey)}).catch(()=>{});
-// Photos: free-licensed images (CC BY, CC BY-SA, CC0, public domain) of the venue itself, from Wikimedia Commons via OpenStreetMap / Wikidata links. photos.txt = id, photographer, licence, source page.
-let PHOTO={};
-fetch("photos.txt").then(r=>r.ok?r.text():"").then(t=>{for(const l of t.split("\n")){const p=l.split("\t");if(p.length>=4&&/^[nwr]\d+$/.test(p[0]))PHOTO["l_"+p[0]]={id:p[0],a:p[1],l:p[2],u:p[3],b:p[4]||""}}if(Object.keys(PHOTO).length){try{ffind()}catch(e){}try{recs()}catch(e){}try{favRender()}catch(e){}if(detKey&&$("det").open)openDet(detKey)}}).catch(()=>{});
-const PHI={Restaurant:'<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8M9 3v8M16 21V3c2 1 3 4 3 7h-3"/>',Pub:'<path d="M6 7h9v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM15 10h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M6 7c0-2 2-3 4-3s3 1 5 1"/>',Bar:'<path d="M5 4h14l-7 8zM12 12v8M8 20h8"/>',"Café":'<path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M11 3v3"/>'};
-function phIcon(d){const t=TYPEOF(d);return `<svg viewBox="0 0 24 24" aria-hidden="true">${PHI[t]||PHI[d.t]||PHI.Restaurant}</svg>`}
-function phFail(img){const b=img.closest(".pth,.pdet");if(b){const c=b.parentElement&&b.parentElement.querySelector(".pcr");if(c)c.remove();b.remove()}}
-// Where photos come packed in bundles (pb/NNN.json, id -> base64 JPEG), images load from the bundle once they scroll into view.
-const PBC={},PBU={};
-function pbLoad(b){return PBC[b]||(PBC[b]=fetch("pb/"+b.padStart(3,"0")+".json").then(r=>r.ok?r.json():{}).then(j=>{for(const id in j){try{const bin=atob(j[id]),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);PBU[id]=URL.createObjectURL(new Blob([u],{type:"image/jpeg"}))}catch(e){}}}).catch(()=>{}))}
-const PIO=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const img=e.target;PIO.unobserve(img);const id=img.dataset.pid,b=img.dataset.pb;pbLoad(b).then(()=>{if(PBU[id])img.src=PBU[id];else phFail(img)})})},{rootMargin:"300px"}):null;
-const PMO=new MutationObserver(()=>{document.querySelectorAll("img[data-pid]:not([data-pw])").forEach(img=>{img.dataset.pw=1;if(PBU[img.dataset.pid]){img.src=PBU[img.dataset.pid];return}if(PIO)PIO.observe(img);else pbLoad(img.dataset.pb).then(()=>{if(PBU[img.dataset.pid])img.src=PBU[img.dataset.pid]})})});PMO.observe(document.body,{childList:true,subtree:true});
-const psrc=P=>P.b?`data-pid="${P.id}" data-pb="${esc(P.b)}"`:`src="photos/${P.id}.jpg"`;
-function thumb(d){const P=PHOTO[d.key];return P?`<div class="pth"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" loading="lazy" decoding="async" onerror="phFail(this)"><button type="button" class="pci" aria-label="Photo credit" title="Photo credit" onclick="pcT(this,event)">©</button></div>`:""}
-function pcT(b,e){e.preventDefault();e.stopPropagation();const c=b.closest("article,figure");const r=c&&c.querySelector(".pcr");if(r)r.hidden=!r.hidden}
-function pcredit(d){const P=PHOTO[d.key];return P?`<p class="pcr" hidden>Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)}</a></p>`:""}
-function detPhoto(d){const P=PHOTO[d.key];return P?`<figure class="pdet"><img ${psrc(P)} alt="Photo of ${esc(d.n)}" onerror="phFail(this)"><button type="button" class="pci" aria-label="Photo credit" title="Photo credit" onclick="pcT(this,event)">©</button><figcaption class="pcr" hidden>Photo: ${esc(P.a)}, <a href="${esc(P.u)}" target="_blank" rel="noopener">${esc(P.l)} via Wikimedia Commons</a></figcaption></figure>`:""}
 const VLBL={8:"Exceptional",7:"Worth a visit",6:"Decent",5:"Not so much"};
 function openDet(key){const d=ALL.find(x=>x.key===key)||XTRA.find(x=>x.key===key);if(!d)return;
   const q=encodeURIComponent(d.n+" "+(d.a||"")+" London");
   const BI=BOOK[key]||BOOK[key.replace(/^l_/,"")]||[],bk=BI[0]||"",web=BI[1]==="-"?"":(BI[1]||SITE[key]||d.site||""),tel=BI[2]||"",tk=BI[3]||"";const vb=(l,v)=>`<div><span>${l}</span><span class="bar"><i style="width:${v*10}%"></i></span><span>${(+v).toFixed(1)}</span></div>`;
   const cr=CRIT[key]||[];const vib=[...VIBES_OF(d),...(EXTRAS(d).includes("Outdoor seating")?["Outdoor seating"]:[])];
-  $("detb").innerHTML=`${detPhoto(d)}<h2 id="detn">${esc(d.n)}</h2>${favBtn(key,1)}
+  $("detb").innerHTML=`<h2 id="detn">${esc(d.n)}</h2>${favBtn(key,1)}
 <p class="meta">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(d.a||"Fulham")}${AREA_OF(d)?" · near "+esc(AREA_OF(d)):""}</p>${OCCS(d).length?`<div class="tags">${OCCS(d).map(o=>`<span>${esc(o)}</span>`).join("")}</div>`:""}
 ${""}
 ${d.basic?"":`<div class="big"><div><b>${PRICE(d)}</b><span>price level${d.chk?" · checked on the menu ✓":" · estimate"}</span></div></div>`}
@@ -1241,10 +1225,10 @@ function ffind(){const box=$("fgroups");if(!box||!ALL.length)return;
   if(!L.length){$("flist").innerHTML=`<div class="empty">Nothing fits all of that. Try ${FQ?"a different search":""}${FQ&&FG.some(g=>FST[g.id].size)?" or ":""}${FG.some(g=>FST[g.id].size)?"removing one of your choices: "+FG.flatMap(g=>[...FST[g.id]]).map(esc).join(", "):""}.</div>`;return}
   const more=L.length-FLIM;
   $("flist").innerHTML=L.slice(0,FLIM).map(d=>{const fits=FG.flatMap(g=>[...FST[g.id]].filter(v=>g.get(d).includes(v)));const S=revSummary(d.key);const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);
-    return `<article class="fc" data-k="${esc(d.key)}">${thumb(d)}<div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
+    return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
 <div class="fm">${esc(TYPEOF(d))}${NIGHT[d.key]?" · late-night":""} · ${esc(CUIS(d))} · ${esc(AREA_NAME(d))}${FD.has(d.key)&&FD.get(d.key)<Infinity?` · <span class="dist">${FD.get(d.key)<0.1?"under 0.1":FD.get(d.key).toFixed(1)} mi</span>`:""}</div>
 ${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
-${NIGHT[d.key]?`<p class="fw">${esc(NIGHT[d.key])}</p>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${fits.length?`<div class="fw">Fits: ${fits.map(esc).join(" · ")}</div>`:""}${pcredit(d)}</article>`}).join("")+(more>0?`<button class="btn ghost showmore" type="button" data-fmore>Show ${Math.min(40,more)} more (${more} left)</button>`:"")}
+${NIGHT[d.key]?`<p class="fw">${esc(NIGHT[d.key])}</p>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${fits.length?`<div class="fw">Fits: ${fits.map(esc).join(" · ")}</div>`:""}</article>`}).join("")+(more>0?`<button class="btn ghost showmore" type="button" data-fmore>Show ${Math.min(40,more)} more (${more} left)</button>`:"")}
 $("fgroups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;FLIM=40;const S=FST[b.dataset.g];const o=b.dataset.o;S.has(o)?S.delete(o):S.add(o);fsave();ffind()});
 chipToggle($("fgroups"),"g");
 
@@ -1262,8 +1246,8 @@ function favRender(){const el=$("favlist");if(!el)return;
   $("favnote").textContent=favDb?"Saved to your account, so they follow you to any device you're signed in on.":"Saved on this device.";
   const L=FAV.map(favFind).filter(Boolean);
   if(!L.length){el.innerHTML=`<div class="empty">No favourites yet. Tap ♡ on any place in <a href="#find">Find a place</a>, <a href="#recommended">Recommended</a> or its details to save it here.</div>`;return}
-  el.innerHTML=L.map(d=>{const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);return `<article class="fc" data-k="${esc(d.key)}">${thumb(d)}<div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
-<div class="fm">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(AREA_NAME(d))}</div>${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${pcredit(d)}</article>`}).join("")}
+  el.innerHTML=L.map(d=>{const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,6);return `<article class="fc" data-k="${esc(d.key)}"><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${isRecK(d.key)?`<span class="recb">★ Recommended</span>`:""}${PRICE(d)?`<span class="pb">${PRICE(d)}${d.chk?" ✓":""}</span>`:""}${favBtn(d.key)}</div>
+<div class="fm">${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(AREA_NAME(d))}</div>${tags.length?`<div class="tags">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}</article>`}).join("")}
 $("favlist").addEventListener("click",e=>{if(favClick(e))return;if(e.target.closest("a"))return;const c=e.target.closest(".fc");if(c)openDet(c.dataset.k)});
 $("detb").addEventListener("click",e=>{favClick(e)});
 favCount();
@@ -1342,9 +1326,9 @@ function recs(){const box=$("reclist");if(!box)return;mdraw();
   $("rcount").innerHTML=(any?`${L.length} of ${ALLR.length} recommended places match`:`${ALLR.length} recommended places`)+(any?` · <button type="button" class="linkbtn" id="rclear">Clear filters</button>`:"");
   if(!L.length){box.innerHTML=`<div class="empty">No recommended places match. Try removing a filter.</div>`;return}
   box.innerHTML=L.slice(0,RLIM).map((x,k)=>{const{r,d,mi}=x;const tags=[...VIBES_OF(d),...OCCS(d)].slice(0,5);
-    return `<article class="fc rc" data-k="${esc(d.key)}"><div class="rn">${k+1}</div><div>${thumb(d)}<div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}</span>`:""}${favBtn(d.key)}</div>
+    return `<article class="fc rc" data-k="${esc(d.key)}"><div class="rn">${k+1}</div><div><div class="fh"><button type="button" class="open" data-k="${esc(d.key)}">${esc(d.n)}</button>${mtag(d.key)}${PRICE(d)?`<span class="pb">${PRICE(d)}</span>`:""}${favBtn(d.key)}</div>
 <div class="fm">${NEAR&&isFinite(x.mi2)?`<span class="dist">${x.mi2<0.1?"Under 0.1":x.mi2<10?x.mi2.toFixed(1):Math.round(x.mi2)} mi</span> · `:""}${esc(TYPEOF(d))} · ${esc(CUIS(d))} · ${esc(areaOf(d))}</div>
-${r.why?`<p class="why">“${esc(r.why)}”</p>`:""}${tags.length?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}${pcredit(d)}
+${r.why?`<p class="why">“${esc(r.why)}”</p>`:""}${tags.length?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}${NOTE(d)?`<p>${esc(NOTE(d))}</p>`:""}
 <div class="racts">${own&&mi>=0?`<button type="button" class="btn ghost" data-rmv="up" data-i="${mi}"${mi?"":" disabled"} aria-label="Move up">↑</button><button type="button" class="btn ghost" data-rmv="down" data-i="${mi}"${mi===live.length-1?" disabled":""} aria-label="Move down">↓</button><button type="button" class="btn ghost" data-rmv="del" data-i="${mi}">Remove</button>`:""}</div></div></article>`}).join("")+(L.length>RLIM?`<button class="btn ghost showmore" type="button" data-rmore>Show ${Math.min(40,L.length-RLIM)} more (${L.length-RLIM} left)</button>`:"")}
 const RST={};FG.forEach(g=>RST[g.id]=new Set());let RLIM=40;
 chipToggle($("rchips"),"rg");$("rchips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const S=RST[b.dataset.rg],o=b.dataset.o;S.has(o)?S.delete(o):S.add(o);RLIM=40;recs()});
@@ -1426,15 +1410,7 @@ const MAPBOX_TOKEN=(document.querySelector('meta[name="mapbox-token"]')||{}).con
 .fav.on{color:#E5383B;border-color:#E5383B}.fav.big{font-size:16px;font-weight:600;margin:4px 0 8px}
 .tabs .fcnt:not(:empty){margin-left:6px;font-size:12px;font-weight:700;background:#E5383B;color:#fff;border-radius:999px;padding:0 6px}
 .fc{border-top:1px solid var(--rule);padding:16px 0;cursor:pointer}
-.pth{float:right;width:96px;height:96px;margin:2px 0 8px 14px;border-radius:10px;overflow:hidden;background:var(--panel);display:grid;place-items:center}
-.pth img{width:100%;height:100%;object-fit:cover;display:block}
-.pth.none svg,.pdet.none svg{width:30px;height:30px;fill:none;stroke:var(--dot);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .fc::after{content:"";display:block;clear:both}
-.pcr{font-size:11px!important;color:var(--mute);opacity:.8;margin:6px 0 0!important}.pcr[hidden]{display:none!important}.pth,.pdet{position:relative}.pci{position:absolute;right:4px;bottom:4px;width:18px;height:18px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.35);color:rgba(255,255,255,.75);font-size:11px;line-height:18px;text-align:center;cursor:pointer;opacity:.55}.pci:hover,.pci:focus-visible{opacity:1}.pcr a{color:inherit}
-.pdet{margin:0 0 14px;border-radius:12px;overflow:hidden;background:var(--panel)}
-.pdet img{width:100%;max-height:300px;object-fit:cover;display:block}.pdet figcaption{padding:6px 10px 8px;margin:0!important}
-.pdet.none{height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--mute);font-size:13px}
-@media(max-width:600px){.pth{width:76px;height:76px}}
 
 .fc .fh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.fc .fh .open{font-family:"DM Serif Display",Georgia,serif;font-size:24px;line-height:1.15}
 .fc .pb{margin-left:auto;font-size:13px;font-weight:600;border:1px solid var(--rule);border-radius:999px;padding:2px 10px;white-space:nowrap}
@@ -1472,7 +1448,6 @@ button.open:hover{text-decoration-color:var(--ink)}button.open:focus-visible{out
 /* ---- Layout for phone, tablet, laptop and desktop ---- */
 #det .dx{position:sticky;top:0;display:block;z-index:5;margin:-14px -8px 8px auto;background:#111;color:#fff;border:2px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.55);font-size:26px;font-weight:600}
 #det .dx:hover,#det .dx:focus-visible{background:#000}
-#det .pdet{clear:both}
 @media(max-width:560px){
  nav .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;border-radius:16px;overflow:visible;width:100%}
  nav .tabs a{flex-direction:column;justify-content:center;gap:3px;min-height:54px;padding:4px 2px;border-radius:13px;font-size:11.5px;white-space:normal;text-align:center;line-height:1.15}
